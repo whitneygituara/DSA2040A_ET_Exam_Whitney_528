@@ -1,0 +1,1001 @@
+Customer_ID,Transaction_ID,Purchase_Frequency,AOV,Category,Region,Churn_Probability,Lifetime_Value,Launch_Date,Peak_Sales_Date,Season,Preferred_Purchase_Times,Retention_Strategy,Customer_Tenure_Days,Total_Sales,Churn_Tier
+Cust_L70Eyk,Trans_X8N65V,15,111.03,Electronics,North America,0.62,1788.57,2022-11-08,2023-09-24,Spring,Afternoon,Discount,320,1665.45,Medium Risk
+Cust_0K90Mh,Trans_3Mo4Xf,10,50.26,Home,Asia,0.42,7955.52,2022-02-23,2023-09-23,Fall,Evening,Loyalty Program,577,502.59999999999997,Medium Risk
+Cust_1O00Rg,Trans_Pjbbi6,2,132.99,Home,Europe,0.37,4123.96,2022-01-28,2023-06-16,Spring,Morning,Email Campaign,504,265.98,Medium Risk
+Cust_3Dh4Fc,Trans_H35Idv,17,23.8,Clothing,Asia,0.7,9230.43,2021-03-21,2023-06-21,Spring,Afternoon,Discount,822,404.6,High Risk
+Cust_54Sf8Z,Trans_P7Rc91,7,139.14,Electronics,Asia,0.97,2964.04,2021-05-18,2023-12-22,Spring,Morning,Email Campaign,948,973.9799999999999,High Risk
+Cust_17977K,Trans_5Wckcg,7,148.62,Home,Europe,0.26,6746.0,2020-02-03,2023-07-22,Summer,Evening,Discount,1265,1040.3400000000001,Low Risk
+Cust_Vl6Z96,Trans_X6Sdwe,9,51.02,Home,Europe,0.46,6404.59,2021-09-08,2023-02-18,Winter,Morning,Loyalty Program,528,459.18,Medium Risk
+Cust_Htwy80,Trans_Enr3Pd,12,96.58,Sports,Europe,0.76,7037.39,2020-06-18,2023-04-11,Fall,Morning,Loyalty Program,1027,1158.96,High Risk
+Cust_8Cvng1,Trans_7G27Zm,3,116.41,Sports,Asia,0.06,2599.15,2021-10-17,2023-11-08,Fall,Afternoon,Loyalty Program,752,349.23,Low Risk
+Cust_X3Uiaf,Trans_8Pdpcm,9,161.73,Home,North America,0.84,5665.16,2020-06-03,2023-01-22,Winter,Afternoon,Loyalty Program,963,1455.57,High Risk
+Cust_Ec194I,Trans_0P1Fla,18,100.83,Home,Asia,0.33,4267.16,2020-04-04,2023-11-27,Spring,Afternoon,Discount,1332,1814.94,Low Risk
+Cust_9Q6Sjl,Trans_34Elfg,8,20.29,Home,Europe,0.38,9007.37,2020-04-04,2023-05-31,Spring,Evening,Loyalty Program,1152,162.32,Medium Risk
+Cust_7J4Knl,Trans_3Smdod,10,44.12,Home,South America,0.03,9189.74,2021-11-29,2023-11-21,Summer,Morning,Email Campaign,722,441.2,Low Risk
+Cust_Ywz3Vc,Trans_3Bss95,19,98.23,Sports,North America,0.54,386.25,2020-07-04,2023-01-07,Winter,Afternoon,Discount,917,1866.3700000000001,Medium Risk
+Cust_9Tcgtb,Trans_X04Jpd,6,81.74,Clothing,Asia,0.63,9071.22,2022-08-18,2023-05-10,Spring,Evening,Email Campaign,265,490.43999999999994,Medium Risk
+Cust_1V07Jf,Trans_5Yuwrp,4,63.67,Home,Asia,0.86,1263.72,2020-01-09,2023-03-06,Winter,Evening,Loyalty Program,1152,254.68,High Risk
+Cust_Rozc85,Trans_Ms1Wxh,2,151.72,Clothing,South America,0.75,7421.65,2021-02-18,2023-03-16,Summer,Morning,Email Campaign,756,303.44,High Risk
+Cust_8Ktx86,Trans_Hrjz8C,14,106.65,Home,South America,0.9,2220.19,2020-11-30,2023-05-17,Fall,Morning,Loyalty Program,898,1493.1000000000001,High Risk
+Cust_Amfb45,Trans_6Svip8,4,99.9,Electronics,Asia,0.52,5072.47,2022-08-14,2023-09-13,Winter,Morning,Discount,395,399.6,Medium Risk
+Cust_Ipnoiq,Trans_Vhu4Kr,7,180.68,Sports,South America,0.43,7657.01,2022-04-13,2023-08-10,Winter,Evening,Discount,484,1264.76,Medium Risk
+Cust_9Gjp42,Trans_Ub00Z2,14,170.19,Home,Europe,0.05,5716.75,2020-01-28,2023-03-17,Winter,Evening,Loyalty Program,1144,2382.66,Low Risk
+Cust_Soiuij,Trans_X60Y4O,18,185.02,Sports,North America,0.78,2880.54,2020-11-14,2023-08-22,Fall,Afternoon,Loyalty Program,1011,3330.36,High Risk
+Cust_5Lffff,Trans_Gtmt5N,12,197.73,Electronics,Europe,0.52,8366.29,2022-10-29,2023-04-02,Spring,Morning,Loyalty Program,155,2372.7599999999998,Medium Risk
+Cust_Ysdvi4,Trans_V0Mzhg,12,199.82,Sports,Europe,0.39,1283.8,2022-12-11,2023-06-17,Spring,Evening,Discount,188,2397.84,Medium Risk
+Cust_C7R986,Trans_X8D2A8,12,46.14,Sports,North America,0.64,5019.28,2021-08-08,2023-01-01,Summer,Morning,Discount,511,553.6800000000001,Medium Risk
+Cust_Il7Qxk,Trans_Eooqwq,1,170.16,Electronics,Europe,0.81,229.49,2021-07-22,2023-08-06,Summer,Morning,Loyalty Program,745,170.16,High Risk
+Cust_Jzoqvt,Trans_Isilad,16,92.24,Home,North America,0.26,2461.25,2020-05-01,2023-07-07,Fall,Evening,Email Campaign,1162,1475.84,Low Risk
+Cust_Mx67Re,Trans_Jjusl3,15,136.95,Home,North America,0.78,3553.41,2022-10-03,2023-02-08,Summer,Evening,Email Campaign,128,2054.25,High Risk
+Cust_Y5S5O1,Trans_Whubhj,4,60.31,Home,North America,0.63,697.17,2022-09-05,2023-12-11,Fall,Afternoon,Loyalty Program,462,241.24,Medium Risk
+Cust_5Tt464,Trans_Q0Uq1U,14,119.99,Home,South America,0.45,1858.6,2021-06-10,2023-11-19,Winter,Evening,Loyalty Program,892,1679.86,Medium Risk
+Cust_V18Kyg,Trans_Qg6W4K,18,23.94,Clothing,Asia,0.63,1392.22,2020-05-25,2023-07-31,Winter,Evening,Email Campaign,1162,430.92,Medium Risk
+Cust_1Bnuvt,Trans_Tgn75K,9,65.96,Clothing,South America,0.73,1448.01,2020-05-17,2023-01-07,Fall,Afternoon,Loyalty Program,965,593.64,High Risk
+Cust_2Q2Tmn,Trans_2G5Ejz,9,151.57,Electronics,Europe,0.25,8071.31,2021-05-11,2023-07-27,Spring,Evening,Email Campaign,807,1364.1299999999999,Low Risk
+Cust_Rq6Ya8,Trans_Mnc28H,2,120.81,Sports,Asia,0.54,2397.91,2021-07-07,2023-10-24,Fall,Afternoon,Discount,839,241.62,Medium Risk
+Cust_R2D31D,Trans_7G6Hjp,7,149.26,Electronics,Europe,0.32,1367.42,2020-02-28,2023-02-14,Spring,Evening,Loyalty Program,1082,1044.82,Low Risk
+Cust_Mqnlx5,Trans_Q7J0Xh,12,137.36,Clothing,South America,0.29,9493.91,2022-10-25,2023-12-14,Fall,Evening,Loyalty Program,415,1648.3200000000002,Low Risk
+Cust_Mxyfh6,Trans_Hynswm,4,160.03,Clothing,South America,0.03,443.36,2022-01-21,2023-02-18,Summer,Afternoon,Email Campaign,393,640.12,Low Risk
+Cust_Imm631,Trans_P86Cwi,16,60.95,Electronics,South America,0.65,566.88,2021-12-24,2023-08-10,Winter,Afternoon,Email Campaign,594,975.2,Medium Risk
+Cust_Ak97Or,Trans_Xbk7Mu,17,139.43,Clothing,Asia,0.63,5562.83,2021-07-08,2023-09-07,Fall,Afternoon,Loyalty Program,791,2370.31,Medium Risk
+Cust_Couwta,Trans_Lxs4Uj,13,191.14,Home,Europe,0.3,6453.4,2022-08-17,2023-08-10,Winter,Evening,Email Campaign,358,2484.8199999999997,Low Risk
+Cust_4Kmj0P,Trans_4Qh0Fx,19,33.58,Clothing,South America,0.71,789.86,2020-08-02,2023-08-01,Winter,Morning,Email Campaign,1094,638.02,High Risk
+Cust_Ackhgp,Trans_Vmf4P7,16,60.0,Electronics,Europe,0.38,788.21,2022-12-04,2023-06-17,Summer,Afternoon,Discount,195,960.0,Medium Risk
+Cust_Yrvliw,Trans_Me12Qr,15,30.78,Electronics,North America,0.41,6340.85,2022-07-11,2023-06-09,Fall,Morning,Loyalty Program,333,461.70000000000005,Medium Risk
+Cust_3522Bm,Trans_Uzxxcl,14,76.23,Sports,Europe,0.27,2417.53,2022-02-01,2023-05-21,Spring,Morning,Discount,474,1067.22,Low Risk
+Cust_A56Y3N,Trans_V16P7E,10,95.5,Electronics,Europe,0.31,7502.06,2021-01-07,2023-10-01,Winter,Evening,Loyalty Program,997,955.0,Low Risk
+Cust_Fn0K8F,Trans_L68Br6,10,199.77,Clothing,North America,0.33,8736.28,2022-02-20,2023-10-09,Fall,Evening,Email Campaign,596,1997.7,Low Risk
+Cust_6Q1N6L,Trans_1V6V8U,4,103.59,Home,Asia,0.36,6953.6,2022-11-28,2023-01-04,Fall,Evening,Email Campaign,37,414.36,Medium Risk
+Cust_Xy7Ttb,Trans_116Eha,8,147.88,Electronics,Europe,0.01,6305.54,2020-01-02,2023-12-26,Fall,Afternoon,Discount,1454,1183.04,Low Risk
+Cust_Ajtnjd,Trans_P7Hnxy,13,196.35,Home,South America,0.17,7514.51,2021-12-07,2023-05-24,Fall,Afternoon,Discount,533,2552.5499999999997,Low Risk
+Cust_S0Az71,Trans_P2Kz9E,15,180.3,Home,Asia,0.2,8051.73,2022-04-22,2023-04-17,Winter,Evening,Loyalty Program,360,2704.5,Low Risk
+Cust_A7Pczf,Trans_S0Mggm,13,185.36,Home,Europe,0.31,7501.85,2020-05-08,2023-08-10,Winter,Afternoon,Loyalty Program,1189,2409.6800000000003,Low Risk
+Cust_Rwraxp,Trans_R51Wm8,17,111.41,Electronics,Asia,0.9,255.09,2021-02-15,2023-02-19,Summer,Morning,Email Campaign,734,1893.97,High Risk
+Cust_90Btzv,Trans_T4Avtu,1,90.53,Home,Asia,0.65,7631.83,2020-05-04,2023-04-23,Summer,Morning,Loyalty Program,1084,90.53,Medium Risk
+Cust_9I3Ksv,Trans_Rnyyix,19,41.43,Electronics,Europe,0.95,9450.07,2020-01-07,2023-05-26,Spring,Evening,Email Campaign,1235,787.17,High Risk
+Cust_6Rlh9M,Trans_8Hkuga,7,70.52,Home,North America,0.22,8403.89,2022-09-28,2023-09-04,Spring,Afternoon,Loyalty Program,341,493.64,Low Risk
+Cust_Fwaa14,Trans_Qojhw1,17,68.5,Sports,Europe,0.65,6116.56,2022-05-03,2023-10-17,Winter,Evening,Loyalty Program,532,1164.5,Medium Risk
+Cust_Zuk9Q7,Trans_6Csnad,15,60.06,Home,Asia,0.34,4703.82,2021-07-12,2023-11-25,Spring,Morning,Discount,866,900.9000000000001,Medium Risk
+Cust_Qmd6Iq,Trans_1Cr9Kk,18,153.36,Clothing,South America,0.58,3008.96,2020-07-09,2023-05-24,Spring,Afternoon,Email Campaign,1049,2760.4800000000005,Medium Risk
+Cust_Esegg1,Trans_8C8It3,12,177.15,Sports,South America,0.56,8140.18,2020-07-24,2023-02-23,Summer,Evening,Discount,944,2125.8,Medium Risk
+Cust_Gpr1Dg,Trans_Zofdco,9,75.7,Sports,Asia,0.66,8715.58,2021-11-23,2023-10-04,Winter,Afternoon,Email Campaign,680,681.3000000000001,Medium Risk
+Cust_Krxng5,Trans_Hqbiyc,14,96.13,Clothing,Asia,0.65,4346.13,2022-04-14,2023-04-15,Winter,Evening,Loyalty Program,366,1345.82,Medium Risk
+Cust_Knpzhk,Trans_B97Ny1,4,62.62,Home,Asia,0.65,9482.28,2021-04-14,2023-07-25,Spring,Morning,Discount,832,250.48,Medium Risk
+Cust_Vo5T3Y,Trans_Eljpss,3,116.21,Electronics,South America,0.28,941.27,2022-02-20,2023-02-18,Summer,Morning,Email Campaign,363,348.63,Low Risk
+Cust_5Assbv,Trans_F18Y2M,8,195.38,Sports,Asia,0.44,4612.26,2021-03-31,2023-04-02,Winter,Morning,Loyalty Program,732,1563.04,Medium Risk
+Cust_6T5Iz8,Trans_Iziwze,11,106.58,Electronics,Europe,0.37,2902.86,2020-04-28,2023-04-14,Winter,Afternoon,Discount,1081,1172.3799999999999,Medium Risk
+Cust_Ewr8Wv,Trans_U9U6J4,6,39.06,Electronics,Asia,0.62,5694.69,2022-05-24,2023-06-16,Winter,Morning,Discount,388,234.36,Medium Risk
+Cust_T7Qoud,Trans_Shhsmv,1,75.62,Electronics,South America,0.5,7316.1,2020-10-04,2023-01-29,Spring,Evening,Discount,847,75.62,Medium Risk
+Cust_8A2Hqk,Trans_Nx69Zv,2,39.01,Clothing,Asia,0.77,6908.74,2020-12-08,2023-03-25,Fall,Morning,Email Campaign,837,78.02,High Risk
+Cust_Rmgfyz,Trans_Pud877,16,50.08,Electronics,Asia,0.07,8134.31,2021-02-15,2023-03-19,Summer,Evening,Email Campaign,762,801.28,Low Risk
+Cust_70Kwxf,Trans_5Q3L8K,18,197.96,Electronics,North America,0.82,5221.37,2022-03-27,2023-03-11,Fall,Morning,Email Campaign,349,3563.28,High Risk
+Cust_W24Cix,Trans_Ul9Ifk,13,30.47,Electronics,South America,0.1,1054.41,2020-11-23,2023-12-27,Summer,Evening,Loyalty Program,1129,396.11,Low Risk
+Cust_7Mf9F8,Trans_Pgy3Uy,9,70.55,Clothing,Europe,0.87,1693.35,2020-10-16,2023-05-16,Summer,Morning,Email Campaign,942,634.9499999999999,High Risk
+Cust_Arusf2,Trans_Yt2Ia6,12,85.73,Sports,North America,0.78,3225.48,2021-08-24,2023-12-14,Fall,Evening,Email Campaign,842,1028.76,High Risk
+Cust_Qlz088,Trans_Nlqo8X,11,108.76,Sports,Europe,0.13,5167.59,2022-12-22,2023-04-02,Winter,Morning,Email Campaign,101,1196.3600000000001,Low Risk
+Cust_80Qs2R,Trans_8S1Zlm,15,108.45,Electronics,South America,0.82,2246.3,2021-07-15,2023-01-31,Winter,Morning,Email Campaign,565,1626.75,High Risk
+Cust_12Hnrb,Trans_Gs2Sc5,16,123.43,Home,Europe,0.55,2855.42,2022-12-07,2023-11-01,Summer,Morning,Loyalty Program,329,1974.88,Medium Risk
+Cust_8Flsto,Trans_Tmr4Ir,10,188.25,Sports,South America,0.66,8691.72,2020-11-21,2023-12-21,Spring,Evening,Email Campaign,1125,1882.5,Medium Risk
+Cust_5Rd76A,Trans_H2B9Oi,14,176.65,Home,Asia,0.29,909.96,2021-11-13,2023-03-14,Fall,Morning,Loyalty Program,486,2473.1,Low Risk
+Cust_K4Pjco,Trans_3Xaf83,6,60.17,Sports,North America,0.44,5937.41,2022-01-05,2023-01-16,Spring,Evening,Loyalty Program,376,361.02,Medium Risk
+Cust_Pksxax,Trans_Qov7Dr,17,91.82,Electronics,South America,0.31,1279.74,2020-03-19,2023-07-21,Winter,Evening,Email Campaign,1219,1560.9399999999998,Low Risk
+Cust_3C3Skw,Trans_Jh10K7,7,52.93,Home,North America,0.21,5646.46,2021-12-05,2023-09-14,Spring,Afternoon,Discount,648,370.51,Low Risk
+Cust_Q9E04W,Trans_Tm2Wmu,1,101.24,Sports,Asia,0.4,3977.01,2021-02-24,2023-06-29,Spring,Afternoon,Discount,855,101.24,Medium Risk
+Cust_Kvuo13,Trans_Wqtbw9,19,117.15,Clothing,North America,0.26,4572.26,2021-01-18,2023-12-24,Spring,Afternoon,Discount,1070,2225.85,Low Risk
+Cust_Ux1N9T,Trans_Qx20Tq,8,92.95,Electronics,Asia,0.31,9206.69,2020-07-04,2023-06-10,Spring,Evening,Email Campaign,1071,743.6,Low Risk
+Cust_Cua74T,Trans_Urs2T8,16,31.04,Sports,North America,0.6,2207.75,2022-03-17,2023-11-15,Spring,Morning,Email Campaign,608,496.64,Medium Risk
+Cust_F7Dmy9,Trans_Bcix3Q,14,165.65,Clothing,Asia,0.26,3240.3,2022-06-12,2023-08-16,Winter,Evening,Email Campaign,430,2319.1,Low Risk
+Cust_H83Btm,Trans_9Bvic3,16,27.18,Sports,North America,0.16,3201.66,2022-08-26,2023-10-29,Summer,Afternoon,Loyalty Program,429,434.88,Low Risk
+Cust_6B2T0Q,Trans_T9Ikz2,14,97.0,Clothing,North America,0.88,7966.44,2021-01-24,2023-04-20,Summer,Morning,Loyalty Program,816,1358.0,High Risk
+Cust_6Yhpgh,Trans_Zx8Mu5,13,135.68,Sports,South America,0.72,4701.5,2022-04-26,2023-10-07,Fall,Morning,Discount,529,1763.8400000000001,High Risk
+Cust_I3Ykbo,Trans_Vam363,19,97.68,Home,North America,0.13,4100.66,2021-04-30,2023-10-28,Winter,Afternoon,Email Campaign,911,1855.92,Low Risk
+Cust_Kpb2Yx,Trans_5I1Gco,13,162.8,Clothing,South America,0.93,2393.83,2020-02-06,2023-09-11,Summer,Morning,Email Campaign,1313,2116.4,High Risk
+Cust_0Rbrhq,Trans_Rix3Fc,3,62.22,Sports,Asia,0.99,7829.64,2022-05-10,2023-06-18,Winter,Evening,Discount,404,186.66,High Risk
+Cust_Swyrb5,Trans_Bgfz51,18,122.21,Sports,Europe,0.46,5776.38,2022-12-09,2023-07-13,Winter,Evening,Discount,216,2199.7799999999997,Medium Risk
+Cust_0Ye5Nd,Trans_Xz7Hsg,14,163.5,Electronics,North America,0.91,8885.42,2021-08-16,2023-10-22,Fall,Afternoon,Email Campaign,797,2289.0,High Risk
+Cust_8Yhhn6,Trans_Ni9B8I,9,156.3,Sports,Europe,0.11,9828.64,2021-05-21,2023-11-04,Fall,Morning,Email Campaign,897,1406.7,Low Risk
+Cust_Bd2Fni,Trans_Xrf5V2,10,198.24,Home,South America,0.43,837.6,2020-10-20,2023-01-29,Spring,Morning,Email Campaign,831,1982.4,Medium Risk
+Cust_Yzmqln,Trans_9Onzwv,18,128.47,Electronics,North America,0.49,9137.37,2022-10-01,2023-10-22,Summer,Afternoon,Email Campaign,386,2312.46,Medium Risk
+Cust_Fvt62X,Trans_Ykpb91,12,36.93,Clothing,Europe,0.48,6847.44,2020-03-11,2023-01-05,Winter,Morning,Loyalty Program,1030,443.15999999999997,Medium Risk
+Cust_Ir8Uxu,Trans_Z24I68,4,89.35,Clothing,Europe,0.76,1153.56,2022-04-18,2023-03-25,Winter,Morning,Email Campaign,341,357.4,High Risk
+Cust_6Bsgsj,Trans_1Noxep,14,69.99,Clothing,Asia,0.23,3956.1,2021-02-11,2023-09-21,Winter,Evening,Loyalty Program,952,979.8599999999999,Low Risk
+Cust_Ot9B27,Trans_G7W4Zj,19,33.54,Clothing,Europe,0.32,6886.11,2020-05-02,2023-10-21,Fall,Afternoon,Email Campaign,1267,637.26,Low Risk
+Cust_8Vkslo,Trans_Ejpri2,5,190.1,Clothing,South America,0.3,1587.97,2020-04-04,2023-04-30,Fall,Evening,Discount,1121,950.5,Low Risk
+Cust_3Upn1C,Trans_Gexonl,2,37.99,Electronics,South America,0.63,5086.82,2020-10-21,2023-12-09,Summer,Morning,Discount,1144,75.98,Medium Risk
+Cust_S6Nytb,Trans_Fu20Tr,8,141.91,Home,Asia,0.32,2343.24,2021-02-28,2023-03-04,Winter,Morning,Loyalty Program,734,1135.28,Low Risk
+Cust_Hukxze,Trans_83Rf6W,8,153.15,Sports,Asia,0.52,2970.32,2020-11-07,2023-07-31,Summer,Afternoon,Discount,996,1225.2,Medium Risk
+Cust_9Eh8Yc,Trans_U9S69B,3,85.22,Clothing,North America,0.9,2448.88,2021-06-30,2023-03-12,Summer,Afternoon,Email Campaign,620,255.66,High Risk
+Cust_Jr0L8N,Trans_Sz999Z,17,124.11,Electronics,Asia,0.25,4362.68,2022-04-17,2023-12-26,Spring,Evening,Email Campaign,618,2109.87,Low Risk
+Cust_Bg3Hft,Trans_Qoidwp,18,144.74,Clothing,Europe,0.28,1714.6,2022-12-09,2023-06-23,Winter,Afternoon,Loyalty Program,196,2605.32,Low Risk
+Cust_K7Bdum,Trans_T9Hxg3,18,72.13,Home,South America,0.52,4846.81,2021-07-02,2023-09-07,Fall,Evening,Email Campaign,797,1298.34,Medium Risk
+Cust_Il0Smr,Trans_Tioksc,2,24.82,Sports,North America,0.93,9017.95,2022-08-15,2023-11-28,Summer,Evening,Discount,470,49.64,High Risk
+Cust_M9Nsgu,Trans_3Wbaos,3,144.07,Electronics,South America,0.05,7990.34,2020-08-23,2023-11-18,Fall,Evening,Discount,1182,432.21,Low Risk
+Cust_4Nlrll,Trans_Rdmodq,13,132.05,Electronics,South America,0.65,2957.93,2022-01-17,2023-04-09,Summer,Afternoon,Discount,447,1716.65,Medium Risk
+Cust_A6Frwm,Trans_Q56Nan,16,28.43,Clothing,Asia,0.88,2670.35,2020-10-31,2023-02-05,Summer,Afternoon,Loyalty Program,827,454.88,High Risk
+Cust_T2H47M,Trans_Eiom7M,11,24.05,Clothing,Europe,0.3,5098.84,2020-09-25,2023-05-14,Spring,Morning,Loyalty Program,961,264.55,Low Risk
+Cust_2Mn9Pj,Trans_Ibc35O,15,93.42,Sports,North America,0.58,3792.49,2021-11-07,2023-05-14,Summer,Evening,Email Campaign,553,1401.3,Medium Risk
+Cust_E3Crwi,Trans_T3V8Fm,19,113.5,Sports,North America,0.82,5739.3,2022-10-08,2023-04-25,Winter,Morning,Loyalty Program,199,2156.5,High Risk
+Cust_Ka323X,Trans_Vqupgs,6,146.4,Electronics,Europe,0.1,2464.68,2021-04-08,2023-07-06,Spring,Afternoon,Loyalty Program,819,878.4000000000001,Low Risk
+Cust_P6J8H3,Trans_5N55Sz,18,127.55,Sports,Asia,0.5,5375.69,2021-03-07,2023-11-30,Winter,Morning,Email Campaign,998,2295.9,Medium Risk
+Cust_D2Y9Lw,Trans_26Mdrt,2,170.97,Electronics,Asia,0.87,6891.57,2020-04-01,2023-01-27,Summer,Evening,Loyalty Program,1031,341.94,High Risk
+Cust_7Rzszf,Trans_Dumxi7,14,49.72,Sports,Asia,0.54,5924.66,2022-02-18,2023-06-06,Fall,Evening,Email Campaign,473,696.0799999999999,Medium Risk
+Cust_80Sfac,Trans_Rp3R2E,16,142.43,Clothing,Asia,0.41,5710.24,2022-04-19,2023-10-31,Fall,Afternoon,Loyalty Program,560,2278.88,Medium Risk
+Cust_9Kxqt7,Trans_Joe03Z,9,66.12,Sports,Europe,0.56,6421.77,2021-09-13,2023-09-27,Spring,Evening,Discount,744,595.08,Medium Risk
+Cust_Csfapf,Trans_Ijiwet,18,186.53,Electronics,Asia,0.86,7244.95,2021-09-23,2023-07-06,Spring,Evening,Loyalty Program,651,3357.54,High Risk
+Cust_Lbw5Aq,Trans_Pxd6Fl,3,27.76,Sports,North America,0.74,1867.35,2021-09-26,2023-04-10,Spring,Afternoon,Email Campaign,561,83.28,High Risk
+Cust_L52Vch,Trans_Tiujqa,4,185.75,Electronics,North America,0.83,4088.06,2020-05-13,2023-09-03,Fall,Morning,Discount,1208,743.0,High Risk
+Cust_Rvsfhw,Trans_Zk31Rs,10,142.99,Home,South America,0.45,1536.73,2021-07-08,2023-07-12,Spring,Afternoon,Discount,734,1429.9,Medium Risk
+Cust_No5M5T,Trans_Ozvp8T,9,35.37,Home,Europe,0.93,6186.34,2020-07-24,2023-08-25,Summer,Afternoon,Loyalty Program,1127,318.33,High Risk
+Cust_Vz8P8W,Trans_X9Gse8,1,68.35,Sports,South America,0.45,9103.64,2022-05-20,2023-12-06,Winter,Morning,Loyalty Program,565,68.35,Medium Risk
+Cust_S323Si,Trans_L5Hu38,9,134.81,Electronics,North America,0.97,6267.38,2020-07-10,2023-01-29,Winter,Afternoon,Email Campaign,933,1213.29,High Risk
+Cust_K4790P,Trans_Own1K6,14,20.75,Clothing,North America,0.57,1971.2,2020-12-18,2023-09-05,Spring,Evening,Email Campaign,991,290.5,Medium Risk
+Cust_8J7D18,Trans_6U81I9,3,72.78,Home,Asia,0.28,4352.04,2021-09-15,2023-04-11,Winter,Evening,Email Campaign,573,218.34,Low Risk
+Cust_8Q747G,Trans_Itr2N3,18,191.52,Home,Asia,0.77,1452.32,2021-05-15,2023-09-26,Spring,Morning,Email Campaign,864,3447.36,High Risk
+Cust_Xzs36F,Trans_Hg8Qa7,1,91.93,Electronics,Europe,0.28,9085.7,2020-08-20,2023-06-22,Spring,Morning,Email Campaign,1036,91.93,Low Risk
+Cust_Rkg9Ko,Trans_Hjrx4I,15,163.51,Sports,South America,0.57,2083.69,2020-09-05,2023-03-01,Summer,Morning,Loyalty Program,907,2452.6499999999996,Medium Risk
+Cust_Hnabwl,Trans_Xdr53P,3,28.03,Home,Europe,0.55,4428.12,2021-10-25,2023-09-17,Fall,Evening,Email Campaign,692,84.09,Medium Risk
+Cust_Z3Uouh,Trans_3J9Kwo,19,177.84,Sports,North America,0.5,4590.49,2021-07-30,2023-07-16,Spring,Morning,Email Campaign,716,3378.96,Medium Risk
+Cust_K5H212,Trans_8Rss0B,1,20.51,Clothing,South America,0.18,3843.71,2021-08-12,2023-05-07,Spring,Afternoon,Discount,633,20.51,Low Risk
+Cust_Ff9Tay,Trans_V0Mdem,9,135.47,Electronics,Europe,0.86,1646.34,2020-12-10,2023-06-09,Spring,Afternoon,Discount,911,1219.23,High Risk
+Cust_6W9Uxk,Trans_Inc4Ia,6,109.78,Electronics,South America,0.9,924.93,2022-12-04,2023-03-31,Summer,Afternoon,Loyalty Program,117,658.6800000000001,High Risk
+Cust_S0Cdsk,Trans_Q7B7Vy,16,154.53,Home,North America,0.41,5517.07,2020-06-02,2023-05-25,Spring,Morning,Discount,1087,2472.48,Medium Risk
+Cust_S76Lw6,Trans_Dca5Qy,15,178.93,Home,Asia,0.93,6991.91,2022-11-10,2023-11-09,Winter,Afternoon,Email Campaign,364,2683.9500000000003,High Risk
+Cust_Exiwca,Trans_Nkvydj,10,133.18,Electronics,North America,1.0,9532.66,2022-05-24,2023-04-01,Winter,Afternoon,Discount,312,1331.8000000000002,High Risk
+Cust_7Hpmwx,Trans_Fz02B0,2,195.62,Clothing,Europe,0.52,1455.33,2021-10-02,2023-05-12,Summer,Morning,Loyalty Program,587,391.24,Medium Risk
+Cust_Lkd533,Trans_44Qezt,8,174.82,Home,South America,0.37,3457.06,2022-07-09,2023-09-21,Summer,Morning,Discount,439,1398.56,Medium Risk
+Cust_H48Lus,Trans_Tbky5D,11,28.6,Electronics,Europe,0.08,8934.26,2022-11-28,2023-07-15,Spring,Evening,Loyalty Program,229,314.6,Low Risk
+Cust_Kg4Cl1,Trans_36Lkp6,9,140.04,Clothing,Europe,0.84,2505.93,2021-02-21,2023-12-24,Summer,Morning,Loyalty Program,1036,1260.36,High Risk
+Cust_0409Il,Trans_Nq60Jw,13,195.49,Electronics,North America,0.63,5258.96,2022-08-22,2023-01-12,Spring,Evening,Discount,143,2541.37,Medium Risk
+Cust_Usqexx,Trans_3Sf3Qo,6,45.38,Clothing,North America,0.87,3742.51,2021-10-31,2023-02-05,Summer,Morning,Email Campaign,462,272.28000000000003,High Risk
+Cust_Crt1Qs,Trans_7Zyxxi,7,195.45,Electronics,North America,0.57,3261.31,2021-06-16,2023-11-02,Spring,Evening,Loyalty Program,869,1368.1499999999999,Medium Risk
+Cust_Cq6Rs4,Trans_Tr1Mmj,14,107.99,Home,South America,0.32,6358.32,2020-11-09,2023-05-11,Winter,Morning,Loyalty Program,913,1511.86,Low Risk
+Cust_Jjpv2J,Trans_Oyqr73,10,63.16,Sports,Europe,0.48,1751.95,2020-06-27,2023-04-22,Summer,Afternoon,Email Campaign,1029,631.5999999999999,Medium Risk
+Cust_1Iynhv,Trans_Vuua0I,12,170.31,Sports,Asia,0.48,5646.9,2020-08-30,2023-09-27,Fall,Morning,Discount,1123,2043.72,Medium Risk
+Cust_Pw2D77,Trans_Qy066E,18,190.97,Home,North America,0.97,6595.92,2021-04-28,2023-07-09,Spring,Morning,Email Campaign,802,3437.46,High Risk
+Cust_E376V5,Trans_369Wdt,2,106.57,Clothing,North America,0.26,3934.96,2022-01-30,2023-10-24,Spring,Afternoon,Discount,632,213.14,Low Risk
+Cust_Xrk8Gw,Trans_D1Qjmt,13,82.56,Home,Asia,0.86,7919.52,2022-11-29,2023-05-17,Summer,Morning,Loyalty Program,169,1073.28,High Risk
+Cust_Gnsywv,Trans_Ei11Ac,12,64.22,Sports,Europe,0.04,3555.67,2021-07-19,2023-10-11,Summer,Afternoon,Loyalty Program,814,770.64,Low Risk
+Cust_Ecu3V7,Trans_Qdzi8V,15,32.21,Electronics,North America,0.51,6958.44,2022-05-06,2023-12-14,Winter,Evening,Discount,587,483.15000000000003,Medium Risk
+Cust_Vaesl6,Trans_Wg4Mid,7,169.14,Electronics,South America,0.98,5480.27,2022-02-02,2023-04-08,Fall,Afternoon,Discount,430,1183.98,High Risk
+Cust_L2Aun0,Trans_1Undym,18,142.77,Electronics,Asia,0.27,5819.25,2020-11-13,2023-06-24,Summer,Evening,Loyalty Program,953,2569.86,Low Risk
+Cust_X1Ewl7,Trans_U58Zqm,7,165.32,Home,South America,0.67,9989.87,2020-02-12,2023-07-22,Summer,Afternoon,Discount,1256,1157.24,High Risk
+Cust_P2B999,Trans_Lzikfx,8,123.18,Clothing,Europe,0.45,4970.12,2021-08-06,2023-04-28,Summer,Evening,Discount,630,985.44,Medium Risk
+Cust_X71Qky,Trans_Cypknk,14,28.85,Sports,South America,0.32,9953.56,2020-11-02,2023-04-24,Summer,Afternoon,Loyalty Program,903,403.90000000000003,Low Risk
+Cust_37St5M,Trans_Ixa1X5,9,88.12,Electronics,Europe,0.94,6143.17,2020-10-01,2023-12-06,Spring,Morning,Loyalty Program,1161,793.08,High Risk
+Cust_I39G61,Trans_B1O4A3,11,189.29,Home,South America,0.33,8235.74,2022-12-13,2023-02-08,Fall,Morning,Email Campaign,57,2082.19,Low Risk
+Cust_E2Gl9I,Trans_Hti975,18,102.22,Clothing,South America,0.87,5456.91,2021-05-19,2023-03-25,Summer,Afternoon,Email Campaign,675,1839.96,High Risk
+Cust_Hrfj1X,Trans_7Riuu3,4,86.54,Electronics,North America,0.73,4044.17,2022-12-18,2023-12-31,Winter,Evening,Discount,378,346.16,High Risk
+Cust_3Tfjam,Trans_Uy0Fk8,14,185.28,Home,South America,0.1,7211.55,2022-06-23,2023-12-17,Winter,Evening,Discount,542,2593.92,Low Risk
+Cust_E1L9Dm,Trans_Rkzx6O,7,138.71,Electronics,Asia,0.87,527.89,2020-12-21,2023-10-24,Summer,Evening,Discount,1037,970.97,High Risk
+Cust_4O1Fdx,Trans_80Giju,2,109.23,Electronics,North America,0.08,8848.75,2022-03-07,2023-07-22,Summer,Evening,Discount,502,218.46,Low Risk
+Cust_Ibj7Fz,Trans_Xigt1W,3,176.5,Clothing,South America,0.49,1296.95,2022-12-14,2023-05-31,Winter,Evening,Loyalty Program,168,529.5,Medium Risk
+Cust_3W8Uoh,Trans_Lfaj8O,2,188.51,Electronics,Asia,0.2,9611.7,2020-09-27,2023-04-08,Winter,Afternoon,Email Campaign,923,377.02,Low Risk
+Cust_Wl6Sly,Trans_Hxn2G0,16,183.41,Home,Asia,0.69,7257.13,2021-04-25,2023-05-15,Summer,Afternoon,Discount,750,2934.56,High Risk
+Cust_Ajkq4Y,Trans_Satm8H,16,29.54,Electronics,Asia,0.01,298.69,2022-12-27,2023-10-27,Spring,Evening,Loyalty Program,304,472.64,Low Risk
+Cust_A7Snxf,Trans_8W835M,5,120.56,Home,Europe,0.31,4533.38,2022-04-14,2023-09-12,Winter,Afternoon,Discount,516,602.8,Low Risk
+Cust_Jfhmrx,Trans_Hth5Ld,1,149.62,Clothing,South America,0.06,4480.32,2021-01-17,2023-07-28,Fall,Afternoon,Loyalty Program,922,149.62,Low Risk
+Cust_K157Ys,Trans_12A77C,14,79.8,Clothing,Europe,0.56,2133.58,2020-05-16,2023-01-16,Summer,Afternoon,Discount,975,1117.2,Medium Risk
+Cust_Wegdn2,Trans_Dwb60P,7,46.56,Electronics,North America,0.94,1630.43,2022-02-13,2023-07-18,Summer,Evening,Email Campaign,520,325.92,High Risk
+Cust_55Olqz,Trans_Rqgtzh,8,69.59,Clothing,Asia,0.74,698.1,2020-09-24,2023-08-08,Summer,Afternoon,Discount,1048,556.72,High Risk
+Cust_Huvslw,Trans_4Aujpu,8,89.58,Sports,North America,0.13,6803.25,2022-07-08,2023-08-21,Summer,Afternoon,Email Campaign,409,716.64,Low Risk
+Cust_Pk4Wre,Trans_Hjzb18,1,190.58,Sports,North America,0.19,7157.55,2022-01-03,2023-08-17,Summer,Evening,Discount,591,190.58,Low Risk
+Cust_8Ywxuv,Trans_Uvvnko,14,45.11,Clothing,South America,0.49,5214.67,2022-10-23,2023-06-01,Winter,Afternoon,Loyalty Program,221,631.54,Medium Risk
+Cust_Wfuhok,Trans_Dvksra,16,148.87,Electronics,Asia,0.07,2706.4,2022-12-22,2023-01-21,Spring,Evening,Email Campaign,30,2381.92,Low Risk
+Cust_C7Smsw,Trans_Oouen5,6,136.97,Electronics,South America,0.52,7576.41,2020-08-18,2023-10-13,Summer,Evening,Discount,1151,821.8199999999999,Medium Risk
+Cust_Deck55,Trans_4M3Yih,6,49.16,Electronics,Asia,0.55,9614.62,2020-06-26,2023-11-14,Spring,Evening,Loyalty Program,1236,294.96,Medium Risk
+Cust_Gazjvs,Trans_Chv77Q,2,122.49,Home,South America,0.92,736.78,2022-04-27,2023-02-07,Winter,Morning,Discount,286,244.98,High Risk
+Cust_3Rxmnl,Trans_1O9Hiq,9,178.53,Clothing,Asia,0.49,9299.67,2020-10-02,2023-05-25,Summer,Morning,Email Campaign,965,1606.77,Medium Risk
+Cust_Uuxr1A,Trans_Bw0Edk,10,77.77,Clothing,Europe,0.64,7416.42,2020-12-25,2023-12-11,Spring,Afternoon,Loyalty Program,1081,777.6999999999999,Medium Risk
+Cust_Gfwx3W,Trans_Wpp68X,9,150.94,Home,Asia,0.1,1926.1,2022-03-14,2023-04-11,Summer,Evening,Discount,393,1358.46,Low Risk
+Cust_5O3Lce,Trans_Fojspj,14,113.77,Electronics,Asia,0.13,2489.92,2022-09-24,2023-10-26,Fall,Evening,Discount,397,1592.78,Low Risk
+Cust_8Xa11X,Trans_Iwh2P3,6,87.77,Electronics,South America,0.03,7185.33,2022-05-12,2023-04-09,Fall,Afternoon,Email Campaign,332,526.62,Low Risk
+Cust_P956Ym,Trans_Sj5N26,16,95.82,Electronics,Asia,0.17,7669.69,2020-11-26,2023-09-30,Winter,Morning,Loyalty Program,1038,1533.12,Low Risk
+Cust_5Nxejg,Trans_O2Ucfu,19,36.56,Electronics,Europe,0.08,2385.59,2020-09-26,2023-02-03,Fall,Afternoon,Discount,860,694.6400000000001,Low Risk
+Cust_Lxpq75,Trans_83Am9K,7,82.43,Clothing,Europe,0.6,6236.82,2020-01-02,2023-12-23,Fall,Evening,Loyalty Program,1451,577.01,Medium Risk
+Cust_Awvbmv,Trans_Lo1Aoh,12,53.7,Clothing,North America,0.37,8179.34,2020-11-24,2023-01-08,Spring,Evening,Loyalty Program,775,644.4000000000001,Medium Risk
+Cust_Wqf0Cw,Trans_Kjdd4K,11,59.6,Sports,North America,0.59,592.58,2021-09-04,2023-01-15,Spring,Afternoon,Discount,498,655.6,Medium Risk
+Cust_3Gwfma,Trans_Nnc1Y0,17,66.39,Clothing,North America,0.14,2600.64,2021-05-19,2023-11-28,Fall,Evening,Email Campaign,923,1128.63,Low Risk
+Cust_Dz4Oq7,Trans_3Wvrvt,7,129.18,Electronics,Asia,0.35,3598.5,2020-03-01,2023-10-01,Summer,Afternoon,Loyalty Program,1309,904.26,Medium Risk
+Cust_O5Jigg,Trans_Arvy6I,6,54.44,Home,North America,0.8,415.92,2020-04-24,2023-04-07,Winter,Evening,Email Campaign,1078,326.64,High Risk
+Cust_Txvzta,Trans_989Aze,7,165.97,Sports,South America,0.94,8851.68,2022-02-11,2023-09-20,Summer,Morning,Discount,586,1161.79,High Risk
+Cust_Q5E1Uk,Trans_Pucwz8,16,125.08,Sports,North America,0.95,4435.01,2022-03-23,2023-07-30,Spring,Morning,Discount,494,2001.28,High Risk
+Cust_G5N5Az,Trans_D8G4O0,16,118.12,Electronics,Asia,0.44,6102.62,2021-12-06,2023-06-12,Summer,Morning,Loyalty Program,553,1889.92,Medium Risk
+Cust_Xmzluj,Trans_Qquf9J,4,124.4,Clothing,North America,0.62,4668.46,2021-11-20,2023-09-03,Spring,Evening,Discount,652,497.6,Medium Risk
+Cust_Tmxlz1,Trans_0Noqll,9,27.26,Electronics,North America,0.5,4250.27,2022-03-05,2023-11-13,Fall,Evening,Email Campaign,618,245.34,Medium Risk
+Cust_Bgdru1,Trans_R4Mixb,5,58.13,Home,North America,0.1,4320.54,2022-08-14,2023-07-13,Summer,Morning,Email Campaign,333,290.65000000000003,Low Risk
+Cust_Vkmllt,Trans_E7Ysq7,8,25.2,Home,Asia,0.56,688.73,2021-05-16,2023-08-10,Fall,Afternoon,Loyalty Program,816,201.6,Medium Risk
+Cust_R25Ntw,Trans_7Uns61,1,134.0,Electronics,Europe,0.78,6504.51,2022-01-27,2023-01-11,Fall,Afternoon,Loyalty Program,349,134.0,High Risk
+Cust_Lmdejc,Trans_5Khdps,17,102.65,Sports,North America,0.38,8482.92,2022-01-04,2023-05-04,Summer,Morning,Email Campaign,485,1745.0500000000002,Medium Risk
+Cust_Spjl1I,Trans_J79Jhf,4,125.38,Clothing,Asia,0.2,4700.58,2022-09-19,2023-05-26,Spring,Evening,Email Campaign,249,501.52,Low Risk
+Cust_57Cssw,Trans_Fkgwos,4,67.11,Electronics,Asia,0.34,8324.88,2022-03-12,2023-02-12,Winter,Evening,Email Campaign,337,268.44,Medium Risk
+Cust_Ul45Be,Trans_3Pqd9Q,14,183.47,Home,North America,0.72,5006.76,2020-05-10,2023-05-05,Winter,Evening,Discount,1090,2568.58,High Risk
+Cust_95Rr7D,Trans_Uiq2H4,15,140.32,Electronics,Asia,0.2,4094.12,2022-09-14,2023-01-30,Fall,Evening,Loyalty Program,138,2104.7999999999997,Low Risk
+Cust_4Ia9Pz,Trans_7Xnsk6,16,100.9,Sports,South America,0.97,9388.8,2022-03-16,2023-10-09,Spring,Morning,Discount,572,1614.4,High Risk
+Cust_J8Eusy,Trans_9Ri6C7,17,176.89,Electronics,North America,0.03,7044.9,2020-12-26,2023-06-18,Fall,Evening,Loyalty Program,904,3007.1299999999997,Low Risk
+Cust_Yg84Jt,Trans_2Oute5,16,136.71,Clothing,South America,0.26,818.67,2020-04-20,2023-01-02,Fall,Morning,Loyalty Program,987,2187.36,Low Risk
+Cust_6Nb2Jk,Trans_Qnc3As,12,20.01,Clothing,Asia,0.14,4813.24,2021-03-25,2023-05-02,Fall,Morning,Email Campaign,768,240.12,Low Risk
+Cust_Pcq0Ro,Trans_L9Pbmp,13,158.57,Home,Europe,0.99,1674.97,2021-05-22,2023-11-08,Summer,Morning,Email Campaign,900,2061.41,High Risk
+Cust_Hf4Jv0,Trans_7Pmlll,16,194.14,Sports,North America,0.16,7963.92,2022-02-17,2023-10-29,Winter,Evening,Loyalty Program,619,3106.24,Low Risk
+Cust_Fvm278,Trans_M74G3J,9,158.96,Sports,South America,0.89,9243.26,2022-08-15,2023-07-05,Summer,Evening,Email Campaign,324,1430.64,High Risk
+Cust_Kpzjtb,Trans_Zmn742,17,101.81,Sports,North America,0.47,9348.44,2021-07-30,2023-10-29,Summer,Evening,Discount,821,1730.77,Medium Risk
+Cust_Oqtoy0,Trans_Ovdhkp,14,134.43,Electronics,Asia,0.41,9235.63,2021-07-01,2023-05-01,Spring,Evening,Email Campaign,669,1882.02,Medium Risk
+Cust_Xfpc3V,Trans_Kyztei,3,112.08,Sports,North America,0.8,8190.27,2020-06-06,2023-06-05,Fall,Evening,Discount,1094,336.24,High Risk
+Cust_Qzqwa8,Trans_Amito2,13,29.95,Sports,Europe,0.77,5172.74,2021-03-15,2023-02-02,Winter,Evening,Loyalty Program,689,389.34999999999997,High Risk
+Cust_4Sfu7T,Trans_Y4Ekb5,10,190.7,Clothing,Asia,0.64,9727.03,2020-09-11,2023-03-13,Fall,Morning,Loyalty Program,913,1907.0,Medium Risk
+Cust_3Wifyf,Trans_Umj0I3,5,60.58,Sports,North America,0.64,3868.67,2021-07-06,2023-05-18,Fall,Afternoon,Email Campaign,681,302.9,Medium Risk
+Cust_Ruwzz4,Trans_B728I1,5,82.29,Home,North America,0.66,7347.47,2020-02-01,2023-12-13,Winter,Evening,Email Campaign,1411,411.45000000000005,Medium Risk
+Cust_0Kc34F,Trans_Ipfr8A,16,180.05,Electronics,North America,0.56,7958.92,2022-09-14,2023-08-19,Fall,Afternoon,Discount,339,2880.8,Medium Risk
+Cust_Xt3Qg2,Trans_6Wtrkw,9,25.77,Clothing,Asia,0.44,1118.32,2021-04-29,2023-01-24,Summer,Morning,Discount,635,231.93,Medium Risk
+Cust_Woughj,Trans_M73J6W,4,39.33,Home,Europe,0.33,9180.95,2021-11-08,2023-02-28,Winter,Morning,Loyalty Program,477,157.32,Low Risk
+Cust_Oi63Wh,Trans_Js7Tfz,2,62.23,Home,North America,0.04,7923.56,2020-03-15,2023-02-10,Summer,Afternoon,Email Campaign,1062,124.46,Low Risk
+Cust_4Fkc4A,Trans_Oahgry,18,52.64,Clothing,Asia,0.46,3107.72,2021-07-22,2023-10-25,Fall,Morning,Email Campaign,825,947.52,Medium Risk
+Cust_D28Ly3,Trans_Zcqhfl,18,65.46,Sports,Europe,0.08,6594.89,2021-04-05,2023-03-02,Spring,Evening,Loyalty Program,696,1178.28,Low Risk
+Cust_Jyzr9W,Trans_Z5Jyth,1,87.38,Home,North America,0.69,113.61,2020-02-16,2023-02-16,Spring,Morning,Email Campaign,1096,87.38,High Risk
+Cust_2Rd4J9,Trans_I49Wyz,6,173.73,Sports,Asia,0.05,2621.67,2022-02-23,2023-02-10,Summer,Evening,Discount,352,1042.3799999999999,Low Risk
+Cust_Tmn3U6,Trans_Sfqhs9,8,106.06,Sports,Asia,0.98,4470.21,2021-03-27,2023-07-02,Fall,Morning,Loyalty Program,827,848.48,High Risk
+Cust_3Xp355,Trans_Xoutzz,14,106.65,Clothing,South America,0.41,8367.25,2020-01-13,2023-08-05,Summer,Evening,Discount,1300,1493.1000000000001,Medium Risk
+Cust_C80Ujq,Trans_Miy3Eq,18,140.31,Clothing,North America,0.66,530.09,2021-01-18,2023-01-25,Summer,Afternoon,Discount,737,2525.58,Medium Risk
+Cust_Kc22Na,Trans_Yny34A,13,51.84,Home,North America,0.74,3684.27,2020-12-20,2023-12-14,Summer,Evening,Loyalty Program,1089,673.9200000000001,High Risk
+Cust_S5Wnvh,Trans_W7Ud27,11,68.81,Clothing,North America,0.79,8358.63,2021-10-25,2023-12-06,Winter,Evening,Discount,772,756.9100000000001,High Risk
+Cust_Ib8Jru,Trans_Jwm7Bt,19,109.86,Electronics,Asia,0.29,4520.24,2021-08-20,2023-02-17,Spring,Evening,Email Campaign,546,2087.34,Low Risk
+Cust_Eelvt1,Trans_6Jqgf4,11,76.0,Electronics,North America,0.45,2725.16,2021-05-16,2023-06-23,Fall,Evening,Loyalty Program,768,836.0,Medium Risk
+Cust_Y1Quu4,Trans_3D38C8,7,67.23,Sports,South America,0.8,2007.24,2020-09-23,2023-07-09,Fall,Afternoon,Loyalty Program,1019,470.61,High Risk
+Cust_Od4Vvb,Trans_Uqqlph,4,109.43,Electronics,North America,0.24,8322.66,2020-02-21,2023-12-01,Winter,Afternoon,Email Campaign,1379,437.72,Low Risk
+Cust_D80Xfb,Trans_Hzw8Aq,10,88.35,Electronics,Europe,0.93,2588.72,2020-11-19,2023-06-04,Fall,Evening,Loyalty Program,927,883.5,High Risk
+Cust_Zp7Nkh,Trans_Ovbvvz,16,198.11,Clothing,South America,0.71,151.49,2020-10-13,2023-03-12,Spring,Evening,Discount,880,3169.76,High Risk
+Cust_Jxm5Bg,Trans_Rqtcp9,19,110.38,Home,North America,0.73,6708.65,2021-08-01,2023-11-15,Summer,Evening,Email Campaign,836,2097.22,High Risk
+Cust_Vp2Al9,Trans_K1D60X,4,181.8,Home,Europe,0.69,2853.83,2022-03-28,2023-08-09,Winter,Afternoon,Loyalty Program,499,727.2,High Risk
+Cust_3435F3,Trans_Anvas1,3,48.36,Sports,South America,0.0,5182.73,2022-07-29,2023-04-10,Spring,Evening,Loyalty Program,255,145.07999999999998,Low Risk
+Cust_6Nj1Jp,Trans_23Uflj,6,119.83,Home,Europe,0.07,1346.67,2020-02-19,2023-02-24,Winter,Morning,Discount,1101,718.98,Low Risk
+Cust_92Hupd,Trans_7G76Tf,1,167.77,Clothing,Europe,0.23,1583.43,2020-11-15,2023-03-29,Spring,Morning,Loyalty Program,864,167.77,Low Risk
+Cust_9Nrup5,Trans_9Pw2Xm,6,197.06,Electronics,North America,0.54,7176.49,2022-06-05,2023-06-26,Winter,Morning,Loyalty Program,386,1182.3600000000001,Medium Risk
+Cust_H2Btt3,Trans_5Ldmwb,1,50.85,Clothing,Europe,0.98,4446.57,2021-02-13,2023-11-15,Summer,Afternoon,Loyalty Program,1005,50.85,High Risk
+Cust_Nbrc2I,Trans_81Hrn7,14,199.1,Electronics,South America,0.9,7630.91,2021-09-23,2023-06-03,Winter,Afternoon,Email Campaign,618,2787.4,High Risk
+Cust_Ewgg4I,Trans_Rtetf9,9,72.94,Electronics,North America,0.55,2941.59,2020-08-03,2023-02-15,Fall,Evening,Discount,926,656.46,Medium Risk
+Cust_U3Qkw4,Trans_Vp9Gj7,5,188.54,Sports,North America,0.89,4411.59,2022-11-08,2023-07-27,Summer,Evening,Discount,261,942.6999999999999,High Risk
+Cust_Gw2924,Trans_Zu49Rc,2,76.76,Clothing,Asia,0.37,6824.93,2022-07-21,2023-01-09,Summer,Evening,Loyalty Program,172,153.52,Medium Risk
+Cust_B20Yu3,Trans_Aw8Or8,3,140.65,Home,Europe,0.06,8735.78,2022-01-15,2023-04-03,Fall,Afternoon,Discount,443,421.95000000000005,Low Risk
+Cust_Viuvfa,Trans_4Qb4G8,15,74.85,Electronics,Europe,0.94,4344.24,2020-05-25,2023-07-16,Spring,Afternoon,Discount,1147,1122.75,High Risk
+Cust_R3Qkrp,Trans_0Xw0Xl,3,125.05,Clothing,South America,0.94,856.45,2021-07-30,2023-02-12,Spring,Evening,Discount,562,375.15,High Risk
+Cust_Fmla0S,Trans_7T4Ccw,17,89.01,Home,Asia,0.46,2180.32,2021-08-21,2023-08-30,Spring,Evening,Email Campaign,739,1513.17,Medium Risk
+Cust_F4Olf7,Trans_B2Dtzi,1,183.85,Clothing,Asia,0.8,8777.25,2021-11-14,2023-04-25,Fall,Afternoon,Email Campaign,527,183.85,High Risk
+Cust_Ooyklw,Trans_Hyj5Vi,5,90.75,Electronics,South America,0.23,1809.76,2022-08-22,2023-08-29,Fall,Morning,Loyalty Program,372,453.75,Low Risk
+Cust_28Gskt,Trans_Mhuhyi,14,185.2,Sports,Europe,0.7,1705.8,2022-11-08,2023-05-13,Spring,Afternoon,Loyalty Program,186,2592.7999999999997,High Risk
+Cust_Iwcdg3,Trans_Aliudf,11,122.84,Home,Europe,0.45,4572.93,2021-03-09,2023-04-15,Spring,Afternoon,Discount,767,1351.24,Medium Risk
+Cust_R54Mru,Trans_H3Xt61,14,138.45,Electronics,South America,0.68,2568.97,2022-03-06,2023-11-10,Fall,Evening,Email Campaign,614,1938.2999999999997,High Risk
+Cust_69H950,Trans_681Xp4,15,147.54,Sports,Asia,0.58,8316.45,2022-12-15,2023-05-02,Spring,Evening,Email Campaign,138,2213.1,Medium Risk
+Cust_Gghdsw,Trans_O1D5Ci,1,106.53,Electronics,Asia,0.2,3457.82,2021-10-22,2023-12-29,Fall,Morning,Email Campaign,798,106.53,Low Risk
+Cust_Tlyltv,Trans_Vkadqr,14,124.22,Sports,Europe,0.52,8421.54,2021-07-16,2023-10-04,Spring,Afternoon,Email Campaign,810,1739.08,Medium Risk
+Cust_Eyahr1,Trans_Vedzeh,5,160.35,Electronics,Asia,0.74,5078.72,2020-08-16,2023-05-15,Winter,Afternoon,Loyalty Program,1002,801.75,High Risk
+Cust_Seb3C3,Trans_Mbsoil,16,109.27,Electronics,Europe,0.35,6190.91,2022-02-16,2023-04-18,Summer,Morning,Discount,426,1748.32,Medium Risk
+Cust_8Egxgv,Trans_Zuw4V6,15,26.83,Sports,North America,0.33,7704.87,2021-03-31,2023-06-07,Fall,Morning,Discount,798,402.45,Low Risk
+Cust_28Ucmc,Trans_Jjtvyh,1,185.67,Electronics,North America,0.63,5670.46,2021-11-17,2023-12-28,Spring,Evening,Discount,771,185.67,Medium Risk
+Cust_Ewa5Zk,Trans_A3Bexd,19,117.98,Sports,Asia,0.64,3340.24,2021-05-05,2023-07-18,Spring,Afternoon,Discount,804,2241.62,Medium Risk
+Cust_C9Crde,Trans_Cstt1K,5,53.49,Clothing,South America,0.9,1490.65,2021-01-06,2023-09-21,Spring,Evening,Email Campaign,988,267.45,High Risk
+Cust_34U9Ji,Trans_E2F5Le,13,145.28,Electronics,Asia,0.36,1286.91,2020-08-08,2023-08-29,Fall,Afternoon,Loyalty Program,1116,1888.64,Medium Risk
+Cust_Me4Vu8,Trans_Blh4K7,2,26.74,Home,North America,0.12,9488.37,2020-02-24,2023-11-22,Winter,Afternoon,Loyalty Program,1367,53.48,Low Risk
+Cust_Scun1J,Trans_4I1Dcb,14,182.07,Sports,North America,0.39,6897.36,2020-02-08,2023-06-16,Summer,Morning,Discount,1224,2548.98,Medium Risk
+Cust_9H70Lt,Trans_Carq6A,4,43.03,Electronics,South America,0.15,6008.77,2020-05-20,2023-12-03,Winter,Morning,Email Campaign,1292,172.12,Low Risk
+Cust_Onlwfu,Trans_Mbz5Nf,17,103.71,Sports,North America,0.35,6270.27,2022-12-07,2023-12-22,Summer,Evening,Discount,380,1763.07,Medium Risk
+Cust_G477Ct,Trans_Xbi907,8,37.99,Sports,Asia,0.09,6427.72,2021-03-21,2023-01-27,Summer,Afternoon,Email Campaign,677,303.92,Low Risk
+Cust_Y3Rjq5,Trans_4T8Exm,18,115.34,Clothing,Europe,0.28,1801.09,2020-03-02,2023-09-03,Fall,Afternoon,Discount,1280,2076.12,Low Risk
+Cust_Topjot,Trans_O74Qgg,3,47.6,Clothing,South America,0.39,4527.65,2020-06-19,2023-12-06,Fall,Morning,Discount,1265,142.8,Medium Risk
+Cust_V1N3Rx,Trans_Jto5P7,16,95.67,Home,Asia,0.7,9144.31,2022-03-29,2023-02-13,Summer,Afternoon,Discount,321,1530.72,High Risk
+Cust_7Da664,Trans_453Noo,16,85.95,Electronics,Asia,0.59,9507.61,2022-04-15,2023-01-10,Summer,Afternoon,Email Campaign,270,1375.2,Medium Risk
+Cust_120N3C,Trans_Lbic1A,1,39.93,Home,South America,0.12,6666.21,2021-12-03,2023-02-12,Summer,Evening,Discount,436,39.93,Low Risk
+Cust_Zk7673,Trans_Q8Jjap,6,51.63,Clothing,South America,0.56,9917.38,2020-02-05,2023-12-15,Winter,Morning,Loyalty Program,1409,309.78000000000003,Medium Risk
+Cust_A4Uei9,Trans_W6Osgo,11,149.52,Home,North America,0.08,6150.05,2021-08-29,2023-08-19,Summer,Morning,Email Campaign,720,1644.72,Low Risk
+Cust_Lg5Dvt,Trans_Tmdfg7,11,98.59,Sports,North America,0.58,6215.12,2020-01-01,2023-12-06,Winter,Afternoon,Email Campaign,1435,1084.49,Medium Risk
+Cust_4Y55Yf,Trans_3Fhica,15,63.73,Electronics,Asia,0.9,795.69,2020-04-07,2023-11-04,Summer,Evening,Email Campaign,1306,955.9499999999999,High Risk
+Cust_Mp2Lz8,Trans_Z0Jzo4,5,85.35,Home,South America,0.83,9429.52,2022-10-19,2023-05-28,Fall,Morning,Discount,221,426.75,High Risk
+Cust_K3A2Wy,Trans_Xxds03,15,197.72,Home,Europe,0.43,7744.77,2022-03-03,2023-12-18,Summer,Afternoon,Email Campaign,655,2965.8,Medium Risk
+Cust_8898U7,Trans_Dlqor4,8,146.36,Electronics,Asia,0.05,3735.41,2022-11-23,2023-12-24,Summer,Afternoon,Loyalty Program,396,1170.88,Low Risk
+Cust_1H6Vwz,Trans_Gmaogc,2,182.21,Home,Europe,0.45,9716.24,2021-05-19,2023-08-31,Spring,Afternoon,Discount,834,364.42,Medium Risk
+Cust_Wmzkui,Trans_Dmrnrw,6,118.44,Clothing,Europe,0.39,9949.79,2021-09-02,2023-02-27,Winter,Morning,Email Campaign,543,710.64,Medium Risk
+Cust_Mfxkhj,Trans_6Riop7,3,33.42,Sports,North America,0.42,3025.35,2020-11-22,2023-07-22,Winter,Evening,Loyalty Program,972,100.26,Medium Risk
+Cust_Z6Jhqh,Trans_91Nw7H,5,32.86,Sports,Europe,0.77,1237.78,2021-04-09,2023-02-19,Spring,Morning,Email Campaign,681,164.3,High Risk
+Cust_2Dcnb1,Trans_Ys7Ubx,6,61.07,Sports,Asia,0.06,2700.96,2020-06-09,2023-01-30,Spring,Afternoon,Loyalty Program,965,366.42,Low Risk
+Cust_Im6Ze0,Trans_Kbly3A,11,184.51,Sports,Asia,0.79,8353.81,2020-09-27,2023-06-25,Summer,Evening,Discount,1001,2029.61,High Risk
+Cust_M3Zsvv,Trans_P8Xfgf,17,182.71,Electronics,Europe,0.42,8704.73,2020-06-19,2023-03-20,Summer,Morning,Loyalty Program,1004,3106.07,Medium Risk
+Cust_6Xb8Iv,Trans_2Gcscu,5,124.63,Electronics,Asia,1.0,3554.05,2021-03-15,2023-04-18,Winter,Morning,Loyalty Program,764,623.15,High Risk
+Cust_Z0Q56T,Trans_Ld0K9K,6,22.63,Sports,Europe,0.4,287.65,2021-01-23,2023-06-29,Summer,Evening,Email Campaign,887,135.78,Medium Risk
+Cust_L6Pk87,Trans_A7Mavz,6,89.97,Clothing,Europe,0.16,3670.52,2020-12-23,2023-02-11,Spring,Afternoon,Discount,780,539.8199999999999,Low Risk
+Cust_Eatcc6,Trans_M1Hq9U,11,23.14,Sports,Asia,0.84,7500.28,2020-06-04,2023-01-12,Summer,Evening,Loyalty Program,952,254.54000000000002,High Risk
+Cust_Jieugx,Trans_Ezmtas,14,102.05,Sports,South America,0.72,9997.79,2022-03-31,2023-12-27,Summer,Evening,Loyalty Program,636,1428.7,High Risk
+Cust_Heuak5,Trans_S86Xot,15,67.18,Home,South America,0.37,4611.73,2020-12-29,2023-07-21,Fall,Evening,Loyalty Program,934,1007.7,Medium Risk
+Cust_42Sxoi,Trans_P2Jtkf,1,184.79,Clothing,Asia,0.43,9204.96,2020-04-16,2023-10-06,Spring,Evening,Email Campaign,1268,184.79,Medium Risk
+Cust_77Ruuc,Trans_Fuptjw,16,195.45,Home,North America,0.5,6731.38,2021-10-04,2023-05-21,Fall,Afternoon,Email Campaign,594,3127.2,Medium Risk
+Cust_H4Cz19,Trans_Ubl9Tv,16,39.83,Sports,South America,0.57,7104.1,2021-06-18,2023-04-23,Summer,Afternoon,Loyalty Program,674,637.28,Medium Risk
+Cust_5X62Jh,Trans_V8Ny2M,3,135.97,Home,South America,0.88,5175.03,2022-01-31,2023-01-20,Winter,Morning,Email Campaign,354,407.90999999999997,High Risk
+Cust_Cr3O9U,Trans_Woj8W8,13,67.96,Electronics,Asia,0.12,1728.03,2022-07-06,2023-11-13,Summer,Evening,Discount,495,883.4799999999999,Low Risk
+Cust_L4J6Mr,Trans_8M8K3Z,13,149.52,Home,Asia,0.52,597.54,2021-10-16,2023-11-01,Fall,Afternoon,Email Campaign,746,1943.7600000000002,Medium Risk
+Cust_P5Ozsc,Trans_P6Ufn3,14,54.93,Home,South America,0.11,3894.74,2020-11-13,2023-12-07,Winter,Morning,Email Campaign,1119,769.02,Low Risk
+Cust_Or89Ij,Trans_Mdkniz,19,87.69,Clothing,Asia,0.97,8943.21,2021-11-10,2023-10-16,Winter,Afternoon,Email Campaign,705,1666.11,High Risk
+Cust_P15Jxy,Trans_Qgzvoa,2,176.23,Sports,North America,0.2,1488.34,2020-04-14,2023-06-25,Summer,Evening,Loyalty Program,1167,352.46,Low Risk
+Cust_Uybcw0,Trans_Qgo9Yu,17,60.27,Sports,Europe,0.01,5242.42,2020-04-26,2023-09-07,Summer,Afternoon,Discount,1229,1024.5900000000001,Low Risk
+Cust_D9Zow8,Trans_5Xmmef,2,62.56,Sports,North America,0.59,2512.53,2021-05-10,2023-05-30,Winter,Afternoon,Email Campaign,750,125.12,Medium Risk
+Cust_V6Ahk3,Trans_68Swa9,10,120.07,Clothing,South America,0.85,5799.47,2020-07-24,2023-12-18,Fall,Afternoon,Discount,1242,1200.6999999999998,High Risk
+Cust_Wij0Bi,Trans_9Moo3Q,17,22.07,Sports,North America,0.12,5616.64,2020-03-08,2023-10-22,Fall,Afternoon,Discount,1323,375.19,Low Risk
+Cust_S5Fedp,Trans_Qjob1N,8,96.2,Home,South America,0.29,5921.5,2020-12-22,2023-05-30,Summer,Morning,Email Campaign,889,769.6,Low Risk
+Cust_G81Rjy,Trans_Cm74X8,12,21.35,Clothing,Europe,0.59,1927.38,2020-01-11,2023-03-07,Spring,Afternoon,Loyalty Program,1151,256.20000000000005,Medium Risk
+Cust_39Y8Pe,Trans_68Bzda,6,177.14,Electronics,Asia,0.26,6182.7,2021-11-16,2023-08-10,Fall,Afternoon,Email Campaign,632,1062.84,Low Risk
+Cust_J822Am,Trans_43W0Lb,19,105.14,Sports,North America,0.35,3797.57,2021-07-29,2023-09-19,Fall,Morning,Discount,782,1997.66,Medium Risk
+Cust_4Vmds8,Trans_Mva7Bt,12,159.88,Sports,North America,0.18,5477.89,2021-03-21,2023-04-10,Summer,Morning,Email Campaign,750,1918.56,Low Risk
+Cust_Eig7Y1,Trans_05T23O,14,81.95,Electronics,North America,0.82,2191.48,2020-05-05,2023-10-26,Winter,Morning,Discount,1269,1147.3,High Risk
+Cust_7Xzgsu,Trans_6Lnh5R,17,186.31,Electronics,South America,0.78,9841.44,2020-11-27,2023-04-16,Winter,Afternoon,Loyalty Program,870,3167.27,High Risk
+Cust_74X8Le,Trans_Vcennn,1,146.5,Sports,Europe,0.55,8918.35,2022-11-13,2023-08-29,Summer,Morning,Discount,289,146.5,Medium Risk
+Cust_9Txokv,Trans_Gtpccm,10,164.72,Clothing,Asia,0.74,5893.33,2020-04-23,2023-04-02,Fall,Morning,Loyalty Program,1074,1647.2,High Risk
+Cust_Tmvfdi,Trans_Lfexpp,15,72.73,Electronics,Asia,0.57,4741.85,2022-03-14,2023-09-15,Spring,Afternoon,Loyalty Program,550,1090.95,Medium Risk
+Cust_L8Ia3L,Trans_Tl2Fks,19,32.98,Clothing,North America,0.6,2099.65,2022-10-14,2023-08-11,Spring,Afternoon,Loyalty Program,301,626.6199999999999,Medium Risk
+Cust_Sqhmvc,Trans_8Ctt1I,13,115.98,Electronics,South America,0.18,2974.07,2022-03-11,2023-09-05,Fall,Evening,Loyalty Program,543,1507.74,Low Risk
+Cust_Mca5Hi,Trans_Iwwn5G,11,101.55,Electronics,Europe,0.9,6954.76,2020-04-25,2023-09-01,Winter,Evening,Email Campaign,1224,1117.05,High Risk
+Cust_Y79Ryj,Trans_1Uz2F8,1,65.85,Sports,North America,0.33,9952.75,2021-01-04,2023-11-20,Summer,Afternoon,Loyalty Program,1050,65.85,Low Risk
+Cust_Dmx1Sh,Trans_Mfivko,6,143.67,Electronics,South America,0.09,3138.53,2020-09-09,2023-10-09,Fall,Evening,Loyalty Program,1125,862.02,Low Risk
+Cust_Fwhc1T,Trans_Lw8Xoc,19,78.44,Electronics,Asia,0.89,6387.62,2020-04-28,2023-09-06,Summer,Evening,Email Campaign,1226,1490.36,High Risk
+Cust_T64Wno,Trans_Qgbuuq,16,176.91,Clothing,North America,0.29,3730.94,2022-06-06,2023-06-23,Winter,Afternoon,Discount,382,2830.56,Low Risk
+Cust_Mrdbpg,Trans_Qjl4Xi,3,185.86,Sports,South America,1.0,4689.05,2021-11-30,2023-12-18,Fall,Morning,Loyalty Program,748,557.58,High Risk
+Cust_Rk22Se,Trans_4Bip95,9,188.79,Clothing,South America,0.09,2353.06,2022-08-08,2023-06-21,Fall,Afternoon,Loyalty Program,317,1699.11,Low Risk
+Cust_Ixo6Eu,Trans_Tp47Yp,6,77.01,Sports,South America,0.23,7749.76,2021-04-20,2023-04-14,Spring,Afternoon,Email Campaign,724,462.06000000000006,Low Risk
+Cust_75A5U5,Trans_3Usr1W,4,101.76,Electronics,Asia,0.76,9938.6,2022-12-16,2023-05-23,Winter,Afternoon,Email Campaign,158,407.04,High Risk
+Cust_Otddg6,Trans_3C4Jbh,15,35.83,Sports,North America,0.72,2260.61,2022-05-04,2023-09-28,Fall,Afternoon,Discount,512,537.4499999999999,High Risk
+Cust_Ikdxwb,Trans_16P9Wm,3,196.22,Home,Europe,0.37,4057.29,2022-04-24,2023-01-12,Fall,Afternoon,Email Campaign,263,588.66,Medium Risk
+Cust_Rlsawv,Trans_Vp0Opv,12,108.27,Clothing,Asia,0.8,5832.83,2022-12-17,2023-03-09,Summer,Afternoon,Email Campaign,82,1299.24,High Risk
+Cust_Hp24Pz,Trans_3J36Du,12,32.2,Clothing,Asia,0.82,4307.65,2021-05-04,2023-09-05,Summer,Morning,Discount,854,386.40000000000003,High Risk
+Cust_Kg1145,Trans_Iq118W,1,65.77,Clothing,Asia,0.18,2588.82,2020-09-14,2023-02-21,Fall,Morning,Loyalty Program,890,65.77,Low Risk
+Cust_0W10Xo,Trans_Gevwbc,1,125.57,Home,South America,0.03,8770.7,2020-07-24,2023-07-15,Summer,Morning,Email Campaign,1086,125.57,Low Risk
+Cust_N8Xd4A,Trans_Yi8Ggk,7,135.96,Clothing,Asia,0.08,9712.17,2022-09-26,2023-12-20,Fall,Evening,Discount,450,951.72,Low Risk
+Cust_23P2Zd,Trans_Kbxq7T,3,49.01,Clothing,South America,0.17,1189.67,2020-11-23,2023-08-04,Summer,Afternoon,Discount,984,147.03,Low Risk
+Cust_Qj5Bpj,Trans_L0Mlfh,8,174.83,Home,Asia,0.1,2179.68,2022-01-10,2023-10-21,Summer,Evening,Email Campaign,649,1398.64,Low Risk
+Cust_Yh6Oqr,Trans_Jiege9,16,64.45,Home,South America,0.87,9860.35,2021-09-05,2023-05-13,Winter,Morning,Loyalty Program,615,1031.2,High Risk
+Cust_8Mdnsr,Trans_67S9Cl,14,31.51,Clothing,North America,0.84,9167.43,2021-03-23,2023-11-09,Fall,Evening,Discount,961,441.14000000000004,High Risk
+Cust_Csg0Mf,Trans_Dxph0O,12,102.02,Home,South America,0.87,4855.5,2022-05-23,2023-10-25,Summer,Evening,Loyalty Program,520,1224.24,High Risk
+Cust_Yiro2O,Trans_Iuf770,15,59.03,Clothing,Europe,0.95,3311.69,2022-09-24,2023-06-20,Spring,Afternoon,Discount,269,885.45,High Risk
+Cust_J4U0Ec,Trans_783Cee,11,84.05,Sports,South America,0.96,5141.56,2020-07-18,2023-06-16,Winter,Morning,Email Campaign,1063,924.55,High Risk
+Cust_A8W1H2,Trans_3K0Kaq,11,44.14,Sports,Europe,0.56,7950.11,2021-01-29,2023-05-30,Spring,Afternoon,Email Campaign,851,485.54,Medium Risk
+Cust_Dvfbp1,Trans_B7Uot1,7,21.75,Home,Asia,0.34,1459.55,2020-05-27,2023-04-05,Spring,Afternoon,Loyalty Program,1043,152.25,Medium Risk
+Cust_5Jeo7Z,Trans_Mzvqki,2,97.89,Clothing,Europe,0.7,8290.17,2020-09-05,2023-05-04,Fall,Evening,Loyalty Program,971,195.78,High Risk
+Cust_3Qij1H,Trans_X12Wpd,17,162.45,Sports,Asia,0.13,6239.46,2022-11-16,2023-09-03,Winter,Evening,Email Campaign,291,2761.6499999999996,Low Risk
+Cust_Y3Quad,Trans_71Q4Sw,12,44.15,Clothing,Europe,0.16,8550.68,2022-12-17,2023-08-21,Spring,Evening,Email Campaign,247,529.8,Low Risk
+Cust_Yqhz9L,Trans_Y3Qtgo,1,59.95,Home,Europe,0.73,7813.02,2020-08-27,2023-11-20,Fall,Morning,Loyalty Program,1180,59.95,High Risk
+Cust_3Xhr1E,Trans_2Rvp8S,7,146.9,Clothing,Europe,0.06,7982.33,2021-06-08,2023-05-08,Fall,Afternoon,Discount,699,1028.3,Low Risk
+Cust_34Rcsj,Trans_04Nnp4,11,147.87,Sports,Europe,0.93,345.78,2022-07-17,2023-10-21,Summer,Morning,Email Campaign,461,1626.5700000000002,High Risk
+Cust_Hvpdod,Trans_Xhjftl,3,173.93,Sports,Europe,0.36,8697.3,2021-07-09,2023-07-10,Spring,Evening,Loyalty Program,731,521.79,Medium Risk
+Cust_Mob5Dk,Trans_Z3Tfmx,7,38.41,Electronics,South America,0.58,2871.59,2021-08-30,2023-09-03,Winter,Morning,Loyalty Program,734,268.87,Medium Risk
+Cust_1X0Dtp,Trans_C1N5Iq,3,35.03,Sports,South America,0.0,6210.04,2021-04-18,2023-07-20,Summer,Afternoon,Email Campaign,823,105.09,Low Risk
+Cust_5Dda83,Trans_Vc3Fcf,1,62.17,Sports,Asia,0.8,1919.5,2021-12-20,2023-05-30,Spring,Afternoon,Loyalty Program,526,62.17,High Risk
+Cust_Rh7Qfq,Trans_1Ebmbi,4,198.5,Home,North America,0.38,2196.46,2021-02-04,2023-12-30,Summer,Evening,Discount,1059,794.0,Medium Risk
+Cust_Flqtmn,Trans_A7Tgq2,8,57.75,Sports,South America,0.34,997.03,2021-03-20,2023-12-23,Summer,Morning,Loyalty Program,1008,462.0,Medium Risk
+Cust_Hyt0Cw,Trans_Gsu1Zh,10,158.75,Home,Asia,0.83,5952.27,2022-03-27,2023-12-17,Winter,Morning,Discount,630,1587.5,High Risk
+Cust_Eazkjh,Trans_Qo63D0,14,81.57,Electronics,Asia,0.34,5692.35,2020-03-07,2023-06-01,Fall,Morning,Email Campaign,1181,1141.98,Medium Risk
+Cust_Axex1P,Trans_V8Zia1,4,85.73,Electronics,North America,0.53,1376.21,2021-05-06,2023-03-31,Spring,Morning,Loyalty Program,694,342.92,Medium Risk
+Cust_Esrww7,Trans_4919Vv,10,65.21,Clothing,North America,0.43,4541.64,2020-01-29,2023-08-13,Fall,Evening,Email Campaign,1292,652.0999999999999,Medium Risk
+Cust_Xht29I,Trans_F0He2U,9,26.89,Sports,North America,0.23,9735.42,2020-03-03,2023-07-26,Summer,Evening,Discount,1240,242.01,Low Risk
+Cust_7Vhsya,Trans_Ewwrr2,3,179.98,Electronics,South America,0.31,3787.71,2020-12-12,2023-06-21,Fall,Evening,Discount,921,539.9399999999999,Low Risk
+Cust_Y14S9K,Trans_R2Xbu5,11,41.85,Electronics,Europe,0.66,4018.83,2020-08-30,2023-12-05,Summer,Evening,Email Campaign,1192,460.35,Medium Risk
+Cust_Tx35E1,Trans_Hnleht,17,52.33,Home,Asia,0.56,9533.97,2020-03-28,2023-01-13,Winter,Evening,Email Campaign,1021,889.61,Medium Risk
+Cust_Lh772O,Trans_A9J74A,18,123.07,Sports,North America,0.49,8625.48,2022-07-26,2023-12-11,Winter,Morning,Discount,503,2215.2599999999998,Medium Risk
+Cust_Iuu4W0,Trans_Tiw1Jm,6,177.24,Sports,North America,0.04,5893.63,2021-07-19,2023-01-23,Fall,Morning,Loyalty Program,553,1063.44,Low Risk
+Cust_Skw73E,Trans_58J0Ma,2,74.9,Electronics,Asia,0.03,1221.48,2022-12-31,2023-05-29,Summer,Afternoon,Loyalty Program,149,149.8,Low Risk
+Cust_Nek6Zy,Trans_I20Ot1,15,92.37,Home,South America,0.98,6253.95,2021-08-29,2023-03-29,Summer,Evening,Email Campaign,577,1385.5500000000002,High Risk
+Cust_P29Hzz,Trans_P65Avq,15,167.29,Sports,South America,0.72,5607.93,2020-12-05,2023-05-11,Summer,Morning,Discount,887,2509.35,High Risk
+Cust_B94Xwm,Trans_1Rqoce,10,98.8,Home,North America,0.05,882.18,2021-09-28,2023-04-01,Summer,Evening,Loyalty Program,550,988.0,Low Risk
+Cust_Aybfbf,Trans_W7X31O,13,66.02,Sports,South America,0.91,2634.86,2021-05-26,2023-05-18,Spring,Morning,Discount,722,858.26,High Risk
+Cust_Fu6Jpd,Trans_7F9Xx6,16,133.48,Home,South America,0.21,2060.27,2022-02-14,2023-01-13,Winter,Morning,Email Campaign,333,2135.68,Low Risk
+Cust_Mg29Ps,Trans_W54J49,16,30.0,Clothing,Europe,0.36,6971.99,2020-03-30,2023-11-15,Fall,Evening,Discount,1325,480.0,Medium Risk
+Cust_Vndyze,Trans_X7X0Sp,7,116.41,Clothing,South America,0.06,9013.57,2020-10-27,2023-07-03,Summer,Morning,Discount,979,814.87,Low Risk
+Cust_L2Qpio,Trans_Zwxgf6,9,124.44,Clothing,Asia,0.52,7925.13,2022-03-10,2023-06-18,Fall,Morning,Email Campaign,465,1119.96,Medium Risk
+Cust_C00T5W,Trans_Oi5Bk1,12,198.44,Sports,Europe,0.18,6594.53,2022-07-16,2023-10-03,Spring,Afternoon,Discount,444,2381.2799999999997,Low Risk
+Cust_J12Eoa,Trans_M5Fc9P,8,175.63,Electronics,South America,0.75,7718.45,2022-10-19,2023-05-26,Spring,Afternoon,Discount,219,1405.04,High Risk
+Cust_T6Gc1L,Trans_00Mqts,10,137.62,Electronics,North America,0.93,1252.33,2022-01-31,2023-12-05,Spring,Afternoon,Discount,673,1376.2,High Risk
+Cust_Ux9Ys8,Trans_Rby2T4,6,192.54,Electronics,South America,0.75,6100.58,2021-08-13,2023-03-07,Winter,Morning,Discount,571,1155.24,High Risk
+Cust_6Betrx,Trans_Trrtmk,15,84.65,Sports,Europe,0.24,6561.17,2022-12-12,2023-09-04,Summer,Evening,Discount,266,1269.75,Low Risk
+Cust_Ivdybw,Trans_Of1Iru,10,54.54,Electronics,Asia,0.08,2215.44,2021-02-10,2023-03-30,Winter,Evening,Loyalty Program,778,545.4,Low Risk
+Cust_Roi52I,Trans_Nqd84G,5,41.94,Clothing,North America,0.8,8713.75,2021-04-23,2023-07-03,Spring,Evening,Email Campaign,801,209.7,High Risk
+Cust_X7Q9Qa,Trans_Smun3M,19,130.76,Clothing,Asia,0.82,3672.24,2021-02-09,2023-04-07,Fall,Afternoon,Discount,787,2484.4399999999996,High Risk
+Cust_Ez318B,Trans_R4Q918,3,30.21,Sports,Europe,0.34,6312.92,2022-11-19,2023-10-26,Summer,Morning,Loyalty Program,341,90.63,Medium Risk
+Cust_6Nsbw4,Trans_G4C5Yq,17,48.91,Home,North America,0.42,5990.11,2022-12-31,2023-11-10,Winter,Afternoon,Loyalty Program,314,831.4699999999999,Medium Risk
+Cust_Ut3Hnx,Trans_165Udn,6,136.69,Home,South America,0.92,6480.73,2020-01-05,2023-09-29,Winter,Evening,Loyalty Program,1363,820.14,High Risk
+Cust_Cvgw0P,Trans_Sxwpsy,7,22.32,Electronics,North America,0.1,7614.63,2021-09-29,2023-04-16,Winter,Evening,Email Campaign,564,156.24,Low Risk
+Cust_S7Sxml,Trans_5Y43Of,8,150.15,Sports,Europe,0.93,5871.83,2021-03-21,2023-10-08,Fall,Evening,Discount,931,1201.2,High Risk
+Cust_8Blikz,Trans_W1Azrm,12,123.87,Clothing,North America,0.37,9177.41,2020-12-16,2023-07-30,Spring,Afternoon,Email Campaign,956,1486.44,Medium Risk
+Cust_Ek69Ip,Trans_9Eoi5A,19,28.83,Home,South America,0.05,614.56,2022-03-02,2023-01-15,Winter,Morning,Discount,319,547.77,Low Risk
+Cust_8Mww51,Trans_Ctxkgl,4,145.99,Clothing,South America,0.71,7866.9,2021-01-26,2023-07-04,Fall,Afternoon,Discount,889,583.96,High Risk
+Cust_Cykzza,Trans_Mofqrq,10,20.35,Home,Europe,0.79,9144.57,2022-06-08,2023-02-01,Fall,Morning,Discount,238,203.5,High Risk
+Cust_U21Sn8,Trans_8W4Ue8,10,35.02,Clothing,North America,0.73,6912.55,2021-11-28,2023-04-16,Summer,Evening,Email Campaign,504,350.20000000000005,High Risk
+Cust_Hw8Fpa,Trans_O50Ui4,18,131.14,Sports,North America,0.02,2028.89,2021-03-20,2023-08-30,Fall,Evening,Email Campaign,893,2360.5199999999995,Low Risk
+Cust_Kgiju8,Trans_5G63Dx,13,75.54,Sports,Europe,0.26,5846.33,2021-10-16,2023-01-29,Winter,Evening,Email Campaign,470,982.0200000000001,Low Risk
+Cust_H0Vsmo,Trans_5T2Uje,3,182.06,Home,North America,0.38,191.01,2022-05-03,2023-06-14,Winter,Afternoon,Email Campaign,407,546.1800000000001,Medium Risk
+Cust_6F00U0,Trans_Rzxn64,3,81.25,Clothing,South America,0.63,6640.61,2021-04-11,2023-04-06,Summer,Afternoon,Email Campaign,725,243.75,Medium Risk
+Cust_8Uyrkv,Trans_Bmixc3,8,189.69,Home,North America,0.38,5921.65,2020-08-20,2023-08-03,Spring,Evening,Discount,1078,1517.52,Medium Risk
+Cust_Sntdyc,Trans_Lrluqm,8,23.64,Clothing,Europe,0.63,5520.37,2020-03-06,2023-12-17,Spring,Evening,Loyalty Program,1381,189.12,Medium Risk
+Cust_Zpet6K,Trans_Jezgbu,3,110.52,Clothing,North America,0.48,4276.09,2021-08-23,2023-05-14,Winter,Evening,Email Campaign,629,331.56,Medium Risk
+Cust_Clzd1B,Trans_92Phpf,4,117.32,Electronics,North America,0.52,7557.83,2020-12-29,2023-03-30,Spring,Evening,Discount,821,469.28,Medium Risk
+Cust_V44Jow,Trans_Akdzp9,4,65.16,Clothing,North America,0.58,8055.64,2022-08-07,2023-11-27,Fall,Evening,Email Campaign,477,260.64,Medium Risk
+Cust_W58Ok3,Trans_Ngk3H1,6,124.36,Clothing,North America,0.31,5189.86,2021-02-03,2023-10-13,Summer,Evening,Email Campaign,982,746.16,Low Risk
+Cust_S7M9Ib,Trans_0Kp0D5,11,146.13,Electronics,North America,0.21,8679.11,2022-06-07,2023-02-13,Fall,Afternoon,Email Campaign,251,1607.4299999999998,Low Risk
+Cust_M2Djgg,Trans_S9Kg7D,10,86.59,Sports,North America,0.62,5069.04,2021-11-21,2023-01-23,Winter,Evening,Email Campaign,428,865.9000000000001,Medium Risk
+Cust_Ynntx3,Trans_6L9Mkg,10,53.91,Electronics,South America,0.3,2273.44,2020-08-14,2023-07-08,Winter,Afternoon,Email Campaign,1058,539.0999999999999,Low Risk
+Cust_L9Hhdq,Trans_Hp2Ui4,9,166.42,Home,South America,0.05,8567.89,2020-06-24,2023-09-04,Fall,Afternoon,Loyalty Program,1167,1497.78,Low Risk
+Cust_0Eplyj,Trans_C9Tq6F,15,188.44,Electronics,South America,0.63,3744.47,2020-09-11,2023-03-20,Fall,Evening,Discount,920,2826.6,Medium Risk
+Cust_4Ux15J,Trans_Ce0Vwz,11,135.68,Clothing,Europe,0.57,7376.37,2020-03-30,2023-10-17,Fall,Afternoon,Loyalty Program,1296,1492.48,Medium Risk
+Cust_Mk73Hx,Trans_Jifvjk,6,95.78,Electronics,South America,0.11,5283.85,2021-03-01,2023-01-19,Summer,Morning,Discount,689,574.6800000000001,Low Risk
+Cust_6H2Vbb,Trans_Zq5Ojk,6,147.99,Home,South America,0.33,3228.24,2021-04-27,2023-03-25,Summer,Morning,Loyalty Program,697,887.94,Low Risk
+Cust_8Qeb6T,Trans_C44I6G,8,82.75,Sports,South America,0.57,583.5,2021-11-04,2023-06-23,Summer,Afternoon,Email Campaign,596,662.0,Medium Risk
+Cust_Add3Gs,Trans_S1Ccni,1,80.45,Clothing,South America,0.19,9965.97,2022-04-29,2023-09-01,Spring,Afternoon,Loyalty Program,490,80.45,Low Risk
+Cust_U53Mdj,Trans_1H7F9I,1,138.6,Clothing,Asia,0.55,372.21,2022-02-04,2023-09-25,Spring,Afternoon,Loyalty Program,598,138.6,Medium Risk
+Cust_Pt7Kng,Trans_Vk2Up6,12,102.62,Electronics,Asia,0.8,1356.42,2020-02-21,2023-10-02,Spring,Afternoon,Email Campaign,1319,1231.44,High Risk
+Cust_Wa3Exg,Trans_22Hm0T,6,62.93,Sports,Asia,0.11,9650.24,2021-12-13,2023-06-29,Spring,Afternoon,Email Campaign,563,377.58,Low Risk
+Cust_Vi5O29,Trans_B1Yhu3,4,79.62,Sports,Asia,0.63,419.29,2022-05-07,2023-03-06,Winter,Morning,Loyalty Program,303,318.48,Medium Risk
+Cust_3Mykcl,Trans_Dt7V5X,6,100.84,Home,Asia,0.28,6157.31,2022-05-05,2023-03-29,Fall,Morning,Discount,328,605.04,Low Risk
+Cust_9Vnvhu,Trans_3Wlij0,10,185.41,Electronics,North America,0.54,236.97,2021-08-26,2023-10-14,Fall,Evening,Loyalty Program,779,1854.1,Medium Risk
+Cust_2E78Zn,Trans_X5Rshp,17,158.9,Electronics,Asia,0.39,4749.31,2020-08-02,2023-08-12,Fall,Afternoon,Email Campaign,1105,2701.3,Medium Risk
+Cust_X09Npb,Trans_Oo0Dah,14,122.4,Clothing,Europe,0.7,9741.79,2021-09-28,2023-09-22,Summer,Afternoon,Discount,724,1713.6000000000001,High Risk
+Cust_Qlq8Lt,Trans_Kx5Eom,8,121.59,Sports,Europe,0.02,1502.78,2021-08-30,2023-07-24,Winter,Morning,Discount,693,972.72,Low Risk
+Cust_Nqxy9J,Trans_M3Zrkv,19,128.39,Sports,Asia,1.0,4583.72,2022-10-13,2023-04-06,Winter,Afternoon,Discount,175,2439.41,High Risk
+Cust_Bfumyu,Trans_8S90Ms,11,45.43,Sports,North America,0.4,8924.49,2022-01-28,2023-03-23,Spring,Morning,Loyalty Program,419,499.73,Medium Risk
+Cust_6K2Eud,Trans_Nq35K0,5,99.16,Electronics,South America,0.22,157.77,2021-05-23,2023-09-11,Winter,Evening,Discount,841,495.79999999999995,Low Risk
+Cust_74Vior,Trans_H4Opmb,16,76.9,Electronics,Europe,0.05,4359.55,2022-06-04,2023-07-31,Summer,Evening,Loyalty Program,422,1230.4,Low Risk
+Cust_8142P9,Trans_99Oyg5,8,115.42,Sports,South America,0.25,8234.05,2022-08-26,2023-04-05,Fall,Afternoon,Discount,222,923.36,Low Risk
+Cust_Hu9Zof,Trans_Aa29Tb,4,70.2,Home,Europe,0.61,9076.67,2021-11-22,2023-11-19,Summer,Morning,Discount,727,280.8,Medium Risk
+Cust_D9273K,Trans_Cjvem6,3,72.04,Home,Europe,0.31,2315.61,2020-05-07,2023-10-23,Fall,Morning,Discount,1264,216.12,Low Risk
+Cust_A9E2Cm,Trans_Ezgmxi,6,106.56,Clothing,Europe,0.46,3790.95,2022-06-05,2023-04-08,Winter,Evening,Email Campaign,307,639.36,Medium Risk
+Cust_2914Et,Trans_Hv36Cm,12,93.33,Electronics,Europe,0.06,2509.35,2021-03-25,2023-11-22,Spring,Afternoon,Discount,972,1119.96,Low Risk
+Cust_6O50Qw,Trans_29Ned6,1,57.21,Sports,North America,0.69,1482.62,2022-09-01,2023-03-18,Spring,Morning,Discount,198,57.21,High Risk
+Cust_Q0Iz7B,Trans_Nwbys9,3,38.89,Home,North America,0.92,3088.12,2021-09-22,2023-08-30,Spring,Evening,Email Campaign,707,116.67,High Risk
+Cust_8Yu7At,Trans_E9O4Z4,3,175.2,Home,South America,0.38,1972.06,2022-12-11,2023-11-12,Fall,Morning,Email Campaign,336,525.5999999999999,Medium Risk
+Cust_85180X,Trans_S4In7H,2,110.3,Home,Asia,0.14,527.96,2020-03-08,2023-10-13,Spring,Evening,Email Campaign,1314,220.6,Low Risk
+Cust_A8Kujq,Trans_K8Cib8,15,72.59,Electronics,Europe,0.43,6891.21,2022-02-26,2023-06-22,Winter,Morning,Email Campaign,481,1088.8500000000001,Medium Risk
+Cust_Dlj8Gd,Trans_Hsb89Q,7,168.13,Clothing,North America,0.03,4903.68,2021-10-04,2023-08-15,Summer,Evening,Discount,680,1176.9099999999999,Low Risk
+Cust_N0A159,Trans_G8N1Kd,2,126.03,Electronics,Asia,0.16,1528.2,2022-12-31,2023-02-11,Summer,Afternoon,Discount,42,252.06,Low Risk
+Cust_Akkpsh,Trans_X1Agb3,19,166.33,Home,Asia,0.56,7037.71,2021-07-17,2023-02-12,Fall,Evening,Discount,575,3160.2700000000004,Medium Risk
+Cust_626Vj1,Trans_Sejdpf,7,47.9,Home,Europe,0.45,7516.5,2022-04-18,2023-08-23,Summer,Afternoon,Email Campaign,492,335.3,Medium Risk
+Cust_Sqwwwa,Trans_N5N9Pm,10,146.45,Clothing,North America,0.53,6990.91,2020-03-09,2023-02-01,Spring,Morning,Email Campaign,1059,1464.5,Medium Risk
+Cust_5I7Ciw,Trans_6Fzqt7,1,148.92,Home,North America,0.44,5487.47,2020-08-14,2023-12-07,Summer,Morning,Loyalty Program,1210,148.92,Medium Risk
+Cust_Iwi2Ao,Trans_M17Xs3,8,196.15,Home,Asia,0.66,8108.26,2022-12-09,2023-03-25,Winter,Evening,Discount,106,1569.2,Medium Risk
+Cust_Wzoa00,Trans_6K9Que,13,198.3,Electronics,Asia,0.04,825.63,2020-05-11,2023-11-08,Fall,Evening,Loyalty Program,1276,2577.9,Low Risk
+Cust_33Zqyo,Trans_De3Pws,14,147.34,Clothing,Asia,0.28,2457.08,2022-06-11,2023-11-20,Summer,Afternoon,Loyalty Program,527,2062.76,Low Risk
+Cust_12Ynqz,Trans_Dziwzj,3,171.74,Sports,South America,0.42,8484.32,2020-11-10,2023-09-08,Summer,Afternoon,Discount,1032,515.22,Medium Risk
+Cust_1N8E7L,Trans_86Qli5,15,79.73,Clothing,South America,0.24,7081.88,2021-03-03,2023-03-31,Spring,Evening,Email Campaign,758,1195.95,Low Risk
+Cust_Wkg8Ux,Trans_Jcquz2,14,124.83,Clothing,South America,0.04,5728.83,2021-03-25,2023-03-03,Spring,Morning,Loyalty Program,708,1747.62,Low Risk
+Cust_Qhdooe,Trans_Ok67Yb,1,160.04,Home,Europe,0.35,3919.44,2021-06-03,2023-02-11,Winter,Afternoon,Email Campaign,618,160.04,Medium Risk
+Cust_G2Pm4J,Trans_Bxrpfs,11,127.6,Home,South America,0.5,4639.31,2021-03-08,2023-10-30,Spring,Evening,Discount,966,1403.6,Medium Risk
+Cust_V0Umck,Trans_Auc7R8,7,157.81,Clothing,North America,0.83,2116.87,2022-08-07,2023-01-10,Summer,Morning,Loyalty Program,156,1104.67,High Risk
+Cust_4Eebo0,Trans_9Ogvo4,8,118.66,Clothing,Europe,0.7,9227.5,2021-05-14,2023-10-31,Winter,Morning,Loyalty Program,900,949.28,High Risk
+Cust_3Aa4G2,Trans_Uchap2,5,135.06,Home,North America,0.3,6323.05,2022-10-17,2023-08-14,Summer,Evening,Email Campaign,301,675.3,Low Risk
+Cust_9Im3Mk,Trans_Shyqs7,14,32.29,Sports,Europe,0.7,157.41,2022-09-15,2023-07-03,Spring,Morning,Discount,291,452.06,High Risk
+Cust_Vw2B0N,Trans_W552Yq,18,37.17,Clothing,North America,0.26,4416.97,2020-06-12,2023-08-08,Summer,Afternoon,Email Campaign,1152,669.0600000000001,Low Risk
+Cust_Eszymt,Trans_9P94Mz,7,59.58,Clothing,Europe,0.48,2836.69,2022-04-12,2023-06-02,Fall,Evening,Email Campaign,416,417.06,Medium Risk
+Cust_8G3O3S,Trans_Lh0Hpp,1,163.85,Home,Asia,0.92,6949.6,2022-10-31,2023-04-20,Spring,Evening,Email Campaign,171,163.85,High Risk
+Cust_Ogv85Z,Trans_Zwhw56,15,42.55,Home,Asia,0.71,4230.26,2021-12-05,2023-10-20,Fall,Evening,Discount,684,638.25,High Risk
+Cust_Tlo51P,Trans_7Soayv,18,63.71,Electronics,North America,0.52,460.11,2022-12-25,2023-01-13,Winter,Evening,Loyalty Program,19,1146.78,Medium Risk
+Cust_Zg8Gzs,Trans_Zj2W9D,5,98.53,Sports,Asia,0.97,3134.49,2022-03-22,2023-07-31,Spring,Evening,Discount,496,492.65,High Risk
+Cust_9S0R6U,Trans_Lrc4Pr,17,24.61,Sports,Europe,0.82,1063.82,2022-08-21,2023-07-11,Spring,Afternoon,Email Campaign,324,418.37,High Risk
+Cust_75Pqq0,Trans_Zbnsvk,12,94.59,Clothing,South America,0.35,4802.02,2022-08-01,2023-04-10,Summer,Morning,Discount,252,1135.08,Medium Risk
+Cust_Bs6Dqb,Trans_W301Vl,16,163.73,Clothing,South America,0.48,3834.03,2021-04-23,2023-04-23,Summer,Morning,Discount,730,2619.68,Medium Risk
+Cust_Lois22,Trans_Tlftsx,12,95.45,Home,Asia,0.24,3261.14,2021-08-06,2023-03-15,Summer,Evening,Loyalty Program,586,1145.4,Low Risk
+Cust_6Tbbwn,Trans_5T43Dy,18,25.94,Sports,Europe,0.38,6227.88,2021-09-13,2023-12-11,Summer,Afternoon,Discount,819,466.92,Medium Risk
+Cust_Cv01Q9,Trans_8Nnk17,2,86.45,Electronics,Europe,0.26,9215.65,2021-07-20,2023-10-31,Fall,Evening,Loyalty Program,833,172.9,Low Risk
+Cust_Ns4Pet,Trans_A1Xpjb,17,144.55,Electronics,North America,0.66,6886.0,2022-10-08,2023-07-23,Winter,Evening,Email Campaign,288,2457.3500000000004,Medium Risk
+Cust_2N6449,Trans_Qwlgko,12,186.5,Electronics,South America,0.41,8642.2,2022-11-22,2023-04-13,Summer,Evening,Discount,142,2238.0,Medium Risk
+Cust_Zdmt62,Trans_0R967C,10,116.8,Clothing,South America,0.19,6260.56,2021-11-18,2023-07-03,Winter,Morning,Discount,592,1168.0,Low Risk
+Cust_9V282H,Trans_1X3T41,4,86.74,Electronics,South America,0.97,3326.79,2021-08-12,2023-12-24,Fall,Morning,Discount,864,346.96,High Risk
+Cust_B0Dp1I,Trans_Dsctay,11,172.84,Electronics,South America,0.79,5075.89,2020-10-18,2023-03-07,Fall,Afternoon,Loyalty Program,870,1901.24,High Risk
+Cust_Veljwa,Trans_Utg43Y,16,88.29,Electronics,South America,0.58,428.33,2021-05-19,2023-09-17,Spring,Afternoon,Discount,851,1412.64,Medium Risk
+Cust_5Xkexz,Trans_Y4Vxbl,11,32.39,Home,South America,0.01,9867.45,2021-10-21,2023-03-08,Fall,Afternoon,Loyalty Program,503,356.29,Low Risk
+Cust_Snw5Ke,Trans_Ic41Tq,19,137.38,Clothing,South America,0.58,1580.36,2021-12-13,2023-10-02,Winter,Afternoon,Discount,658,2610.22,Medium Risk
+Cust_Bdktmi,Trans_Snxlcv,6,99.35,Electronics,Asia,0.54,4011.44,2020-07-26,2023-11-10,Winter,Afternoon,Email Campaign,1202,596.0999999999999,Medium Risk
+Cust_M05Lw4,Trans_4E9Lux,2,196.36,Electronics,Europe,0.45,7885.9,2021-05-14,2023-12-20,Fall,Evening,Loyalty Program,950,392.72,Medium Risk
+Cust_8I3Mmv,Trans_2X6Vkp,2,58.45,Home,North America,0.54,9865.04,2020-07-06,2023-01-07,Winter,Afternoon,Email Campaign,915,116.9,Medium Risk
+Cust_B0Qj2D,Trans_P1T1Lc,16,158.91,Sports,Asia,0.57,6141.11,2022-05-10,2023-07-27,Spring,Evening,Discount,443,2542.56,Medium Risk
+Cust_Tcnbd0,Trans_Tnupj3,14,104.97,Home,South America,0.14,3356.28,2020-08-08,2023-04-07,Spring,Afternoon,Discount,972,1469.58,Low Risk
+Cust_Db4V47,Trans_34W8Ru,4,193.82,Home,Europe,0.14,3576.34,2022-11-20,2023-07-24,Winter,Evening,Email Campaign,246,775.28,Low Risk
+Cust_Kyn06Y,Trans_0Wooxm,8,67.49,Home,Europe,0.99,8344.9,2022-07-23,2023-04-17,Spring,Evening,Loyalty Program,268,539.92,High Risk
+Cust_Ep8Nll,Trans_Zanq5B,18,195.56,Home,South America,0.45,2386.37,2020-06-01,2023-10-22,Spring,Evening,Email Campaign,1238,3520.08,Medium Risk
+Cust_7Xaoru,Trans_Ddad2T,10,76.38,Home,Asia,0.96,2360.61,2020-07-06,2023-04-27,Spring,Afternoon,Loyalty Program,1025,763.8,High Risk
+Cust_Mejqek,Trans_Cranph,8,174.08,Electronics,South America,0.96,934.7,2021-01-03,2023-09-20,Fall,Afternoon,Discount,990,1392.64,High Risk
+Cust_Mios4H,Trans_Kjpa1I,17,174.44,Clothing,South America,0.17,6544.67,2020-08-24,2023-09-17,Fall,Evening,Loyalty Program,1119,2965.48,Low Risk
+Cust_C0Ilru,Trans_0Cguji,2,168.4,Electronics,South America,0.07,8661.44,2022-07-06,2023-07-20,Fall,Morning,Discount,379,336.8,Low Risk
+Cust_Ur69Ok,Trans_21Nryn,18,40.23,Sports,Asia,0.69,6512.33,2020-01-07,2023-12-29,Winter,Afternoon,Email Campaign,1452,724.14,High Risk
+Cust_Cvb8Zz,Trans_Ybc3O8,9,115.14,Sports,Europe,0.84,6059.69,2021-11-14,2023-08-07,Fall,Evening,Email Campaign,631,1036.26,High Risk
+Cust_9L6Xa7,Trans_Noya5K,19,122.98,Electronics,Asia,0.42,5861.12,2022-06-03,2023-02-19,Spring,Evening,Email Campaign,261,2336.62,Medium Risk
+Cust_V9Mc2X,Trans_Dkxcin,9,190.39,Electronics,North America,0.04,3612.6,2021-01-30,2023-09-05,Winter,Evening,Discount,948,1713.5099999999998,Low Risk
+Cust_Tr067I,Trans_Ikbur8,16,95.0,Sports,South America,0.27,3524.61,2020-09-26,2023-09-10,Winter,Afternoon,Discount,1079,1520.0,Low Risk
+Cust_Kjy622,Trans_G4L328,16,92.0,Sports,Europe,0.17,9496.78,2022-03-14,2023-04-26,Spring,Afternoon,Discount,408,1472.0,Low Risk
+Cust_Ygimcy,Trans_6Udba2,10,75.39,Home,Europe,0.74,428.94,2021-10-02,2023-03-17,Winter,Evening,Loyalty Program,531,753.9,High Risk
+Cust_D3Vq01,Trans_A3Ifjq,19,157.19,Electronics,North America,0.97,2161.68,2022-03-21,2023-03-02,Fall,Morning,Loyalty Program,346,2986.61,High Risk
+Cust_Xorlox,Trans_Uo59Rk,19,183.71,Sports,Asia,0.33,8265.47,2021-07-20,2023-03-29,Summer,Afternoon,Discount,617,3490.4900000000002,Low Risk
+Cust_Cgb38B,Trans_S31Ycq,3,55.83,Sports,Europe,0.14,2102.66,2020-06-19,2023-02-13,Winter,Evening,Discount,969,167.49,Low Risk
+Cust_Kdf6Hh,Trans_8U1Fpk,7,66.01,Electronics,North America,0.91,8319.2,2020-03-14,2023-08-04,Winter,Afternoon,Loyalty Program,1238,462.07000000000005,High Risk
+Cust_Vtktfy,Trans_7Gvyuf,13,43.55,Home,South America,0.12,8992.07,2022-08-21,2023-07-31,Winter,Morning,Email Campaign,344,566.15,Low Risk
+Cust_Opsvl6,Trans_Rbem9K,18,51.11,Clothing,South America,0.88,8454.68,2022-01-15,2023-03-26,Winter,Evening,Loyalty Program,435,919.98,High Risk
+Cust_5B7G2A,Trans_0Ahegt,4,121.91,Clothing,South America,0.11,3226.09,2020-11-14,2023-12-17,Winter,Evening,Email Campaign,1128,487.64,Low Risk
+Cust_Yhlt60,Trans_X5Tflw,17,189.69,Electronics,Asia,0.51,1221.13,2022-05-19,2023-01-22,Spring,Evening,Email Campaign,248,3224.73,Medium Risk
+Cust_Fkyrl8,Trans_7Vgvi9,5,37.16,Sports,South America,0.01,2408.54,2021-04-22,2023-03-13,Winter,Morning,Discount,690,185.79999999999998,Low Risk
+Cust_Suaw7S,Trans_Kjmv86,6,114.77,Electronics,Europe,0.34,4019.42,2021-09-21,2023-10-09,Summer,Evening,Loyalty Program,748,688.62,Medium Risk
+Cust_Oo9Ggb,Trans_Cxvhtx,8,148.33,Home,Asia,0.88,424.61,2020-05-09,2023-03-21,Fall,Afternoon,Discount,1046,1186.64,High Risk
+Cust_He4Ytj,Trans_Gsvihf,2,45.28,Home,South America,0.6,2657.55,2020-06-04,2023-05-09,Spring,Evening,Email Campaign,1069,90.56,Medium Risk
+Cust_Ialmf5,Trans_Mq8Aa5,9,107.57,Electronics,Asia,0.77,5466.18,2020-11-09,2023-04-03,Winter,Afternoon,Discount,875,968.1299999999999,High Risk
+Cust_3Lr600,Trans_X5B947,1,126.0,Electronics,Asia,0.32,767.03,2020-05-26,2023-06-08,Summer,Morning,Discount,1108,126.0,Low Risk
+Cust_Os05Xf,Trans_Jeb5P5,5,194.3,Electronics,South America,0.86,3010.9,2021-06-06,2023-04-05,Summer,Afternoon,Discount,668,971.5,High Risk
+Cust_9080Cg,Trans_Cv9Mkn,16,77.42,Sports,South America,0.76,2810.94,2021-01-07,2023-01-04,Winter,Morning,Discount,727,1238.72,High Risk
+Cust_Jxowhx,Trans_Nf7Tt1,3,106.02,Electronics,South America,0.22,9919.36,2020-08-09,2023-05-10,Winter,Evening,Email Campaign,1004,318.06,Low Risk
+Cust_Vqlviv,Trans_2Bus8T,9,185.32,Home,Europe,0.92,5854.63,2021-09-29,2023-04-29,Summer,Morning,Email Campaign,577,1667.8799999999999,High Risk
+Cust_Fbaz3Y,Trans_9Dtu2T,8,45.64,Sports,North America,0.43,4361.0,2022-02-11,2023-09-26,Spring,Afternoon,Discount,592,365.12,Medium Risk
+Cust_Yxob3H,Trans_Xy3Drr,7,76.37,Sports,Asia,0.37,6766.64,2022-10-08,2023-11-22,Spring,Morning,Discount,410,534.59,Medium Risk
+Cust_Mxz0K2,Trans_Dk9El2,6,103.0,Clothing,Europe,0.43,9064.3,2020-05-22,2023-03-21,Fall,Morning,Loyalty Program,1033,618.0,Medium Risk
+Cust_W5Rih1,Trans_Gv2Mri,5,73.18,Clothing,South America,0.3,1791.62,2022-04-11,2023-06-15,Fall,Morning,Loyalty Program,430,365.90000000000003,Low Risk
+Cust_U4Uien,Trans_9Nogmr,14,72.56,Clothing,Asia,0.92,4512.23,2021-07-02,2023-05-17,Fall,Afternoon,Email Campaign,684,1015.84,High Risk
+Cust_Xgw4N7,Trans_Lz4B80,4,127.54,Clothing,Asia,0.14,2755.27,2022-07-26,2023-05-09,Winter,Morning,Loyalty Program,287,510.16,Low Risk
+Cust_Mph99B,Trans_Ackaso,18,67.16,Electronics,South America,0.2,1350.42,2020-02-20,2023-02-02,Winter,Afternoon,Discount,1078,1208.8799999999999,Low Risk
+Cust_4Pmvig,Trans_99Eu5M,1,89.66,Sports,South America,0.66,5689.36,2021-01-19,2023-03-08,Summer,Evening,Discount,778,89.66,Medium Risk
+Cust_9Xs62L,Trans_Leyzkf,3,50.9,Home,Asia,0.63,302.64,2020-08-27,2023-02-15,Summer,Morning,Discount,902,152.7,Medium Risk
+Cust_Zzbqev,Trans_Cydo09,16,126.72,Home,Asia,0.01,797.24,2020-04-02,2023-11-21,Summer,Morning,Loyalty Program,1328,2027.52,Low Risk
+Cust_Ezith4,Trans_Mjv0V1,8,35.35,Clothing,Europe,0.36,7083.72,2021-06-03,2023-03-10,Spring,Afternoon,Email Campaign,645,282.8,Medium Risk
+Cust_Nm8K8Z,Trans_Syp1E2,19,124.47,Electronics,Asia,0.39,8275.4,2021-07-21,2023-10-16,Winter,Morning,Discount,817,2364.93,Medium Risk
+Cust_Kjus3P,Trans_Wqj8O4,18,83.75,Home,Europe,0.74,2396.8,2022-05-10,2023-02-05,Winter,Morning,Discount,271,1507.5,High Risk
+Cust_Crgtf4,Trans_U6Nlq8,12,55.93,Electronics,South America,0.06,2727.72,2022-11-02,2023-07-09,Fall,Afternoon,Loyalty Program,249,671.16,Low Risk
+Cust_5Kb0Pq,Trans_6X02G7,3,117.76,Sports,South America,0.26,7374.56,2020-11-22,2023-09-12,Summer,Afternoon,Email Campaign,1024,353.28000000000003,Low Risk
+Cust_Ibhbs0,Trans_Ndhicc,17,103.93,Sports,North America,0.34,6788.47,2020-08-15,2023-02-23,Fall,Evening,Email Campaign,922,1766.8100000000002,Medium Risk
+Cust_Coba20,Trans_Ytn2W3,4,162.34,Electronics,Europe,0.17,4561.27,2020-03-13,2023-09-10,Summer,Evening,Email Campaign,1276,649.36,Low Risk
+Cust_7Vl97T,Trans_16Vqms,2,107.42,Electronics,Europe,0.96,6526.48,2020-02-05,2023-12-06,Summer,Morning,Email Campaign,1400,214.84,High Risk
+Cust_Qunr2A,Trans_Wo7Bt7,13,135.79,Electronics,South America,0.11,8029.16,2020-03-26,2023-07-23,Summer,Evening,Email Campaign,1214,1765.27,Low Risk
+Cust_Kgahje,Trans_76F414,14,185.63,Electronics,Asia,0.8,9388.16,2021-06-01,2023-09-25,Spring,Afternoon,Discount,846,2598.8199999999997,High Risk
+Cust_50Jc0Z,Trans_At0Tr7,19,178.65,Electronics,Asia,0.23,1251.36,2020-04-02,2023-06-11,Winter,Afternoon,Discount,1165,3394.35,Low Risk
+Cust_5Glgnj,Trans_59R4Qv,17,194.85,Electronics,Europe,0.55,4275.84,2021-07-11,2023-05-12,Spring,Afternoon,Discount,670,3312.45,Medium Risk
+Cust_Nov5Ei,Trans_2W68Wk,1,80.58,Sports,South America,0.12,4087.09,2022-04-05,2023-04-04,Winter,Afternoon,Discount,364,80.58,Low Risk
+Cust_Up282D,Trans_9Isp76,1,184.37,Clothing,Asia,0.67,4103.03,2022-08-26,2023-09-02,Fall,Afternoon,Loyalty Program,372,184.37,High Risk
+Cust_5Nxlmx,Trans_3Yt8Ur,3,67.7,Clothing,Europe,0.7,2793.22,2022-04-15,2023-05-22,Spring,Morning,Loyalty Program,402,203.10000000000002,High Risk
+Cust_8Mxwbd,Trans_Zkq999,12,78.2,Clothing,Europe,0.07,4951.63,2020-03-28,2023-12-14,Fall,Afternoon,Discount,1356,938.4000000000001,Low Risk
+Cust_47Vwoq,Trans_0T9Iy2,6,45.78,Clothing,South America,0.46,3146.82,2022-10-29,2023-05-02,Winter,Morning,Discount,185,274.68,Medium Risk
+Cust_H84Wdk,Trans_Yv1Cky,7,143.48,Sports,North America,0.87,124.52,2022-08-04,2023-06-07,Winter,Morning,Loyalty Program,307,1004.3599999999999,High Risk
+Cust_Fdq9E3,Trans_L6Lv2Y,14,45.97,Electronics,Europe,0.35,8718.0,2022-10-19,2023-08-06,Fall,Afternoon,Email Campaign,291,643.5799999999999,Medium Risk
+Cust_Scomsp,Trans_Maap9D,15,98.52,Sports,Asia,0.43,6914.15,2021-07-11,2023-07-07,Summer,Evening,Email Campaign,726,1477.8,Medium Risk
+Cust_Sozrf3,Trans_In842V,16,43.48,Clothing,South America,0.73,5911.71,2020-10-07,2023-04-23,Spring,Morning,Discount,928,695.68,High Risk
+Cust_Bin4Tx,Trans_Lt06F8,16,93.51,Sports,Asia,0.85,7148.04,2021-02-16,2023-06-19,Fall,Afternoon,Discount,853,1496.16,High Risk
+Cust_Xzp0Jk,Trans_Ubiq3X,16,28.95,Clothing,Asia,0.68,2872.48,2022-03-28,2023-04-18,Spring,Afternoon,Loyalty Program,386,463.2,High Risk
+Cust_Ufodyo,Trans_Byu2T4,14,100.59,Sports,South America,0.44,2456.12,2021-03-08,2023-05-02,Summer,Evening,Loyalty Program,785,1408.26,Medium Risk
+Cust_Abebxo,Trans_Q2Sraa,7,125.91,Home,Asia,0.33,5019.71,2020-05-20,2023-05-12,Fall,Afternoon,Discount,1087,881.37,Low Risk
+Cust_Czr1Hb,Trans_280Qff,9,174.49,Home,Europe,0.57,9517.54,2020-04-01,2023-03-04,Fall,Evening,Loyalty Program,1067,1570.41,Medium Risk
+Cust_0Gyb5W,Trans_3Teqhn,19,141.44,Clothing,South America,0.59,4573.76,2021-01-31,2023-10-26,Summer,Morning,Discount,998,2687.36,Medium Risk
+Cust_Qoe9L1,Trans_Stkc4W,17,60.68,Electronics,Asia,0.64,7896.03,2021-10-17,2023-10-29,Winter,Morning,Email Campaign,742,1031.56,Medium Risk
+Cust_V3Ai6U,Trans_Krzgzu,16,131.77,Home,North America,0.85,1830.84,2021-02-19,2023-03-30,Spring,Morning,Email Campaign,769,2108.32,High Risk
+Cust_10Dkj1,Trans_Rxpmsj,3,168.08,Clothing,North America,0.45,4527.63,2021-05-16,2023-10-07,Fall,Evening,Loyalty Program,874,504.24,Medium Risk
+Cust_3Ll7B9,Trans_Eorz8P,19,85.53,Sports,North America,0.82,9320.38,2020-03-28,2023-07-08,Winter,Morning,Discount,1197,1625.07,High Risk
+Cust_Eokmno,Trans_69Fdvz,9,30.22,Sports,Europe,0.02,2515.51,2020-12-24,2023-09-07,Spring,Morning,Discount,987,271.98,Low Risk
+Cust_Esly0L,Trans_3Je9D3,5,158.09,Home,Asia,0.28,4671.69,2020-12-26,2023-02-03,Spring,Afternoon,Discount,769,790.45,Low Risk
+Cust_F2M7I0,Trans_M1Ujuc,17,33.89,Clothing,North America,0.41,9320.65,2021-04-09,2023-07-14,Spring,Afternoon,Loyalty Program,826,576.13,Medium Risk
+Cust_H8Lctw,Trans_Kp1Qdi,15,80.46,Electronics,Asia,0.64,3444.88,2022-03-30,2023-06-19,Summer,Morning,Discount,446,1206.8999999999999,Medium Risk
+Cust_386Njl,Trans_6Z1R01,12,98.21,Clothing,South America,0.97,1289.91,2022-10-16,2023-09-25,Fall,Morning,Discount,344,1178.52,High Risk
+Cust_Da50O6,Trans_Lrxu0E,4,95.17,Clothing,Asia,0.77,9650.94,2020-03-26,2023-05-27,Summer,Morning,Discount,1157,380.68,High Risk
+Cust_2Cwmon,Trans_O6Lw1E,16,78.35,Clothing,South America,0.91,8004.77,2021-04-19,2023-01-11,Summer,Afternoon,Email Campaign,632,1253.6,High Risk
+Cust_Yiqlmo,Trans_45Btkt,14,153.17,Sports,Europe,0.3,4189.55,2020-02-14,2023-05-27,Spring,Afternoon,Discount,1198,2144.3799999999997,Low Risk
+Cust_Oxsx6J,Trans_A6B3So,10,87.19,Electronics,North America,0.76,2329.97,2021-07-20,2023-09-16,Fall,Afternoon,Loyalty Program,788,871.9,High Risk
+Cust_P11Fc3,Trans_5O5Gcb,1,155.69,Home,Asia,0.69,2826.91,2020-04-27,2023-11-29,Fall,Afternoon,Email Campaign,1311,155.69,High Risk
+Cust_Kn4Cys,Trans_Pamvfm,18,137.19,Clothing,North America,0.22,1734.39,2022-02-06,2023-05-05,Fall,Morning,Email Campaign,453,2469.42,Low Risk
+Cust_Sckz86,Trans_Aimqni,4,108.41,Electronics,South America,0.58,9992.24,2022-12-07,2023-03-08,Summer,Evening,Discount,91,433.64,Medium Risk
+Cust_Bf6Uvm,Trans_1Oxruh,7,38.2,Home,North America,0.4,5034.89,2020-12-20,2023-10-07,Fall,Morning,Discount,1021,267.40000000000003,Medium Risk
+Cust_9Dntx2,Trans_31Unh4,4,111.84,Sports,Europe,0.58,6487.37,2022-08-13,2023-05-21,Spring,Evening,Discount,281,447.36,Medium Risk
+Cust_5Yr0F7,Trans_Kxf62K,12,83.99,Sports,Asia,0.62,884.07,2020-04-19,2023-03-17,Fall,Morning,Email Campaign,1062,1007.8799999999999,Medium Risk
+Cust_Mo4O9Y,Trans_Z3Ygqa,10,89.09,Clothing,Asia,0.07,9101.33,2022-08-16,2023-08-02,Winter,Evening,Loyalty Program,351,890.9000000000001,Low Risk
+Cust_A9I0Ng,Trans_Fqw7Td,1,85.1,Home,North America,0.53,4313.06,2021-05-16,2023-10-16,Winter,Evening,Email Campaign,883,85.1,Medium Risk
+Cust_Tc3Oel,Trans_Ub03Op,19,34.25,Clothing,Europe,0.55,9443.62,2022-05-18,2023-01-31,Fall,Evening,Email Campaign,258,650.75,Medium Risk
+Cust_4Z0Q2F,Trans_Nqxwqm,15,116.53,Electronics,Europe,0.82,3493.5,2022-04-19,2023-01-24,Winter,Evening,Email Campaign,280,1747.95,High Risk
+Cust_0I8Bu9,Trans_89E9N8,6,106.45,Clothing,Europe,0.31,2333.96,2022-06-28,2023-02-17,Summer,Evening,Discount,234,638.7,Low Risk
+Cust_Pgv3Zw,Trans_N7Jec6,8,112.29,Clothing,South America,0.49,4737.96,2022-09-15,2023-03-19,Spring,Afternoon,Email Campaign,185,898.32,Medium Risk
+Cust_8B4Ho2,Trans_Wzl0D0,13,35.32,Clothing,South America,0.08,575.31,2022-05-17,2023-05-28,Winter,Afternoon,Email Campaign,376,459.16,Low Risk
+Cust_Ttau95,Trans_Xwvs83,10,102.72,Home,South America,0.59,4706.14,2021-12-31,2023-01-11,Winter,Afternoon,Discount,376,1027.2,Medium Risk
+Cust_Tnync8,Trans_Ygbe8Z,11,63.83,Home,North America,0.17,3408.78,2022-07-25,2023-05-10,Winter,Morning,Discount,289,702.13,Low Risk
+Cust_68Ywpy,Trans_1Lnwmy,4,118.65,Home,Europe,0.19,5003.38,2022-02-09,2023-01-25,Fall,Evening,Discount,350,474.6,Low Risk
+Cust_T7Ktzt,Trans_Jq94Ql,12,96.94,Sports,Asia,0.34,4874.95,2020-05-18,2023-11-07,Spring,Morning,Email Campaign,1268,1163.28,Medium Risk
+Cust_Smldhu,Trans_Egsq6M,18,28.87,Home,Europe,0.26,8189.0,2022-03-25,2023-12-27,Fall,Morning,Email Campaign,642,519.66,Low Risk
+Cust_8N2Obk,Trans_Aq6W0J,8,82.84,Home,Europe,0.23,6984.96,2021-04-14,2023-12-06,Spring,Evening,Discount,966,662.72,Low Risk
+Cust_Rvsxoq,Trans_Yl8N38,17,140.62,Electronics,North America,0.6,6477.15,2020-08-26,2023-08-14,Fall,Evening,Discount,1083,2390.54,Medium Risk
+Cust_G2Qa1A,Trans_Vxio8Q,19,59.52,Electronics,Europe,0.14,6001.66,2021-03-02,2023-04-07,Spring,Evening,Loyalty Program,766,1130.88,Low Risk
+Cust_Zlvkij,Trans_H6Y9By,6,106.24,Clothing,Europe,0.02,7182.27,2022-01-18,2023-07-03,Spring,Morning,Discount,531,637.4399999999999,Low Risk
+Cust_Sfmlj5,Trans_10Usde,16,164.83,Electronics,North America,0.75,3595.4,2022-03-28,2023-06-24,Spring,Afternoon,Loyalty Program,453,2637.28,High Risk
+Cust_5Fzcq9,Trans_Jwcga7,17,184.99,Electronics,North America,0.6,6618.07,2022-09-13,2023-11-15,Fall,Morning,Loyalty Program,428,3144.83,Medium Risk
+Cust_Ipp0Xm,Trans_9Rzu51,13,148.39,Sports,Europe,0.41,1112.13,2021-05-27,2023-04-18,Spring,Morning,Discount,691,1929.0699999999997,Medium Risk
+Cust_Hfd39R,Trans_Xkajrw,15,46.07,Electronics,South America,0.52,5295.19,2022-10-04,2023-10-23,Winter,Afternoon,Email Campaign,384,691.05,Medium Risk
+Cust_Cyer84,Trans_39J5Z0,12,127.89,Home,South America,0.53,5703.8,2022-04-23,2023-10-26,Winter,Evening,Loyalty Program,551,1534.68,Medium Risk
+Cust_Q9R7Ov,Trans_28N3Vg,3,172.82,Home,Europe,0.42,6561.53,2022-02-22,2023-01-01,Fall,Afternoon,Email Campaign,313,518.46,Medium Risk
+Cust_77Enb0,Trans_Hbgigh,17,65.97,Sports,Europe,0.17,122.56,2021-04-29,2023-11-05,Fall,Afternoon,Discount,920,1121.49,Low Risk
+Cust_04Dsg3,Trans_Lnlhc5,6,27.61,Electronics,Europe,0.73,7898.68,2021-03-17,2023-01-18,Summer,Evening,Email Campaign,672,165.66,High Risk
+Cust_5Wsmyi,Trans_Wejf30,13,30.37,Electronics,South America,0.62,8329.14,2020-07-15,2023-04-13,Spring,Afternoon,Discount,1002,394.81,Medium Risk
+Cust_04Akd1,Trans_5584V9,3,37.95,Electronics,Asia,0.68,9882.26,2020-03-29,2023-09-14,Spring,Morning,Discount,1264,113.85000000000001,High Risk
+Cust_K936Uh,Trans_Uzhg6Z,7,39.16,Electronics,South America,0.01,3901.23,2020-01-03,2023-06-22,Fall,Morning,Loyalty Program,1266,274.12,Low Risk
+Cust_9Dfe6Y,Trans_Tj14Na,8,190.26,Electronics,South America,0.57,192.24,2022-03-25,2023-08-29,Spring,Evening,Discount,522,1522.08,Medium Risk
+Cust_4Fko5W,Trans_Pgwh8Z,6,145.32,Electronics,Europe,0.29,5224.42,2021-03-06,2023-07-01,Summer,Morning,Discount,847,871.92,Low Risk
+Cust_Ev15Ey,Trans_Zvw5Jr,9,169.39,Sports,Europe,0.08,6869.88,2021-10-20,2023-12-05,Fall,Morning,Email Campaign,776,1524.5099999999998,Low Risk
+Cust_3Sy3Bq,Trans_Ayfz2Y,19,156.55,Clothing,Asia,0.75,7083.42,2022-12-12,2023-10-30,Fall,Morning,Loyalty Program,322,2974.4500000000003,High Risk
+Cust_Q23Mol,Trans_J1Dp9R,1,130.82,Clothing,North America,0.48,5693.96,2022-12-18,2023-03-06,Fall,Afternoon,Email Campaign,78,130.82,Medium Risk
+Cust_76Esiu,Trans_1O4Vns,14,184.27,Sports,South America,0.43,4247.18,2021-10-13,2023-04-17,Fall,Evening,Email Campaign,551,2579.78,Medium Risk
+Cust_D1Ityt,Trans_Vzr8Iw,12,176.54,Home,North America,0.64,1952.75,2021-07-08,2023-08-22,Winter,Morning,Discount,775,2118.48,Medium Risk
+Cust_Nvuv3K,Trans_Gcrpwx,12,199.5,Electronics,North America,0.08,729.9,2022-09-04,2023-04-10,Fall,Evening,Email Campaign,218,2394.0,Low Risk
+Cust_E72Yzh,Trans_17O3Md,10,107.67,Sports,Asia,0.06,6430.14,2021-09-29,2023-06-27,Winter,Afternoon,Loyalty Program,636,1076.7,Low Risk
+Cust_Y92Ijb,Trans_Bfn961,8,126.95,Electronics,Asia,0.44,7623.28,2020-11-25,2023-09-04,Summer,Morning,Loyalty Program,1013,1015.6,Medium Risk
+Cust_Dubtzz,Trans_Wi10P0,19,130.89,Home,Europe,0.52,1497.81,2022-10-05,2023-12-05,Winter,Evening,Email Campaign,426,2486.91,Medium Risk
+Cust_3Uy3Pa,Trans_Mvtgai,13,193.59,Sports,South America,0.35,8751.74,2021-10-08,2023-08-29,Winter,Morning,Email Campaign,690,2516.67,Medium Risk
+Cust_Pahhsk,Trans_Ytzz70,12,21.71,Home,South America,0.43,4353.04,2020-01-07,2023-03-11,Summer,Morning,Email Campaign,1159,260.52,Medium Risk
+Cust_Bi3Yxh,Trans_Ykltow,2,22.08,Sports,South America,0.6,5048.26,2022-12-11,2023-10-12,Fall,Afternoon,Loyalty Program,305,44.16,Medium Risk
+Cust_6C6Od5,Trans_2Pbjp7,9,104.91,Home,North America,0.02,1899.59,2021-09-09,2023-10-23,Spring,Afternoon,Discount,774,944.1899999999999,Low Risk
+Cust_91Oxrc,Trans_Hw012N,6,123.68,Sports,Europe,0.05,7645.86,2020-01-31,2023-11-09,Fall,Evening,Loyalty Program,1378,742.08,Low Risk
+Cust_Rxrjo8,Trans_I36Ucd,5,148.04,Clothing,Europe,0.21,8022.05,2020-04-11,2023-03-24,Winter,Evening,Loyalty Program,1077,740.1999999999999,Low Risk
+Cust_Yz410U,Trans_65Eewd,2,183.21,Home,Europe,0.17,2653.62,2022-11-14,2023-01-15,Winter,Morning,Loyalty Program,62,366.42,Low Risk
+Cust_Zplnyp,Trans_Wdfy17,11,143.27,Electronics,North America,0.01,2814.51,2021-07-03,2023-02-02,Winter,Afternoon,Email Campaign,579,1575.97,Low Risk
+Cust_5Ab4Ue,Trans_Lggwix,18,41.25,Home,North America,0.83,538.26,2020-07-02,2023-11-09,Summer,Morning,Loyalty Program,1225,742.5,High Risk
+Cust_Sohvt2,Trans_5R6Exx,5,93.23,Sports,North America,0.89,9833.45,2021-01-20,2023-04-28,Winter,Evening,Loyalty Program,828,466.15000000000003,High Risk
+Cust_7Vccok,Trans_Swshci,3,78.31,Home,Europe,0.11,6608.85,2021-12-08,2023-05-04,Winter,Afternoon,Email Campaign,512,234.93,Low Risk
+Cust_3Wf9Je,Trans_J2V2Yi,19,148.92,Electronics,South America,0.32,7051.97,2022-11-18,2023-01-21,Summer,Afternoon,Email Campaign,64,2829.4799999999996,Low Risk
+Cust_7Dse0U,Trans_Ljrtrs,11,62.12,Clothing,Asia,0.8,8649.1,2020-10-14,2023-05-07,Fall,Morning,Email Campaign,935,683.3199999999999,High Risk
+Cust_Pkfxhh,Trans_E8Dfdz,14,169.42,Electronics,Asia,0.32,5795.97,2022-04-02,2023-04-26,Summer,Evening,Discount,389,2371.8799999999997,Low Risk
+Cust_Az3E6S,Trans_P762Sk,8,130.19,Clothing,Asia,0.08,4896.87,2020-01-31,2023-11-02,Summer,Morning,Loyalty Program,1371,1041.52,Low Risk
+Cust_1Fcq5L,Trans_3Mxcjv,11,47.25,Home,Asia,0.72,2680.94,2022-09-16,2023-05-11,Fall,Evening,Discount,237,519.75,High Risk
+Cust_Mjeyxv,Trans_940H0I,19,136.92,Electronics,Europe,0.63,8135.16,2022-08-15,2023-08-06,Fall,Morning,Discount,356,2601.4799999999996,Medium Risk
+Cust_L1Tx5B,Trans_T1J7Av,17,97.82,Home,North America,0.25,9125.29,2021-09-27,2023-03-04,Spring,Morning,Discount,523,1662.9399999999998,Low Risk
+Cust_Iv2G0X,Trans_Aq547R,4,86.0,Clothing,North America,0.01,4567.56,2022-10-11,2023-12-08,Fall,Afternoon,Loyalty Program,423,344.0,Low Risk
+Cust_0Gmc0H,Trans_8N5Jmq,17,137.57,Electronics,Asia,0.53,5404.45,2020-09-16,2023-07-02,Summer,Morning,Email Campaign,1019,2338.69,Medium Risk
+Cust_7Mwpsg,Trans_Xuhcud,12,108.88,Clothing,North America,0.58,7703.94,2020-05-12,2023-10-14,Spring,Afternoon,Discount,1250,1306.56,Medium Risk
+Cust_Q4Au99,Trans_Vjah26,14,86.6,Electronics,South America,0.49,6242.34,2020-04-30,2023-03-09,Summer,Afternoon,Email Campaign,1043,1212.3999999999999,Medium Risk
+Cust_Uqyadr,Trans_Epdok2,13,110.49,Clothing,Asia,0.52,7713.59,2022-06-09,2023-08-21,Spring,Evening,Loyalty Program,438,1436.37,Medium Risk
+Cust_Qvdijl,Trans_8Aipqg,8,135.62,Home,North America,0.49,6998.49,2021-06-02,2023-04-29,Spring,Evening,Loyalty Program,696,1084.96,Medium Risk
+Cust_24Jica,Trans_Pzseal,7,170.45,Electronics,Europe,0.11,4515.75,2020-12-25,2023-05-17,Fall,Evening,Discount,873,1193.1499999999999,Low Risk
+Cust_2E8Qo7,Trans_Modto8,18,172.76,Sports,North America,0.75,2622.1,2021-12-13,2023-02-18,Fall,Evening,Email Campaign,432,3109.68,High Risk
+Cust_H5F307,Trans_6016Tq,3,175.31,Clothing,North America,0.98,6674.48,2022-10-01,2023-11-02,Spring,Afternoon,Discount,397,525.9300000000001,High Risk
+Cust_1Gbo3I,Trans_Luyfl3,1,43.12,Clothing,Europe,0.66,2623.87,2020-05-05,2023-03-21,Fall,Morning,Discount,1050,43.12,Medium Risk
+Cust_Onu7Ve,Trans_19Ti2P,15,77.47,Home,South America,0.7,6629.52,2022-04-20,2023-12-01,Spring,Evening,Email Campaign,590,1162.05,High Risk
+Cust_0Cpbhe,Trans_Aqx4Fs,17,71.56,Clothing,North America,0.5,9468.82,2021-09-03,2023-11-05,Summer,Afternoon,Email Campaign,793,1216.52,Medium Risk
+Cust_Ap1Q1T,Trans_Xbq7Zi,9,166.08,Home,South America,0.78,3222.25,2021-12-11,2023-02-06,Spring,Afternoon,Loyalty Program,422,1494.72,High Risk
+Cust_S0Bc39,Trans_Rt4Rg7,19,174.91,Clothing,South America,0.28,3470.05,2021-11-25,2023-08-25,Spring,Morning,Loyalty Program,638,3323.29,Low Risk
+Cust_3I29Tc,Trans_8Qmpqx,12,54.18,Sports,Europe,0.71,5126.97,2021-06-16,2023-09-05,Summer,Evening,Discount,811,650.16,High Risk
+Cust_Frlkze,Trans_R92Sml,6,87.68,Sports,South America,0.35,5485.94,2020-05-28,2023-12-21,Summer,Evening,Loyalty Program,1302,526.08,Medium Risk
+Cust_Jp0Wpg,Trans_Dgon4N,12,52.85,Clothing,North America,0.62,1501.46,2021-03-17,2023-11-14,Spring,Afternoon,Email Campaign,972,634.2,Medium Risk
+Cust_Hv263I,Trans_Unwsrj,11,29.47,Sports,Asia,0.35,7652.22,2022-12-23,2023-03-13,Spring,Morning,Discount,80,324.16999999999996,Medium Risk
+Cust_Vz4Wwc,Trans_03Mtrw,15,28.44,Electronics,Asia,0.6,5539.29,2022-08-24,2023-12-22,Spring,Evening,Discount,485,426.6,Medium Risk
+Cust_Iukxgd,Trans_H4M0Zo,19,116.33,Clothing,Europe,0.31,3991.98,2021-06-23,2023-04-28,Spring,Morning,Loyalty Program,674,2210.27,Low Risk
+Cust_Fz5Mk5,Trans_Yufbf9,4,166.96,Sports,South America,0.41,9340.73,2021-04-23,2023-07-07,Fall,Morning,Email Campaign,805,667.84,Medium Risk
+Cust_Q5Hfb7,Trans_Ti80Bf,11,142.45,Sports,Europe,0.95,6175.69,2020-08-22,2023-09-01,Spring,Morning,Loyalty Program,1105,1566.9499999999998,High Risk
+Cust_5Gogkl,Trans_Sk21R7,6,24.54,Sports,North America,0.44,6534.9,2022-08-12,2023-10-29,Summer,Evening,Loyalty Program,443,147.24,Medium Risk
+Cust_Qijaeg,Trans_Gtg0Fg,8,75.16,Electronics,Europe,0.29,2162.23,2022-04-01,2023-05-06,Winter,Evening,Email Campaign,400,601.28,Low Risk
+Cust_O4N9Kc,Trans_Wtzm1O,14,21.4,Clothing,South America,0.65,8402.77,2021-10-12,2023-11-19,Winter,Afternoon,Discount,768,299.59999999999997,Medium Risk
+Cust_A330Za,Trans_M0Gt2O,11,125.23,Electronics,North America,0.76,7747.15,2020-09-20,2023-12-05,Winter,Evening,Loyalty Program,1171,1377.53,High Risk
+Cust_Rpjd4H,Trans_Jvwrgc,9,154.68,Clothing,Asia,0.66,848.21,2021-12-25,2023-10-09,Spring,Morning,Email Campaign,653,1392.1200000000001,Medium Risk
+Cust_Ofiw8Z,Trans_6Pze4D,6,53.68,Sports,Europe,0.9,7788.53,2020-08-01,2023-07-08,Winter,Afternoon,Email Campaign,1071,322.08,High Risk
+Cust_Zgxfc7,Trans_H2Iiqt,16,115.31,Sports,South America,0.69,7246.32,2020-12-08,2023-11-14,Winter,Morning,Email Campaign,1071,1844.96,High Risk
+Cust_A45U5S,Trans_Q9Pnmd,1,59.75,Sports,North America,0.82,6209.75,2022-05-06,2023-03-12,Winter,Afternoon,Email Campaign,310,59.75,High Risk
+Cust_52Ownr,Trans_3Y2A1L,14,178.16,Home,Europe,0.8,6210.81,2020-10-02,2023-03-08,Spring,Evening,Discount,887,2494.24,High Risk
+Cust_909Twz,Trans_Zhizsj,14,186.74,Sports,Europe,0.07,7900.14,2020-06-22,2023-09-26,Fall,Afternoon,Email Campaign,1191,2614.36,Low Risk
+Cust_Nluha2,Trans_Jh60Ya,14,192.6,Clothing,North America,0.07,3968.48,2022-08-21,2023-01-19,Spring,Afternoon,Discount,151,2696.4,Low Risk
+Cust_Hjw29E,Trans_Uc0Rou,12,27.63,Sports,South America,0.58,5047.05,2021-10-26,2023-04-06,Spring,Afternoon,Email Campaign,527,331.56,Medium Risk
+Cust_11Dykp,Trans_G962Uc,8,177.77,Electronics,Asia,0.57,5279.13,2021-05-22,2023-07-04,Summer,Evening,Email Campaign,773,1422.16,Medium Risk
+Cust_Sep2Bn,Trans_Mpk48Q,14,177.99,Clothing,South America,0.18,7271.3,2020-01-19,2023-03-17,Spring,Morning,Email Campaign,1153,2491.86,Low Risk
+Cust_Ij17M7,Trans_Z1Mt99,8,180.75,Sports,Asia,0.65,3753.05,2022-09-04,2023-02-03,Spring,Evening,Email Campaign,152,1446.0,Medium Risk
+Cust_6Za9R0,Trans_N73Vbf,3,162.49,Clothing,South America,0.29,9098.12,2021-08-22,2023-11-13,Winter,Evening,Loyalty Program,813,487.47,Low Risk
+Cust_Zd94Le,Trans_Sc63P9,10,117.14,Sports,South America,0.16,609.47,2022-06-28,2023-02-02,Winter,Afternoon,Discount,219,1171.4,Low Risk
+Cust_97C9T2,Trans_0Me5Ww,17,107.44,Clothing,Europe,0.04,7106.01,2022-08-03,2023-10-08,Summer,Afternoon,Discount,431,1826.48,Low Risk
+Cust_Qx7249,Trans_Ma3Jh4,17,130.48,Home,Europe,0.35,5613.16,2020-06-19,2023-03-12,Fall,Evening,Email Campaign,996,2218.16,Medium Risk
+Cust_61Mz91,Trans_60Toeo,16,179.38,Clothing,Europe,0.13,1718.22,2020-06-09,2023-02-03,Fall,Evening,Email Campaign,969,2870.08,Low Risk
+Cust_Yyd8D8,Trans_Negyyi,9,37.72,Home,Asia,0.8,9694.89,2021-02-19,2023-02-27,Spring,Afternoon,Loyalty Program,738,339.48,High Risk
+Cust_4E8N57,Trans_Qudplz,4,170.05,Sports,South America,0.98,9523.32,2021-04-15,2023-11-09,Summer,Morning,Email Campaign,938,680.2,High Risk
+Cust_16370L,Trans_0W54Nq,10,125.45,Home,Europe,0.9,4418.53,2021-05-28,2023-10-12,Summer,Evening,Email Campaign,867,1254.5,High Risk
+Cust_7Jlo5T,Trans_0Tjoqi,7,61.14,Sports,Asia,0.88,2109.43,2021-07-06,2023-10-05,Summer,Morning,Email Campaign,821,427.98,High Risk
+Cust_Spkjvk,Trans_L959Wq,3,171.09,Clothing,Europe,0.59,5078.72,2020-12-03,2023-09-18,Spring,Morning,Discount,1019,513.27,Medium Risk
+Cust_Zmv8G4,Trans_E0Krn7,1,55.68,Sports,South America,0.72,279.79,2022-08-12,2023-10-13,Summer,Evening,Discount,427,55.68,High Risk
+Cust_Kle7Sb,Trans_E0Ew5F,18,162.32,Clothing,Asia,0.81,2467.42,2020-05-31,2023-07-10,Fall,Morning,Discount,1135,2921.7599999999998,High Risk
+Cust_N58Zap,Trans_Qge7Vw,2,75.83,Sports,South America,0.56,3667.82,2021-06-07,2023-05-10,Summer,Afternoon,Email Campaign,702,151.66,Medium Risk
+Cust_Kvedjm,Trans_R12Jhp,11,172.02,Electronics,Asia,0.49,9265.8,2020-11-19,2023-03-29,Summer,Morning,Loyalty Program,860,1892.22,Medium Risk
+Cust_Bbcyf8,Trans_Ea801T,13,187.75,Sports,Asia,0.26,5530.35,2022-01-21,2023-03-20,Fall,Morning,Email Campaign,423,2440.75,Low Risk
+Cust_Ej5Ukw,Trans_Jerwaj,16,132.69,Electronics,South America,1.0,7652.55,2020-12-18,2023-03-20,Summer,Evening,Email Campaign,822,2123.04,High Risk
+Cust_Ebwabc,Trans_7Hstul,5,22.39,Electronics,North America,0.77,3420.51,2021-10-21,2023-04-10,Summer,Afternoon,Email Campaign,536,111.95,High Risk
+Cust_Xekcrj,Trans_Jk3Omr,15,80.42,Home,Europe,0.63,6543.97,2021-08-31,2023-05-06,Fall,Afternoon,Discount,613,1206.3,Medium Risk
+Cust_Fgh98V,Trans_Uocwf8,13,184.8,Electronics,South America,0.1,3400.35,2020-06-11,2023-04-07,Fall,Afternoon,Loyalty Program,1030,2402.4,Low Risk
+Cust_Cnv39S,Trans_E48X60,16,61.92,Home,North America,0.91,5370.75,2022-04-08,2023-08-05,Spring,Evening,Discount,484,990.72,High Risk
+Cust_8S62Cx,Trans_0Va4Bm,17,198.0,Home,Asia,0.42,8109.71,2021-01-01,2023-09-10,Spring,Evening,Discount,982,3366.0,Medium Risk
+Cust_Jpv1Al,Trans_09Md5C,5,118.13,Electronics,Europe,0.58,7573.15,2021-03-04,2023-03-21,Summer,Evening,Discount,747,590.65,Medium Risk
+Cust_Pujeyu,Trans_Ksyq8B,1,171.57,Home,Asia,0.55,9862.37,2022-07-24,2023-12-11,Summer,Morning,Discount,505,171.57,Medium Risk
+Cust_Bnxcj8,Trans_Kalk0K,5,80.58,Clothing,Europe,0.14,3142.35,2021-10-21,2023-09-07,Fall,Afternoon,Discount,686,402.9,Low Risk
+Cust_Gprnch,Trans_4Kzd8P,18,65.17,Sports,Asia,0.31,9168.11,2022-08-05,2023-11-18,Summer,Afternoon,Discount,470,1173.06,Low Risk
+Cust_G2Zfg8,Trans_Wo6Wbz,7,59.1,Electronics,South America,0.63,3831.54,2022-04-29,2023-09-13,Summer,Morning,Email Campaign,502,413.7,Medium Risk
+Cust_5T0Fr6,Trans_8Q1Vtj,3,160.12,Electronics,North America,0.13,777.7,2021-09-13,2023-05-21,Spring,Evening,Email Campaign,615,480.36,Low Risk
+Cust_Pk872U,Trans_H43W87,16,24.79,Clothing,Asia,0.35,2799.31,2021-08-09,2023-08-16,Winter,Morning,Loyalty Program,737,396.64,Medium Risk
+Cust_O74Ty6,Trans_Som4Ba,4,86.5,Home,North America,0.39,6698.24,2021-09-07,2023-08-18,Winter,Evening,Discount,710,346.0,Medium Risk
+Cust_Uta03Q,Trans_T2Jdyw,5,190.01,Electronics,South America,0.46,2573.08,2021-10-27,2023-02-22,Fall,Evening,Discount,483,950.05,Medium Risk
+Cust_I7Ial6,Trans_Ej4R5V,8,86.84,Sports,South America,0.42,2076.67,2021-11-13,2023-02-15,Fall,Evening,Loyalty Program,459,694.72,Medium Risk
+Cust_4Eg80W,Trans_2I83Do,19,159.99,Electronics,Europe,0.48,8769.13,2021-03-13,2023-07-18,Fall,Morning,Loyalty Program,857,3039.8100000000004,Medium Risk
+Cust_2Mnk23,Trans_9Fefwt,12,29.37,Sports,South America,0.13,2539.25,2022-10-04,2023-10-06,Fall,Afternoon,Email Campaign,367,352.44,Low Risk
+Cust_4Gllt4,Trans_F8Gvg6,9,171.23,Sports,Asia,0.76,4635.2,2020-01-31,2023-10-26,Fall,Evening,Loyalty Program,1364,1541.07,High Risk
+Cust_Yso701,Trans_Iikxxk,8,186.27,Home,Asia,0.75,2360.69,2022-02-14,2023-03-14,Summer,Morning,Email Campaign,393,1490.16,High Risk
+Cust_To3Vo3,Trans_Co972M,19,128.74,Clothing,South America,0.3,2175.3,2020-09-16,2023-08-27,Spring,Afternoon,Email Campaign,1075,2446.0600000000004,Low Risk
+Cust_35X2Ju,Trans_O602O5,1,61.89,Clothing,South America,0.8,7544.38,2020-06-14,2023-10-12,Summer,Afternoon,Email Campaign,1215,61.89,High Risk
+Cust_G2Aqm4,Trans_D6Ueso,5,106.22,Electronics,South America,0.63,2834.94,2021-01-19,2023-08-21,Spring,Morning,Discount,944,531.1,Medium Risk
+Cust_Sijsbv,Trans_38M7Bo,11,71.43,Home,North America,0.85,7631.73,2022-03-20,2023-04-27,Summer,Evening,Email Campaign,403,785.73,High Risk
+Cust_G1Zofs,Trans_T9Lk1Z,1,176.1,Clothing,Europe,0.44,8134.06,2022-03-22,2023-01-31,Fall,Afternoon,Email Campaign,315,176.1,Medium Risk
+Cust_F79Nsc,Trans_8K9Awk,12,188.59,Electronics,North America,0.93,2328.11,2022-04-13,2023-07-05,Winter,Morning,Loyalty Program,448,2263.08,High Risk
+Cust_Yxrjx4,Trans_Lnlayi,3,154.34,Sports,South America,0.63,1184.23,2021-02-26,2023-12-23,Fall,Afternoon,Loyalty Program,1030,463.02,Medium Risk
+Cust_Pd78Rp,Trans_Pvbpc6,15,185.8,Home,Europe,0.55,8413.05,2020-08-21,2023-04-14,Spring,Evening,Email Campaign,966,2787.0,Medium Risk
+Cust_Iec9Ys,Trans_Pspt9P,1,83.85,Sports,Europe,0.42,1946.52,2020-09-02,2023-09-15,Winter,Evening,Discount,1108,83.85,Medium Risk
+Cust_7R8Scs,Trans_C9Ktdh,7,164.96,Sports,Asia,0.88,2865.29,2021-07-06,2023-03-14,Summer,Evening,Loyalty Program,616,1154.72,High Risk
+Cust_M1Qtzb,Trans_Sej4Wu,18,137.51,Sports,Europe,0.04,3610.35,2022-10-04,2023-10-12,Summer,Morning,Email Campaign,373,2475.18,Low Risk
+Cust_M16Ppa,Trans_5Xuxz1,9,119.7,Clothing,South America,0.4,1800.29,2021-10-20,2023-04-11,Fall,Evening,Loyalty Program,538,1077.3,Medium Risk
+Cust_Adrw4R,Trans_Dmgl9S,1,20.19,Sports,Asia,0.89,5283.95,2022-03-07,2023-07-29,Winter,Afternoon,Email Campaign,509,20.19,High Risk
+Cust_Uvyrga,Trans_E34A9F,19,108.06,Clothing,Asia,0.4,7676.48,2021-01-18,2023-08-07,Fall,Evening,Email Campaign,931,2053.14,Medium Risk
+Cust_Uhe318,Trans_Wyjb6P,17,179.53,Clothing,Asia,0.39,8517.93,2020-12-17,2023-08-17,Spring,Morning,Loyalty Program,973,3052.01,Medium Risk
+Cust_Slulpe,Trans_Mg1R3M,14,182.12,Clothing,North America,0.44,7057.85,2022-11-21,2023-12-09,Spring,Evening,Email Campaign,383,2549.6800000000003,Medium Risk
+Cust_4Km6Hp,Trans_W21Dh6,9,64.9,Clothing,Europe,0.73,3661.03,2022-04-30,2023-02-08,Summer,Morning,Email Campaign,284,584.1,High Risk
+Cust_Gji50D,Trans_T9V7Pq,13,188.37,Sports,North America,0.19,2403.85,2021-12-18,2023-01-01,Fall,Evening,Loyalty Program,379,2448.81,Low Risk
+Cust_L3Ubur,Trans_I4Is4Q,10,147.97,Clothing,North America,0.22,8390.95,2022-08-13,2023-12-10,Fall,Morning,Loyalty Program,484,1479.7,Low Risk
+Cust_W8Naml,Trans_Or38Ti,11,177.61,Sports,North America,0.4,5057.96,2021-02-13,2023-12-09,Fall,Afternoon,Discount,1029,1953.71,Medium Risk
+Cust_Nj5O9Q,Trans_2Awkh8,6,178.18,Electronics,Asia,0.89,1002.02,2022-12-21,2023-12-23,Spring,Afternoon,Loyalty Program,367,1069.08,High Risk
+Cust_0Iszja,Trans_Lwd656,6,20.21,Electronics,Asia,0.84,9443.82,2020-10-06,2023-03-24,Summer,Afternoon,Discount,899,121.26,High Risk
+Cust_T0B1Tm,Trans_2Jjl7D,4,133.76,Clothing,Asia,0.99,8780.73,2020-06-16,2023-11-26,Summer,Morning,Loyalty Program,1258,535.04,High Risk
+Cust_4Dbanl,Trans_D4Ahtd,6,130.37,Clothing,North America,0.19,3042.38,2022-07-20,2023-03-17,Fall,Morning,Loyalty Program,240,782.22,Low Risk
+Cust_Uhpuyz,Trans_O7F1F3,5,158.74,Clothing,North America,0.9,9931.14,2022-08-21,2023-08-09,Fall,Morning,Loyalty Program,353,793.7,High Risk
+Cust_Fw94Og,Trans_V44Tfy,16,41.7,Home,Europe,0.17,7833.51,2022-04-03,2023-07-02,Fall,Morning,Discount,455,667.2,Low Risk
+Cust_7R1Qwr,Trans_Bz2Iup,3,67.84,Home,North America,0.14,6867.71,2022-06-08,2023-06-23,Summer,Morning,Loyalty Program,380,203.52,Low Risk
+Cust_10G9Jc,Trans_Mhhjuk,19,190.68,Sports,Asia,0.17,2646.18,2022-04-20,2023-07-11,Spring,Evening,Loyalty Program,447,3622.92,Low Risk
+Cust_Bljmuh,Trans_Yjhhjx,5,34.64,Sports,Asia,0.24,1278.97,2022-11-23,2023-05-24,Spring,Morning,Discount,182,173.2,Low Risk
+Cust_Bq9Npt,Trans_Zq5Oxq,15,104.34,Clothing,Asia,0.12,3258.47,2021-06-01,2023-03-21,Summer,Afternoon,Loyalty Program,658,1565.1000000000001,Low Risk
+Cust_Jl1V6F,Trans_R93U9Z,9,74.39,Sports,Asia,0.11,7098.71,2020-12-27,2023-02-12,Spring,Afternoon,Email Campaign,777,669.51,Low Risk
+Cust_Aq6Qka,Trans_F5Rdcz,9,195.46,Clothing,Europe,0.79,6037.85,2020-04-16,2023-08-24,Winter,Afternoon,Email Campaign,1225,1759.14,High Risk
+Cust_1X7Rhf,Trans_Maim12,5,165.33,Clothing,North America,0.62,2954.47,2020-06-01,2023-10-11,Winter,Evening,Email Campaign,1227,826.6500000000001,Medium Risk
+Cust_575Kez,Trans_Owuso9,1,156.12,Clothing,North America,0.23,9503.99,2021-07-28,2023-05-21,Summer,Evening,Email Campaign,662,156.12,Low Risk
+Cust_Cek6N2,Trans_Yo08Ea,4,23.66,Clothing,North America,0.95,1891.78,2022-09-20,2023-05-10,Winter,Evening,Discount,232,94.64,High Risk
+Cust_St8Lmy,Trans_Pb8Gn3,17,149.63,Clothing,North America,0.34,7021.15,2022-10-26,2023-08-17,Summer,Morning,Email Campaign,295,2543.71,Medium Risk
+Cust_58Cetq,Trans_8A57To,2,89.41,Clothing,Europe,0.97,9875.82,2022-01-21,2023-08-26,Fall,Afternoon,Loyalty Program,582,178.82,High Risk
+Cust_Ue3Kqs,Trans_Aerw3W,4,24.15,Sports,Europe,0.91,1161.01,2020-10-13,2023-01-31,Winter,Evening,Discount,840,96.6,High Risk
+Cust_U16Ave,Trans_Ehj38E,5,47.65,Electronics,Asia,0.51,8272.11,2021-09-05,2023-09-23,Winter,Morning,Loyalty Program,748,238.25,Medium Risk
+Cust_Ojnufp,Trans_Numbzi,6,95.55,Electronics,Asia,0.88,4324.7,2020-07-15,2023-06-22,Summer,Afternoon,Email Campaign,1072,573.3,High Risk
+Cust_370L3Z,Trans_Sh1Avu,14,146.17,Electronics,Europe,0.86,4832.4,2022-08-21,2023-09-12,Winter,Morning,Loyalty Program,387,2046.3799999999999,High Risk
+Cust_St3Rwo,Trans_97Uhcl,14,106.91,Sports,Europe,0.6,1737.98,2021-12-20,2023-11-30,Spring,Evening,Discount,710,1496.74,Medium Risk
+Cust_Uvnj51,Trans_Dl16Kv,4,189.94,Sports,Europe,0.17,6277.85,2021-09-30,2023-02-19,Summer,Afternoon,Loyalty Program,507,759.76,Low Risk
+Cust_Psmfis,Trans_54Ugym,7,193.41,Clothing,North America,0.41,7958.92,2022-05-02,2023-12-18,Spring,Evening,Discount,595,1353.87,Medium Risk
+Cust_Lvfjrt,Trans_D59Rbx,14,197.78,Home,Europe,0.12,463.87,2021-08-17,2023-12-10,Fall,Evening,Email Campaign,845,2768.92,Low Risk
+Cust_9Uir8H,Trans_Ymw8Ul,15,92.69,Sports,South America,0.79,4585.78,2022-07-29,2023-10-05,Fall,Evening,Email Campaign,433,1390.35,High Risk
+Cust_04Fncy,Trans_Wetaoh,10,27.0,Clothing,Europe,0.93,4859.6,2021-05-02,2023-10-31,Winter,Morning,Discount,912,270.0,High Risk
+Cust_Psoy21,Trans_4My5Te,11,56.65,Sports,North America,0.88,2838.28,2020-04-04,2023-03-10,Summer,Afternoon,Email Campaign,1070,623.15,High Risk
+Cust_2Zu5Aq,Trans_Ph2T60,16,63.65,Clothing,Asia,0.92,2266.08,2021-04-28,2023-06-25,Winter,Morning,Loyalty Program,788,1018.4,High Risk
+Cust_At3Y5L,Trans_Tzb9Rc,12,149.61,Sports,Asia,0.49,7714.8,2022-08-03,2023-06-07,Summer,Evening,Discount,308,1795.3200000000002,Medium Risk
+Cust_Kyhbn9,Trans_G29Pb3,16,130.88,Clothing,Asia,0.37,5665.15,2021-11-05,2023-09-04,Fall,Afternoon,Discount,668,2094.08,Medium Risk
+Cust_C7P5Yl,Trans_96He7Z,16,198.48,Sports,Europe,0.79,7574.12,2022-11-02,2023-12-19,Spring,Afternoon,Discount,412,3175.68,High Risk
+Cust_L2Ia76,Trans_U6Uhct,8,175.36,Home,Europe,0.15,8042.53,2021-12-31,2023-12-18,Winter,Morning,Loyalty Program,717,1402.88,Low Risk
+Cust_J5Cpev,Trans_Gvepxw,8,163.79,Clothing,South America,0.07,7110.26,2022-06-28,2023-07-23,Summer,Afternoon,Loyalty Program,390,1310.32,Low Risk
+Cust_Dlbe0F,Trans_9C412P,18,70.52,Home,Europe,0.02,4691.99,2022-05-18,2023-12-10,Summer,Afternoon,Loyalty Program,571,1269.36,Low Risk
+Cust_Ao7V8X,Trans_Weqkre,2,117.8,Electronics,South America,0.98,7399.22,2020-03-12,2023-12-20,Summer,Morning,Discount,1378,235.6,High Risk
+Cust_Ehsn3R,Trans_Zqscus,8,106.62,Electronics,Europe,0.72,5361.79,2020-06-06,2023-09-08,Fall,Evening,Discount,1189,852.96,High Risk
+Cust_Rmz18Q,Trans_T97Anb,12,48.78,Home,South America,0.69,7934.92,2022-03-10,2023-04-15,Fall,Afternoon,Discount,401,585.36,High Risk
+Cust_Mavfaq,Trans_92K01D,12,170.4,Clothing,Asia,0.98,4013.77,2021-03-06,2023-03-05,Winter,Evening,Discount,729,2044.8000000000002,High Risk
+Cust_L36Biv,Trans_Vptzs1,8,148.72,Clothing,South America,0.22,3329.23,2020-02-10,2023-01-15,Spring,Afternoon,Discount,1070,1189.76,Low Risk
+Cust_Gadl6I,Trans_Pjdqza,16,84.64,Clothing,Asia,0.8,6954.09,2022-06-27,2023-05-28,Summer,Evening,Discount,335,1354.24,High Risk
+Cust_4Oq2Ty,Trans_Wd5Vdm,4,182.82,Clothing,North America,0.3,7468.75,2020-12-20,2023-11-30,Summer,Morning,Email Campaign,1075,731.28,Low Risk
+Cust_Mhnrdu,Trans_X00M7O,7,39.52,Sports,South America,0.7,9081.92,2020-06-14,2023-08-11,Winter,Afternoon,Loyalty Program,1153,276.64000000000004,High Risk
+Cust_0Zu8Mv,Trans_Pkv0Kg,2,54.45,Clothing,North America,0.51,8942.72,2020-08-18,2023-05-06,Spring,Evening,Loyalty Program,991,108.9,Medium Risk
+Cust_T8Hjab,Trans_Xvkbxw,12,66.94,Home,Europe,0.94,9123.13,2020-07-15,2023-09-16,Winter,Afternoon,Email Campaign,1158,803.28,High Risk
+Cust_R8Sg8R,Trans_Ub040N,5,154.07,Clothing,North America,0.9,4336.89,2022-10-02,2023-07-11,Winter,Morning,Discount,282,770.3499999999999,High Risk
+Cust_E6Evq0,Trans_84Jofk,8,132.04,Home,South America,0.45,5024.15,2022-06-19,2023-07-25,Summer,Evening,Discount,401,1056.32,Medium Risk
+Cust_1Sldim,Trans_2Mogwp,7,106.65,Home,Asia,0.87,3390.13,2021-09-09,2023-12-10,Summer,Afternoon,Email Campaign,822,746.5500000000001,High Risk
+Cust_Neknqi,Trans_N01Ba1,13,96.48,Home,South America,0.51,5432.61,2021-02-16,2023-01-14,Summer,Evening,Loyalty Program,697,1254.24,Medium Risk
+Cust_Bd01Vh,Trans_C73W0M,18,36.0,Sports,North America,0.97,9812.93,2021-05-02,2023-06-03,Summer,Morning,Discount,762,648.0,High Risk
+Cust_3P2Umq,Trans_Hib9R5,5,58.64,Clothing,South America,0.29,853.67,2021-07-10,2023-10-03,Summer,Afternoon,Loyalty Program,815,293.2,Low Risk
+Cust_Cicp7N,Trans_4N30Kz,7,127.07,Home,South America,0.03,808.59,2022-07-27,2023-11-21,Summer,Afternoon,Loyalty Program,482,889.49,Low Risk
+Cust_Dxjw66,Trans_Rql5Su,15,54.01,Clothing,Europe,0.37,1329.95,2022-03-03,2023-01-14,Fall,Afternoon,Loyalty Program,317,810.15,Medium Risk
+Cust_Uwn4O4,Trans_Xrjlza,9,191.37,Electronics,Europe,0.38,7638.59,2020-08-29,2023-06-11,Spring,Evening,Email Campaign,1016,1722.33,Medium Risk
+Cust_Sq2Bnj,Trans_Kvg3Mj,9,177.36,Clothing,Europe,0.03,5862.0,2021-08-11,2023-10-07,Spring,Evening,Discount,787,1596.2400000000002,Low Risk
+Cust_Hmad9E,Trans_4A0J99,10,25.39,Electronics,Europe,0.01,1626.75,2021-01-08,2023-02-24,Summer,Morning,Loyalty Program,777,253.9,Low Risk
+Cust_R2N6Wi,Trans_19Fsdq,15,47.51,Clothing,South America,0.63,2152.67,2022-08-14,2023-07-11,Fall,Afternoon,Loyalty Program,331,712.65,Medium Risk
+Cust_95Ejom,Trans_Fp5Y5C,5,124.45,Clothing,South America,0.57,4353.98,2020-02-03,2023-10-17,Winter,Afternoon,Email Campaign,1352,622.25,Medium Risk
+Cust_My4L96,Trans_Qaiy0D,5,164.65,Clothing,Asia,0.51,4463.92,2022-01-28,2023-10-01,Winter,Afternoon,Loyalty Program,611,823.25,Medium Risk
+Cust_Nffgnw,Trans_Lrolbp,2,63.77,Sports,Asia,0.59,8954.62,2020-12-05,2023-11-18,Spring,Morning,Loyalty Program,1078,127.54,Medium Risk
+Cust_3Phypg,Trans_16Xhhv,7,196.61,Sports,Europe,0.4,9177.62,2022-06-07,2023-11-22,Summer,Afternoon,Discount,533,1376.27,Medium Risk
+Cust_A3An68,Trans_Bbmyx9,16,123.76,Clothing,Asia,0.75,751.93,2021-06-19,2023-10-16,Fall,Evening,Email Campaign,849,1980.16,High Risk
+Cust_19Qey0,Trans_Nsur8Z,16,101.13,Clothing,South America,0.65,4048.74,2020-11-09,2023-10-28,Summer,Afternoon,Discount,1083,1618.08,Medium Risk
+Cust_Nudvh6,Trans_Gpvvri,5,50.64,Sports,Europe,0.29,1321.61,2021-10-14,2023-03-10,Summer,Afternoon,Loyalty Program,512,253.2,Low Risk
+Cust_Z6Mngy,Trans_Pl5Klh,3,52.32,Clothing,Asia,0.86,9207.84,2020-05-25,2023-06-28,Fall,Afternoon,Loyalty Program,1129,156.96,High Risk
+Cust_Lgm1Ky,Trans_C367Lu,14,129.36,Home,Europe,0.55,954.01,2021-10-26,2023-09-12,Summer,Morning,Discount,686,1811.0400000000002,Medium Risk
+Cust_7Cjbbc,Trans_2Nnn7K,8,71.48,Electronics,South America,0.06,4807.6,2021-01-05,2023-06-03,Summer,Evening,Loyalty Program,879,571.84,Low Risk
+Cust_Idy7Ll,Trans_Pmngiu,11,41.46,Home,South America,0.75,2571.43,2022-09-15,2023-03-08,Winter,Evening,Loyalty Program,174,456.06,High Risk
+Cust_Geb9Ee,Trans_50C36K,5,71.61,Home,South America,0.23,1569.89,2022-01-31,2023-07-22,Spring,Evening,Email Campaign,537,358.05,Low Risk
+Cust_Fpcuq8,Trans_S86Yvz,12,157.5,Clothing,South America,0.68,4382.02,2021-07-23,2023-03-07,Fall,Evening,Loyalty Program,592,1890.0,High Risk
+Cust_8Lq2Go,Trans_Ispyl7,8,111.39,Home,North America,0.67,5735.41,2020-09-29,2023-07-21,Spring,Evening,Discount,1025,891.12,High Risk
+Cust_76Oo72,Trans_Gkr5Ft,17,80.7,Home,North America,0.78,2406.59,2021-06-24,2023-11-02,Summer,Morning,Discount,861,1371.9,High Risk
+Cust_Gtwon9,Trans_H8C4Kx,16,118.42,Clothing,South America,0.97,4904.27,2021-03-08,2023-03-17,Fall,Afternoon,Loyalty Program,739,1894.72,High Risk
+Cust_0Phl02,Trans_Whougc,19,89.04,Home,South America,0.35,4938.92,2020-06-16,2023-01-03,Summer,Morning,Discount,931,1691.7600000000002,Medium Risk
+Cust_Wvvesf,Trans_Pac82K,8,113.75,Electronics,North America,0.36,9336.87,2021-10-14,2023-09-03,Summer,Morning,Email Campaign,689,910.0,Medium Risk
+Cust_Ishlyh,Trans_Ys65Hm,10,158.64,Clothing,South America,0.54,6616.83,2022-03-09,2023-10-26,Fall,Morning,Discount,596,1586.3999999999999,Medium Risk
+Cust_Qvjsxg,Trans_70Kw0V,12,77.94,Home,North America,0.07,8790.83,2022-12-14,2023-06-06,Spring,Evening,Email Campaign,174,935.28,Low Risk
+Cust_0Hrxv8,Trans_P086T0,2,141.46,Home,North America,0.85,8020.1,2021-11-04,2023-10-06,Winter,Afternoon,Loyalty Program,701,282.92,High Risk
+Cust_Vpsuft,Trans_Wqctl2,1,85.09,Sports,South America,0.83,480.57,2020-01-08,2023-08-02,Fall,Afternoon,Email Campaign,1302,85.09,High Risk
+Cust_Ljqa01,Trans_Aa0Age,12,184.11,Sports,North America,0.52,6089.42,2022-09-24,2023-08-03,Summer,Morning,Discount,313,2209.32,Medium Risk
+Cust_R2C9Gc,Trans_Wfhuu2,14,192.94,Home,South America,0.93,826.2,2022-12-09,2023-01-31,Summer,Evening,Email Campaign,53,2701.16,High Risk
+Cust_Xes4Hy,Trans_U1K0Jh,14,137.21,Sports,Asia,0.99,7451.96,2022-03-07,2023-09-04,Summer,Afternoon,Email Campaign,546,1920.94,High Risk
+Cust_H79Cfu,Trans_Ak7Lf0,4,33.27,Sports,North America,0.25,1560.92,2020-04-18,2023-01-14,Spring,Evening,Email Campaign,1001,133.08,Low Risk
+Cust_Vi56Du,Trans_90Bi56,5,23.3,Electronics,Europe,0.1,1259.42,2022-10-27,2023-03-30,Fall,Morning,Loyalty Program,154,116.5,Low Risk
+Cust_Y5Fn72,Trans_81D3Tz,13,94.32,Sports,Europe,0.12,4603.64,2020-06-06,2023-03-14,Fall,Morning,Loyalty Program,1011,1226.1599999999999,Low Risk
+Cust_Gokxyk,Trans_Qdyz7L,6,56.35,Sports,Europe,0.44,6553.84,2021-06-01,2023-03-27,Winter,Evening,Email Campaign,664,338.1,Medium Risk
+Cust_Wibbuz,Trans_L7F4Q0,7,166.62,Sports,Europe,0.42,8510.37,2021-11-10,2023-02-04,Summer,Afternoon,Discount,451,1166.3400000000001,Medium Risk
+Cust_Bp4Pav,Trans_40Nzki,5,125.96,Sports,Asia,0.78,2493.12,2023-01-01,2023-01-31,Winter,Afternoon,Discount,30,629.8,High Risk
+Cust_1Fqnbn,Trans_R4Thr4,7,85.8,Home,South America,0.69,660.83,2021-01-19,2023-04-10,Fall,Afternoon,Discount,811,600.6,High Risk
+Cust_F5Q0B2,Trans_F2H1R5,2,194.66,Clothing,Europe,0.98,3839.79,2021-12-28,2023-11-19,Summer,Morning,Email Campaign,691,389.32,High Risk
+Cust_Ydxawy,Trans_M1Oez9,18,89.98,Electronics,South America,0.95,2487.01,2022-08-09,2023-06-30,Spring,Morning,Email Campaign,325,1619.64,High Risk
+Cust_N7Emim,Trans_Pas3Ye,2,150.16,Clothing,South America,0.18,9124.02,2021-07-13,2023-04-08,Spring,Afternoon,Discount,634,300.32,Low Risk
+Cust_Q6Ploh,Trans_Gvvaru,5,111.69,Electronics,North America,0.59,5858.68,2022-05-03,2023-07-30,Fall,Morning,Discount,453,558.45,Medium Risk
+Cust_Tbzwdc,Trans_19J1Hx,9,119.91,Clothing,Asia,0.05,3090.02,2020-08-16,2023-03-01,Summer,Evening,Discount,927,1079.19,Low Risk
+Cust_Pgavbv,Trans_Rmm9Ze,8,187.63,Clothing,Asia,0.73,6989.85,2021-11-13,2023-03-03,Spring,Afternoon,Discount,475,1501.04,High Risk
+Cust_Jz5Rdm,Trans_Vzoanw,1,128.38,Clothing,Europe,0.79,224.41,2021-02-08,2023-04-30,Winter,Morning,Discount,811,128.38,High Risk
+Cust_Vs3Hj5,Trans_V9Sgjz,12,129.19,Electronics,South America,0.59,3752.44,2021-05-29,2023-06-29,Spring,Evening,Email Campaign,761,1550.28,Medium Risk
+Cust_Pvcl6R,Trans_Zmhc6F,5,159.66,Clothing,South America,0.9,1818.78,2020-05-18,2023-05-19,Fall,Morning,Loyalty Program,1096,798.3,High Risk
+Cust_Hsxqxd,Trans_3Ua9U9,19,179.04,Sports,Asia,0.83,3206.51,2020-12-03,2023-02-23,Winter,Morning,Discount,812,3401.7599999999998,High Risk
+Cust_Bujbz6,Trans_78Evt9,10,26.14,Electronics,Asia,0.71,7601.14,2022-08-04,2023-11-28,Summer,Morning,Email Campaign,481,261.4,High Risk
+Cust_9Vvozw,Trans_37Cclr,12,98.86,Clothing,Asia,0.99,4351.68,2021-01-05,2023-04-04,Fall,Afternoon,Email Campaign,819,1186.32,High Risk
+Cust_Omdcvq,Trans_Zixg1U,10,83.06,Home,North America,0.67,9504.35,2022-10-20,2023-11-25,Winter,Afternoon,Discount,401,830.6,High Risk
+Cust_Ct05R4,Trans_Iodp0P,4,62.53,Home,North America,0.48,3155.92,2020-05-25,2023-01-21,Spring,Evening,Discount,971,250.12,Medium Risk
+Cust_La3Enh,Trans_Yphrkc,10,172.95,Electronics,Asia,0.69,9734.56,2021-06-12,2023-09-14,Summer,Morning,Discount,824,1729.5,High Risk
+Cust_Nh2822,Trans_Ssdium,6,187.24,Electronics,Asia,0.34,2912.16,2022-01-30,2023-03-18,Summer,Morning,Discount,412,1123.44,Medium Risk
+Cust_I1R657,Trans_0Snss5,1,59.38,Clothing,Europe,0.45,3908.68,2022-02-04,2023-12-02,Winter,Afternoon,Discount,666,59.38,Medium Risk
+Cust_L7Aeyh,Trans_Ljho5V,18,92.54,Electronics,North America,0.27,4731.67,2020-05-05,2023-02-22,Winter,Morning,Discount,1023,1665.72,Low Risk
+Cust_Gzjtjf,Trans_Uhfvn1,9,42.62,Home,Europe,0.88,1301.08,2020-06-03,2023-04-16,Summer,Evening,Discount,1047,383.58,High Risk
+Cust_Irab7Q,Trans_Pipwph,17,108.82,Electronics,Europe,0.62,1503.05,2021-10-27,2023-10-29,Summer,Evening,Discount,732,1849.9399999999998,Medium Risk
+Cust_We5Ajq,Trans_D2K39W,11,156.96,Electronics,Asia,0.79,5367.41,2022-06-16,2023-03-24,Summer,Morning,Loyalty Program,281,1726.5600000000002,High Risk
+Cust_Kpmfiz,Trans_Omfbtw,19,111.06,Home,Europe,0.08,6128.07,2022-11-01,2023-01-08,Summer,Evening,Discount,68,2110.14,Low Risk
+Cust_9Swhoc,Trans_E0Vi1Q,12,23.14,Home,Europe,0.42,2447.17,2021-09-15,2023-07-25,Summer,Evening,Discount,678,277.68,Medium Risk
+Cust_Hcj94T,Trans_Bk89Lo,6,59.47,Sports,Europe,0.27,5205.68,2021-12-14,2023-09-22,Summer,Evening,Email Campaign,647,356.82,Low Risk
+Cust_B1Vt98,Trans_Omd1N3,8,193.12,Electronics,Europe,0.55,6997.52,2020-06-27,2023-05-27,Summer,Afternoon,Email Campaign,1064,1544.96,Medium Risk
+Cust_J5Yi4I,Trans_Cy89Ez,5,64.11,Home,South America,0.93,1620.66,2021-09-26,2023-06-07,Winter,Evening,Email Campaign,619,320.55,High Risk
+Cust_Sliddv,Trans_Vfrl1K,19,63.06,Home,South America,0.98,4355.47,2020-10-23,2023-08-26,Winter,Evening,Loyalty Program,1037,1198.14,High Risk
+Cust_Askmxz,Trans_K9Tscl,4,90.38,Home,South America,0.29,978.38,2022-05-02,2023-01-28,Spring,Evening,Loyalty Program,271,361.52,Low Risk
+Cust_Bfrh0C,Trans_F54Ign,10,32.38,Sports,North America,0.59,7454.68,2022-12-14,2023-10-19,Summer,Morning,Loyalty Program,309,323.8,Medium Risk
+Cust_7Vnpba,Trans_Dwos6G,13,172.98,Clothing,South America,0.37,9483.85,2020-09-01,2023-12-15,Winter,Evening,Email Campaign,1200,2248.74,Medium Risk
+Cust_Nlvmps,Trans_I7Zrdy,19,178.29,Electronics,North America,0.67,3935.02,2021-06-21,2023-01-27,Summer,Afternoon,Loyalty Program,585,3387.5099999999998,High Risk
+Cust_B0K8Gl,Trans_Hcl9Oe,14,94.49,Sports,Europe,0.18,2821.86,2021-10-15,2023-08-11,Summer,Afternoon,Discount,665,1322.86,Low Risk
+Cust_Z1Amtk,Trans_P32O5D,3,52.57,Clothing,North America,0.09,3044.02,2020-10-07,2023-04-13,Summer,Evening,Discount,918,157.71,Low Risk
+Cust_Rqgh8S,Trans_We6Bvs,10,146.37,Clothing,Asia,0.65,8814.39,2020-03-08,2023-04-11,Fall,Evening,Discount,1129,1463.7,Medium Risk
+Cust_62Dfnk,Trans_Ux18Zy,7,194.0,Home,Asia,0.85,1545.96,2021-08-26,2023-09-14,Summer,Afternoon,Loyalty Program,749,1358.0,High Risk
+Cust_8Dab7Z,Trans_A1Axvu,12,111.61,Home,Europe,0.35,7034.56,2021-02-22,2023-11-19,Fall,Morning,Discount,1000,1339.32,Medium Risk
+Cust_Kyn4O7,Trans_Ve6B5I,7,58.6,Home,Asia,0.57,3155.64,2020-01-29,2023-02-13,Spring,Evening,Loyalty Program,1111,410.2,Medium Risk
+Cust_50Dehi,Trans_1Tue9W,13,85.9,Home,South America,0.0,7282.16,2020-06-01,2023-09-16,Fall,Evening,Email Campaign,1202,1116.7,Low Risk
+Cust_Uluj2Q,Trans_Ujgux5,9,72.4,Home,North America,0.61,214.35,2020-06-28,2023-08-27,Summer,Afternoon,Loyalty Program,1155,651.6,Medium Risk
+Cust_E36X5D,Trans_4Xaqe3,9,43.98,Sports,Europe,0.99,5866.6,2021-05-12,2023-03-25,Spring,Afternoon,Email Campaign,682,395.82,High Risk
+Cust_I1H88V,Trans_Dtr85G,7,97.62,Home,South America,0.37,9849.78,2020-03-01,2023-08-05,Spring,Evening,Loyalty Program,1252,683.34,Medium Risk
+Cust_Wwd1Ku,Trans_Ryhc7W,3,126.53,Sports,Asia,0.18,8145.28,2022-05-22,2023-10-21,Winter,Morning,Discount,517,379.59000000000003,Low Risk
+Cust_Gq6Iqf,Trans_97Vsdd,10,125.55,Electronics,Europe,0.68,7587.96,2021-02-23,2023-07-08,Winter,Evening,Discount,865,1255.5,High Risk
+Cust_8Zjaam,Trans_Dzo8N0,3,21.49,Electronics,Europe,0.28,512.54,2020-01-15,2023-03-20,Winter,Evening,Email Campaign,1160,64.47,Low Risk
+Cust_Krox23,Trans_L267Kw,3,36.5,Electronics,North America,0.24,239.74,2021-12-18,2023-02-25,Summer,Afternoon,Email Campaign,434,109.5,Low Risk
+Cust_3Qec3M,Trans_5O3J05,15,184.09,Home,South America,0.93,9711.91,2021-09-15,2023-07-29,Winter,Evening,Email Campaign,682,2761.35,High Risk
+Cust_Cszux1,Trans_Imilk6,3,194.86,Home,Asia,0.68,9935.23,2022-08-03,2023-04-15,Fall,Afternoon,Loyalty Program,255,584.58,High Risk
+Cust_8Tog5X,Trans_Qe3I3J,17,161.22,Electronics,Asia,0.66,8558.36,2021-08-12,2023-12-13,Fall,Evening,Discount,853,2740.74,Medium Risk
+Cust_T09Rl3,Trans_Kdvr0E,7,119.87,Sports,Europe,0.95,558.69,2020-06-08,2023-01-27,Spring,Afternoon,Loyalty Program,963,839.09,High Risk
+Cust_Tf0Qu6,Trans_T63Lwb,3,185.75,Clothing,Asia,0.07,4916.82,2021-11-29,2023-03-11,Fall,Morning,Email Campaign,467,557.25,Low Risk
+Cust_1Rmlmn,Trans_51Aiew,10,63.47,Sports,Europe,0.23,2677.77,2020-02-05,2023-06-07,Summer,Morning,Discount,1218,634.7,Low Risk
+Cust_Cid5Ig,Trans_6W5K0N,17,28.47,Electronics,Asia,0.28,8136.53,2022-08-18,2023-01-16,Fall,Morning,Discount,151,483.99,Low Risk
+Cust_Whqybh,Trans_Hvps68,2,195.91,Sports,North America,0.92,3510.52,2022-08-07,2023-09-10,Fall,Evening,Discount,399,391.82,High Risk
+Cust_Zwykhh,Trans_Hepblr,15,174.44,Sports,South America,0.48,2654.11,2022-05-04,2023-12-19,Winter,Evening,Discount,594,2616.6,Medium Risk
+Cust_8Tz313,Trans_9Ryv6Q,4,45.26,Electronics,South America,0.74,3073.76,2021-09-18,2023-06-11,Spring,Morning,Email Campaign,631,181.04,High Risk
+Cust_Qhp53U,Trans_N5Wxmr,18,72.15,Home,Asia,0.14,3996.52,2022-02-09,2023-06-10,Spring,Afternoon,Loyalty Program,486,1298.7,Low Risk
+Cust_Ofren2,Trans_Quyh8A,17,170.09,Clothing,South America,0.69,4249.43,2021-11-21,2023-08-01,Summer,Evening,Discount,618,2891.53,High Risk
+Cust_409Jkx,Trans_Oj1Ekq,8,114.24,Electronics,Europe,0.87,3620.15,2020-01-02,2023-07-20,Winter,Morning,Email Campaign,1295,913.92,High Risk
+Cust_6Wg6Kz,Trans_17A1Ln,1,65.81,Electronics,South America,0.14,602.51,2022-09-09,2023-06-01,Spring,Morning,Loyalty Program,265,65.81,Low Risk
+Cust_Mj68Ck,Trans_U30T4V,8,41.55,Clothing,North America,0.61,7926.81,2022-04-28,2023-03-02,Winter,Afternoon,Email Campaign,308,332.4,Medium Risk
+Cust_Lhqpt8,Trans_J7Li9P,10,154.61,Sports,South America,0.67,5696.18,2021-11-23,2023-11-17,Winter,Morning,Email Campaign,724,1546.1000000000001,High Risk
+Cust_C8D1Ao,Trans_Dfpfu3,11,84.67,Home,Asia,0.13,8780.32,2022-08-12,2023-01-07,Summer,Morning,Discount,148,931.37,Low Risk
+Cust_63X3G5,Trans_8W5Os9,16,130.78,Home,South America,0.79,3782.48,2020-12-09,2023-03-20,Fall,Afternoon,Email Campaign,831,2092.48,High Risk
+Cust_81Ljxg,Trans_Eu0Nf8,19,124.07,Clothing,Asia,0.72,5764.42,2020-11-05,2023-08-19,Winter,Morning,Loyalty Program,1017,2357.33,High Risk
+Cust_7Zo94W,Trans_K1X34I,4,101.85,Clothing,South America,0.99,795.14,2022-06-28,2023-09-10,Winter,Afternoon,Discount,439,407.4,High Risk
+Cust_K7Rg4H,Trans_Sqewgm,2,56.1,Sports,Asia,0.17,3259.82,2021-04-21,2023-09-08,Summer,Evening,Loyalty Program,870,112.2,Low Risk
+Cust_Jmjeer,Trans_9G2Bmg,13,188.02,Electronics,Asia,0.04,3506.75,2022-07-06,2023-12-28,Spring,Morning,Discount,540,2444.26,Low Risk
+Cust_Jt1126,Trans_Lbnpfa,11,70.76,Clothing,Europe,0.12,6211.9,2022-06-17,2023-10-29,Fall,Evening,Discount,499,778.36,Low Risk
+Cust_Z8913P,Trans_4T2M62,1,162.98,Clothing,Asia,0.3,7850.41,2021-06-28,2023-08-07,Spring,Afternoon,Loyalty Program,770,162.98,Low Risk
+Cust_C5Uc96,Trans_Uha352,13,151.95,Home,North America,0.96,7963.75,2020-10-02,2023-12-12,Fall,Evening,Email Campaign,1166,1975.35,High Risk
+Cust_Ycdz18,Trans_Qesa2D,18,120.89,Home,Asia,0.49,1210.31,2020-01-08,2023-08-22,Summer,Evening,Email Campaign,1322,2176.02,Medium Risk
+Cust_Juvgln,Trans_V5T6X1,8,124.89,Sports,North America,0.51,3106.6,2022-07-06,2023-10-31,Winter,Morning,Loyalty Program,482,999.12,Medium Risk
+Cust_L3Gjzl,Trans_8Gmaup,11,151.27,Home,Asia,0.61,9459.01,2022-08-12,2023-01-17,Winter,Evening,Discount,158,1663.97,Medium Risk
+Cust_Evcgp1,Trans_4R7Tea,16,181.49,Electronics,North America,0.53,6781.04,2022-01-12,2023-08-18,Fall,Evening,Loyalty Program,583,2903.84,Medium Risk
+Cust_Jpskey,Trans_Lrv54S,9,78.07,Home,Asia,0.59,9363.42,2021-06-09,2023-12-28,Spring,Afternoon,Loyalty Program,932,702.6299999999999,Medium Risk
+Cust_Cwvzj6,Trans_L1E4Xy,12,144.53,Electronics,Asia,0.13,6804.58,2022-11-20,2023-10-16,Winter,Evening,Discount,330,1734.3600000000001,Low Risk
+Cust_Wddhfs,Trans_Ycyfrq,14,95.18,Clothing,North America,0.8,6425.53,2021-03-18,2023-02-05,Fall,Evening,Loyalty Program,689,1332.52,High Risk
+Cust_Uouhgs,Trans_J5Sc7J,17,131.53,Electronics,Asia,0.31,1931.21,2022-10-08,2023-08-13,Spring,Evening,Email Campaign,309,2236.01,Low Risk
+Cust_0F3I55,Trans_G2997D,18,21.14,Clothing,North America,0.46,1521.42,2022-02-01,2023-06-17,Spring,Morning,Loyalty Program,501,380.52,Medium Risk
+Cust_Ycngif,Trans_Mif0Eu,17,79.84,Home,North America,0.08,3236.26,2021-11-12,2023-07-02,Summer,Evening,Loyalty Program,597,1357.28,Low Risk
+Cust_Uchsvt,Trans_Ccqmvt,1,162.69,Sports,South America,0.06,465.92,2020-04-17,2023-05-31,Fall,Afternoon,Discount,1139,162.69,Low Risk
+Cust_Su2Ag9,Trans_J9G4Qc,4,138.38,Electronics,Europe,0.71,5998.42,2021-01-15,2023-12-11,Summer,Evening,Discount,1060,553.52,High Risk
+Cust_00778J,Trans_Iu49Fh,12,79.27,Electronics,Europe,0.02,5586.1,2020-06-26,2023-01-12,Fall,Evening,Email Campaign,930,951.24,Low Risk
+Cust_Ehkxdy,Trans_5N7I05,9,96.66,Home,Europe,0.99,2428.46,2021-01-10,2023-02-06,Spring,Morning,Loyalty Program,757,869.9399999999999,High Risk
+Cust_76Dh2E,Trans_Abkpk6,10,136.91,Home,Asia,0.57,4500.14,2022-12-06,2023-03-18,Winter,Morning,Loyalty Program,102,1369.1,Medium Risk
+Cust_Kbafnd,Trans_Heqafn,3,149.28,Clothing,South America,0.17,5141.95,2022-11-13,2023-04-20,Summer,Evening,Discount,158,447.84000000000003,Low Risk
+Cust_Q9Ol7X,Trans_Yl4Spq,10,107.68,Clothing,Asia,0.95,7390.76,2022-07-26,2023-05-10,Fall,Morning,Discount,288,1076.8000000000002,High Risk
+Cust_Sla4Qo,Trans_N8Olfs,11,153.3,Sports,Asia,0.51,2630.82,2021-05-21,2023-07-21,Winter,Morning,Discount,791,1686.3000000000002,Medium Risk
+Cust_0Iv6Rm,Trans_Bxzrtc,16,186.62,Sports,Asia,0.33,9241.84,2022-05-25,2023-08-14,Fall,Morning,Loyalty Program,446,2985.92,Low Risk
+Cust_71Yxxb,Trans_7Z0Vwp,18,159.57,Home,North America,0.94,8393.09,2020-04-10,2023-03-12,Summer,Evening,Discount,1066,2872.2599999999998,High Risk
+Cust_Ndq5Xx,Trans_Vg7Ro5,13,93.65,Clothing,South America,0.13,1089.7,2020-06-06,2023-07-19,Fall,Afternoon,Loyalty Program,1138,1217.45,Low Risk
+Cust_9Xideq,Trans_Av1I8G,1,87.75,Sports,Europe,0.03,2029.37,2020-08-19,2023-10-06,Winter,Afternoon,Loyalty Program,1143,87.75,Low Risk
+Cust_Ga31So,Trans_Jsk65T,17,106.46,Electronics,Asia,0.3,7583.38,2021-01-07,2023-08-21,Winter,Evening,Discount,956,1809.82,Low Risk
+Cust_Hr8Nds,Trans_Yc80Ni,13,196.02,Clothing,South America,0.31,8320.78,2020-10-23,2023-08-08,Spring,Afternoon,Email Campaign,1019,2548.26,Low Risk
+Cust_Uxw4Gx,Trans_Aydpd7,19,141.89,Electronics,Europe,0.58,3187.67,2021-09-01,2023-12-25,Spring,Afternoon,Loyalty Program,845,2695.91,Medium Risk
+Cust_V5Tafh,Trans_Ytzq3T,13,61.99,Clothing,Europe,0.85,9106.12,2022-03-03,2023-07-16,Winter,Evening,Discount,500,805.87,High Risk
+Cust_Qt4Gl7,Trans_Irlvq8,6,29.5,Home,Europe,0.91,2997.78,2021-01-25,2023-06-29,Spring,Morning,Discount,885,177.0,High Risk
+Cust_7T2S58,Trans_J5Su3W,6,38.89,Sports,Asia,0.97,5138.28,2021-05-27,2023-07-22,Fall,Evening,Loyalty Program,786,233.34,High Risk
+Cust_Nq5322,Trans_Ancre5,12,27.15,Clothing,Europe,0.97,5279.37,2021-12-10,2023-10-23,Winter,Evening,Email Campaign,682,325.79999999999995,High Risk
+Cust_Nytyje,Trans_909Vwr,16,191.02,Sports,North America,0.26,6216.92,2020-09-12,2023-11-19,Winter,Afternoon,Email Campaign,1163,3056.32,Low Risk
+Cust_Mz1I4W,Trans_Rrdppv,11,198.87,Sports,Asia,0.1,316.59,2020-03-03,2023-05-16,Summer,Evening,Loyalty Program,1169,2187.57,Low Risk
+Cust_Gz0Lp0,Trans_Cwf7Le,17,145.21,Home,Europe,0.54,2760.13,2022-07-03,2023-06-16,Spring,Evening,Discount,348,2468.57,Medium Risk
+Cust_35Sbtw,Trans_Okjrbl,1,49.53,Home,Asia,0.49,4965.13,2021-11-17,2023-09-10,Summer,Morning,Email Campaign,662,49.53,Medium Risk
+Cust_1Hvuwi,Trans_Fs8Avf,5,139.2,Clothing,Asia,1.0,3570.07,2022-11-25,2023-03-20,Fall,Evening,Loyalty Program,115,696.0,High Risk
+Cust_Lpdgdp,Trans_Tl34Mr,1,191.83,Home,Europe,0.24,7275.93,2022-05-06,2023-04-11,Spring,Evening,Email Campaign,340,191.83,Low Risk
+Cust_G0Kxd0,Trans_2Wq645,19,54.32,Sports,Europe,0.55,5566.19,2021-01-11,2023-03-02,Fall,Evening,Loyalty Program,780,1032.08,Medium Risk
+Cust_69M601,Trans_H263Ft,5,92.5,Home,Asia,0.97,512.41,2020-02-10,2023-12-10,Fall,Afternoon,Loyalty Program,1399,462.5,High Risk
+Cust_Shmvso,Trans_Sa60Iz,10,36.69,Electronics,North America,0.73,5071.39,2020-07-21,2023-05-26,Summer,Evening,Discount,1039,366.9,High Risk
+Cust_1Sx45W,Trans_Aw0Bfc,18,155.51,Electronics,Asia,1.0,4603.7,2022-05-03,2023-12-17,Winter,Evening,Email Campaign,593,2799.18,High Risk
+Cust_Wym7Pk,Trans_Zc3Hhw,5,92.95,Sports,Europe,0.0,2740.21,2020-12-25,2023-05-25,Fall,Morning,Discount,881,464.75,Low Risk
+Cust_Me3Fvq,Trans_S5Dba2,12,61.17,Electronics,North America,0.98,8010.5,2021-05-09,2023-03-07,Winter,Morning,Email Campaign,667,734.04,High Risk
+Cust_Pggx93,Trans_6Onxfi,5,51.03,Home,Asia,0.69,9477.06,2022-03-13,2023-10-15,Spring,Morning,Email Campaign,581,255.15,High Risk
+Cust_G75Jiy,Trans_3Enpa6,7,46.81,Electronics,North America,0.86,4686.53,2022-05-20,2023-02-09,Winter,Evening,Discount,265,327.67,High Risk
+Cust_1Qbtzn,Trans_8Rciil,10,187.59,Electronics,South America,0.81,3051.57,2022-01-22,2023-02-04,Winter,Evening,Email Campaign,378,1875.9,High Risk
+Cust_085Gqj,Trans_Nhcoqz,16,123.98,Clothing,North America,0.59,2263.39,2021-10-20,2023-11-02,Spring,Evening,Email Campaign,743,1983.68,Medium Risk
+Cust_Lj9Iai,Trans_Ndogrh,14,199.34,Sports,South America,1.0,1520.28,2021-02-21,2023-02-02,Spring,Morning,Discount,711,2790.76,High Risk
+Cust_X4E3Un,Trans_M1Qrt3,11,115.29,Sports,Europe,0.12,1931.17,2021-01-22,2023-11-30,Fall,Afternoon,Loyalty Program,1042,1268.19,Low Risk
+Cust_Bjrzjl,Trans_0Pjlkv,2,42.6,Electronics,North America,0.8,3185.59,2021-11-10,2023-10-03,Winter,Afternoon,Discount,692,85.2,High Risk
+Cust_74Onjj,Trans_Bjhnu1,11,80.04,Sports,Europe,0.91,2971.37,2020-02-15,2023-10-28,Winter,Morning,Loyalty Program,1351,880.44,High Risk
+Cust_B87Qpa,Trans_Znx7Kp,4,72.15,Clothing,South America,0.48,800.46,2022-05-22,2023-11-12,Fall,Afternoon,Loyalty Program,539,288.6,Medium Risk
+Cust_Rireiw,Trans_Zqsc3O,16,58.44,Electronics,Europe,0.83,5859.62,2021-01-01,2023-09-13,Summer,Morning,Loyalty Program,985,935.04,High Risk
+Cust_Xrqlz9,Trans_Llzfa8,16,136.06,Home,South America,0.3,4096.09,2020-11-18,2023-12-17,Spring,Evening,Discount,1124,2176.96,Low Risk
+Cust_Lrbbqi,Trans_Gs6Ts6,16,156.61,Clothing,Asia,0.74,812.18,2022-01-18,2023-09-29,Spring,Afternoon,Loyalty Program,619,2505.76,High Risk
+Cust_E1Zpyn,Trans_Hpjsow,14,118.69,Home,Europe,0.12,7683.22,2020-03-06,2023-05-04,Winter,Afternoon,Discount,1154,1661.6599999999999,Low Risk
+Cust_Arliho,Trans_Ax2Bg2,17,153.74,Electronics,North America,0.87,5295.9,2021-08-24,2023-03-09,Spring,Afternoon,Email Campaign,562,2613.58,High Risk
+Cust_4U336M,Trans_34889J,17,139.03,Electronics,South America,0.62,5607.64,2022-09-23,2023-05-09,Summer,Evening,Discount,228,2363.51,Medium Risk
+Cust_Vt9Qkx,Trans_2Uquua,14,196.95,Home,South America,0.95,8112.47,2020-01-29,2023-02-16,Winter,Evening,Discount,1114,2757.2999999999997,High Risk
+Cust_Uk6R0D,Trans_H9Gy4S,3,73.13,Home,Europe,0.55,6939.31,2021-09-24,2023-07-23,Spring,Evening,Loyalty Program,667,219.39,Medium Risk
+Cust_N1Jbzv,Trans_4N5Wud,12,72.96,Sports,Asia,0.31,8559.61,2021-07-05,2023-06-02,Spring,Morning,Email Campaign,697,875.52,Low Risk
+Cust_6Krj4L,Trans_I8Btkx,10,94.97,Clothing,Europe,0.49,4629.95,2020-05-18,2023-08-02,Winter,Evening,Discount,1171,949.7,Medium Risk
+Cust_Fzflog,Trans_8Hh5I0,14,64.71,Electronics,North America,0.82,1425.86,2022-01-20,2023-09-10,Spring,Afternoon,Loyalty Program,598,905.9399999999999,High Risk
+Cust_E9Abkv,Trans_Fb6Rib,19,172.75,Electronics,Asia,0.76,2608.18,2021-11-26,2023-07-27,Spring,Evening,Email Campaign,608,3282.25,High Risk
+Cust_N7G1We,Trans_2Er0Ge,1,29.88,Sports,Asia,0.32,7046.68,2020-11-06,2023-10-19,Winter,Morning,Loyalty Program,1077,29.88,Low Risk
+Cust_Edw3O8,Trans_Oaqrub,16,141.43,Sports,Europe,0.71,463.05,2020-02-25,2023-03-18,Winter,Morning,Discount,1117,2262.88,High Risk
+Cust_Qo9Tmu,Trans_Mq0Xp8,5,105.83,Sports,Asia,0.89,7172.2,2020-02-09,2023-06-16,Winter,Morning,Email Campaign,1223,529.15,High Risk
+Cust_Kvqrzg,Trans_Ajr7Ez,11,65.03,Home,North America,0.76,9736.28,2022-09-21,2023-04-09,Winter,Evening,Loyalty Program,200,715.33,High Risk
+Cust_O1Xkqf,Trans_Nol6Xo,16,135.57,Home,North America,0.51,5212.71,2022-11-10,2023-08-23,Winter,Afternoon,Discount,286,2169.12,Medium Risk
+Cust_Kg54A4,Trans_Wh7Bv3,17,108.83,Sports,South America,0.24,8049.43,2022-11-11,2023-03-30,Spring,Evening,Discount,139,1850.11,Low Risk
+Cust_Gjl1C1,Trans_Dgr4Uh,19,135.42,Sports,Asia,0.16,5852.94,2021-07-02,2023-09-13,Fall,Evening,Loyalty Program,803,2572.9799999999996,Low Risk
+Cust_Oibya9,Trans_2Hw4C6,10,69.24,Electronics,North America,0.45,4109.23,2022-03-11,2023-11-11,Spring,Evening,Discount,610,692.4,Medium Risk
+Cust_5Te137,Trans_Qaziec,8,160.84,Electronics,North America,0.43,397.68,2020-10-27,2023-04-01,Winter,Evening,Email Campaign,886,1286.72,Medium Risk
+Cust_B6Yvde,Trans_27Ig0B,19,39.21,Clothing,South America,0.37,1409.79,2022-05-19,2023-11-04,Summer,Morning,Loyalty Program,534,744.99,Medium Risk
+Cust_Rflfy3,Trans_8Wrmwa,8,112.8,Electronics,Asia,0.09,7964.09,2020-11-22,2023-02-24,Summer,Evening,Email Campaign,824,902.4,Low Risk
+Cust_Bs6Bnn,Trans_9Iwm79,2,183.51,Clothing,Europe,0.07,4298.67,2021-06-06,2023-03-28,Winter,Evening,Loyalty Program,660,367.02,Low Risk
+Cust_Hksu1G,Trans_Ccwq91,1,33.59,Clothing,South America,0.69,9657.0,2022-06-12,2023-09-25,Spring,Afternoon,Loyalty Program,470,33.59,High Risk
+Cust_Zp9Ja4,Trans_Z15J50,15,153.27,Electronics,South America,0.03,6792.22,2022-09-28,2023-02-13,Winter,Afternoon,Loyalty Program,138,2299.05,Low Risk
+Cust_1A6Pxs,Trans_2W5Cv6,3,93.82,Clothing,South America,0.52,5037.6,2022-08-18,2023-02-11,Fall,Afternoon,Email Campaign,177,281.46,Medium Risk
+Cust_Re9C14,Trans_Na657I,11,169.75,Electronics,Europe,0.43,9992.02,2022-10-29,2023-11-22,Summer,Evening,Email Campaign,389,1867.25,Medium Risk
+Cust_F3Jp57,Trans_Rkhwkw,1,139.82,Sports,South America,0.36,9459.88,2021-04-06,2023-04-09,Summer,Evening,Email Campaign,733,139.82,Medium Risk
+Cust_Z5H6I8,Trans_Cmae34,6,88.99,Sports,North America,0.52,1491.97,2020-04-06,2023-03-05,Summer,Evening,Loyalty Program,1063,533.9399999999999,Medium Risk
+Cust_9Fd80S,Trans_60Rmdr,18,180.85,Electronics,South America,0.13,286.67,2021-08-25,2023-03-17,Summer,Morning,Loyalty Program,569,3255.2999999999997,Low Risk
+Cust_51X7Xg,Trans_0A0Nlq,17,99.69,Sports,Asia,0.42,2385.38,2021-10-12,2023-08-05,Fall,Afternoon,Loyalty Program,662,1694.73,Medium Risk
+Cust_Qklj7V,Trans_Sxahv8,18,115.41,Electronics,Europe,0.14,5533.83,2021-05-04,2023-03-09,Spring,Evening,Loyalty Program,674,2077.38,Low Risk
+Cust_3V2Uwh,Trans_Qplaq7,11,36.67,Electronics,North America,0.49,2817.98,2020-10-26,2023-06-04,Spring,Afternoon,Email Campaign,951,403.37,Medium Risk
+Cust_5Cu1N4,Trans_Ddbcq0,14,197.61,Home,North America,0.4,4297.03,2022-03-11,2023-09-07,Spring,Afternoon,Email Campaign,545,2766.54,Medium Risk
+Cust_Uz1Zpq,Trans_H57Mqx,8,87.41,Electronics,North America,0.18,1511.86,2020-11-03,2023-12-31,Fall,Morning,Loyalty Program,1153,699.28,Low Risk
+Cust_Dnv9G4,Trans_4L8Hld,3,131.52,Electronics,Europe,0.34,216.75,2021-02-22,2023-03-05,Summer,Morning,Discount,741,394.56000000000006,Medium Risk
+Cust_Bjml8V,Trans_80Rimm,9,44.44,Home,North America,0.77,5738.91,2020-10-31,2023-12-17,Winter,Evening,Loyalty Program,1142,399.96,High Risk
+Cust_G7Z5Tj,Trans_5V65P7,2,163.25,Sports,South America,0.89,1422.75,2020-01-08,2023-11-30,Spring,Afternoon,Email Campaign,1422,326.5,High Risk
+Cust_3932Ng,Trans_Jzriq5,12,28.21,Sports,Asia,0.01,4099.81,2021-06-17,2023-02-23,Winter,Afternoon,Loyalty Program,616,338.52,Low Risk
+Cust_4Kytz2,Trans_Swd5Jh,10,88.07,Home,North America,0.98,3463.02,2021-02-03,2023-10-26,Spring,Afternoon,Email Campaign,995,880.6999999999999,High Risk
+Cust_7P90Ki,Trans_51Kgje,17,143.34,Clothing,Asia,0.42,3853.07,2021-09-10,2023-05-24,Fall,Evening,Loyalty Program,621,2436.78,Medium Risk
+Cust_Nt460V,Trans_Xzebsy,17,161.85,Clothing,South America,0.12,8170.32,2021-03-28,2023-03-02,Winter,Morning,Discount,704,2751.45,Low Risk
+Cust_71U6Kb,Trans_F4840F,5,109.95,Clothing,South America,0.01,4570.97,2020-11-12,2023-05-10,Winter,Evening,Email Campaign,909,549.75,Low Risk
+Cust_9Lzsuc,Trans_64U4H6,8,139.78,Home,North America,0.43,8836.26,2020-05-22,2023-03-22,Winter,Morning,Discount,1034,1118.24,Medium Risk
+Cust_769Vj8,Trans_Ka2Uk9,1,196.03,Home,Europe,0.58,1608.29,2021-10-14,2023-06-08,Summer,Evening,Discount,602,196.03,Medium Risk
+Cust_Mrz6M4,Trans_Jooy10,2,162.86,Clothing,North America,0.35,5851.82,2022-10-28,2023-04-27,Summer,Afternoon,Email Campaign,181,325.72,Medium Risk
+Cust_F03Ntw,Trans_Rv1Qfx,17,187.88,Clothing,South America,0.42,1272.88,2021-03-12,2023-07-10,Fall,Evening,Email Campaign,850,3193.96,Medium Risk
+Cust_U9Ed3T,Trans_8Mfsvn,18,159.91,Home,Europe,0.71,2592.67,2022-09-21,2023-07-15,Fall,Evening,Discount,297,2878.38,High Risk
+Cust_N5Qd9I,Trans_R86Ljx,1,79.33,Sports,Asia,0.82,2399.13,2020-08-09,2023-05-28,Summer,Morning,Loyalty Program,1022,79.33,High Risk
+Cust_Tj3Weq,Trans_0105Fo,2,31.56,Electronics,South America,0.41,8984.37,2021-11-27,2023-08-26,Spring,Evening,Loyalty Program,637,63.12,Medium Risk
+Cust_Ur76M3,Trans_N3Bic4,7,161.83,Sports,South America,0.93,7923.89,2022-03-26,2023-11-08,Fall,Afternoon,Email Campaign,592,1132.8100000000002,High Risk
+Cust_16Omon,Trans_Odf7Uu,7,56.93,Sports,North America,0.47,7738.27,2022-02-12,2023-09-24,Fall,Evening,Email Campaign,589,398.51,Medium Risk
+Cust_Wa3F4N,Trans_N8Rq74,9,172.41,Clothing,Asia,0.86,8427.73,2021-08-19,2023-11-15,Winter,Afternoon,Discount,818,1551.69,High Risk
+Cust_Vz463X,Trans_Yhyy3F,9,199.22,Home,Asia,0.16,9504.99,2020-11-11,2023-08-05,Spring,Evening,Loyalty Program,997,1792.98,Low Risk
+Cust_Flyxfk,Trans_0Zd289,3,161.59,Sports,Asia,0.19,2519.69,2022-10-20,2023-11-02,Winter,Afternoon,Discount,378,484.77,Low Risk
+Cust_Ys62Wf,Trans_Oyhbtj,3,160.03,Home,Asia,0.97,3836.21,2022-07-04,2023-02-24,Spring,Morning,Email Campaign,235,480.09000000000003,High Risk
+Cust_0Hgsim,Trans_O6T8X2,8,116.37,Sports,South America,0.98,325.87,2022-07-09,2023-05-25,Winter,Afternoon,Loyalty Program,320,930.96,High Risk
+Cust_Lrgiig,Trans_0Fgk18,6,131.72,Sports,Europe,0.22,8260.91,2021-07-01,2023-01-08,Spring,Evening,Discount,556,790.3199999999999,Low Risk
+Cust_Eqm9Y4,Trans_Stzezo,17,41.78,Electronics,South America,0.49,4006.52,2021-08-08,2023-02-17,Winter,Afternoon,Email Campaign,558,710.26,Medium Risk
+Cust_929Wck,Trans_L2Csf0,14,169.43,Electronics,South America,0.86,7160.7,2020-10-03,2023-10-08,Spring,Morning,Email Campaign,1100,2372.02,High Risk
+Cust_Bih0Qw,Trans_Ep2Egl,15,162.51,Clothing,Europe,0.84,1154.61,2022-03-04,2023-02-10,Winter,Evening,Loyalty Program,343,2437.6499999999996,High Risk
+Cust_Dwjad2,Trans_X7Opb7,18,63.02,Clothing,Europe,0.03,593.22,2021-08-21,2023-02-06,Spring,Morning,Loyalty Program,534,1134.3600000000001,Low Risk
+Cust_43Hbyl,Trans_Vszm3Y,15,116.8,Home,Asia,0.61,4676.35,2020-09-13,2023-05-05,Spring,Evening,Discount,964,1752.0,Medium Risk
+Cust_0Sx4Md,Trans_B2Ychy,12,144.21,Electronics,North America,0.05,6850.85,2020-01-26,2023-08-03,Summer,Morning,Discount,1285,1730.52,Low Risk
+Cust_U1Ap5I,Trans_Ibpvc5,3,91.32,Electronics,Europe,0.67,1549.0,2021-04-17,2023-01-25,Fall,Morning,Discount,648,273.96,High Risk
